@@ -1,93 +1,69 @@
 import { NextResponse } from "next/server";
-import nodemailer from "nodemailer";
+import { sendGraphMail } from "@/utils/graphClient";
 
 export async function POST(request) {
     try {
         const { firstName, lastName, email, mobile, subject, message } = await request.json();
 
-        // Create a transporter using custom SMTP settings
-        const transporter = nodemailer.createTransport({
-            host: process.env.SMTP_HOST || "smtp.gmail.com",
-            port: parseInt(process.env.SMTP_PORT || "465"),
-            secure: process.env.SMTP_SECURE === "true", // true for 465, false for other ports
-            auth: {
-                user: process.env.EMAIL_USER || "imsahadeb@gmail.com",
-                pass: process.env.EMAIL_PASS,
-            },
-        });
+        // Admin Notification Email Content
+        const adminMailSubject = `New Contact Form Submission: ${subject}`;
+        const adminMailContent = `
+            <h3>New Contact Form Submission</h3>
+            <p><strong>Name:</strong> ${firstName} ${lastName}</p>
+            <p><strong>Email:</strong> ${email}</p>
+            <p><strong>Mobile:</strong> ${mobile}</p>
+            <p><strong>Subject:</strong> ${subject}</p>
+            <p><strong>Message:</strong></p>
+            <p>${message}</p>
+        `;
 
-        const adminMailOptions = {
-            from: `"enfycon Contact" <${process.env.EMAIL_USER || "imsahadeb@gmail.com"}>`,
-            to: "imsahadeb@gmail.com",
-            subject: `New Contact Form Submission: ${subject}`,
-            text: `
-                Name: ${firstName} ${lastName}
-                Email: ${email}
-                Mobile: ${mobile}
-                Subject: ${subject}
-                Message: ${message}
-            `,
-            html: `
-                <h3>New Contact Form Submission</h3>
-                <p><strong>Name:</strong> ${firstName} ${lastName}</p>
-                <p><strong>Email:</strong> ${email}</p>
-                <p><strong>Mobile:</strong> ${mobile}</p>
-                <p><strong>Subject:</strong> ${subject}</p>
-                <p><strong>Message:</strong></p>
-                <p>${message}</p>
-            `,
-        };
+        // User Confirmation Email Content
+        const userMailSubject = `Confirmation: We received your message - ${subject}`;
+        const userMailContent = `
+            <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
+                <h2 style="color: #007bff;">Hello ${firstName},</h2>
+                <p>Thank you for reaching out to <strong>enfycon</strong>!</p>
+                <p>We have received your message regarding <strong>"${subject}"</strong> and our team is already looking into it.</p>
+                <p>You can expect a response from us within the next 24-48 hours.</p>
+                <hr style="border: none; border-top: 1px solid #eee; margin: 20px 0;" />
+                <p style="font-size: 14px; color: #777;">
+                    Best regards,<br />
+                    <strong>enfycon Team</strong>
+                </p>
+            </div>
+        `;
 
-        const userMailOptions = {
-            from: `"enfycon Support" <${process.env.EMAIL_USER || "imsahadeb@gmail.com"}>`,
-            to: email,
-            subject: `Confirmation: We received your message - ${subject}`,
-            text: `
-                Hi ${firstName},
+        const adminEmail = process.env.EMAIL_SENDER_ADDRESS;
 
-                Thank you for contacting enfycon! We have received your message regarding "${subject}".
-                Our team will review your request and get back to you shortly.
-
-                Best regards,
-                enfycon Team
-            `,
-            html: `
-                <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
-                    <h2 style="color: #007bff;">Hello ${firstName},</h2>
-                    <p>Thank you for reaching out to <strong>enfycon</strong>!</p>
-                    <p>We have received your message regarding <strong>"${subject}"</strong> and our team is already looking into it.</p>
-                    <p>You can expect a response from us within the next 24-48 hours.</p>
-                    <hr style="border: none; border-top: 1px solid #eee; margin: 20px 0;" />
-                    <p style="font-size: 14px; color: #777;">
-                        Best regards,<br />
-                        <strong>enfycon Team</strong>
-                    </p>
-                </div>
-            `,
-        };
-
-        // For now, if EMAIL_PASS is not set, we'll just log and return success for demo
-        if (!process.env.EMAIL_PASS) {
-            console.log("\x1b[33m%s\x1b[0m", "--- Contact Form Demo Mode ---");
-            console.log("Data received:", { firstName, lastName, email, mobile, subject, message });
-            console.log("To enable real emails, please create a .env file with EMAIL_PASS=your_app_password");
-            console.log("\x1b[33m%s\x1b[0m", "------------------------------");
+        // Check for necessary environment variables
+        if (!process.env.AZURE_TENANT_ID || !process.env.AZURE_CLIENT_ID || !process.env.AZURE_CLIENT_SECRET || !adminEmail) {
+            console.log("\x1b[33m%s\x1b[0m", "--- Contact Form Configuration Missing ---");
+            console.log("Credentials missing. Please check .env file for Azure and Email settings.");
+            console.log("\x1b[33m%s\x1b[0m", "------------------------------------------");
 
             return NextResponse.json({
-                success: true,
-                message: "Form submitted (DEMO MODE). To receive real emails, please set your Google App Password in the .env file."
-            });
+                success: false,
+                error: "Server configuration error: Missing email credentials."
+            }, { status: 500 });
         }
 
-        // Send both emails
+        // Send both emails using Microsoft Graph
         await Promise.all([
-            transporter.sendMail(adminMailOptions),
-            transporter.sendMail(userMailOptions)
+            sendGraphMail({
+                subject: adminMailSubject,
+                content: adminMailContent,
+                toRecipients: [adminEmail] // Send admin notification to the sender address (or distinct admin address if preferred)
+            }),
+            sendGraphMail({
+                subject: userMailSubject,
+                content: userMailContent,
+                toRecipients: [email]
+            })
         ]);
 
         return NextResponse.json({ success: true, message: "Emails sent successfully!" });
     } catch (error) {
-        console.error("Error sending email:", error);
+        console.error("Error sending email via Graph API:", error);
         return NextResponse.json({ success: false, error: "Failed to send email." }, { status: 500 });
     }
 }
