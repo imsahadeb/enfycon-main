@@ -54,7 +54,7 @@ export const getGraphClient = () => {
  * @param {string[]} params.toRecipients - Array of recipient email addresses
  * @returns {Promise<void>}
  */
-export const sendGraphMail = async ({ subject, content, toRecipients }) => {
+export const sendGraphMail = async ({ subject, content, toRecipients, replyTo }) => {
     const client = getGraphClient();
     const senderAddress = process.env.EMAIL_SENDER_ADDRESS;
 
@@ -73,12 +73,17 @@ export const sendGraphMail = async ({ subject, content, toRecipients }) => {
                 address: email,
             },
         })),
-        from: {
-            emailAddress: {
-                address: senderAddress
-            }
-        }
     };
+
+    if (replyTo) {
+        message.replyTo = [
+            {
+                emailAddress: {
+                    address: replyTo
+                }
+            }
+        ];
+    }
 
     // Note: /users/{id}/sendMail is the endpoint. 
     // We use the senderAddress as the user identifier.
