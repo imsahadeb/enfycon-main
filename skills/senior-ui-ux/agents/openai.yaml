@@ -1,0 +1,4 @@
+interface:
+  display_name: "Senior UI UX Designer"
+  short_description: "Design polished UI previews before approved changes"
+  default_prompt: "Use $senior-ui-ux to design a UI preview for enfycon-main and wait for approval before implementation."
