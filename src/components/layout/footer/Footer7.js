@@ -11,7 +11,7 @@ const Footer7 = () => {
 							<div className="footer-widget wow fadeInUp" data-wow-delay=".1s">
 								<div className="footer-logo">
 									<Link href="/">
-										<img src="/images/logos/logo.webp" alt="Logos" />
+										<img src={siteConfig.logo} alt="Alcalix System Inc." />
 									</Link>
 								</div>
 								<div className="footer-text">

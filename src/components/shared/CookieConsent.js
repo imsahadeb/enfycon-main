@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import siteConfig from "@/config/siteConfig";
 
 const CookieConsent = () => {
     const [isVisible, setIsVisible] = useState(false);
@@ -17,14 +18,6 @@ const CookieConsent = () => {
         advertisement: false,
         others: false
     });
-
-    const logoWhite = "/images/logos/enfycon-white.png";
-    const logoDark = "/images/logos/enfycon.png"; // Assuming dark text logo exists, verify path if needed. 
-    // If no dark text logo, uses white logo with background or just text? 
-    // Based on screenshots, it seems like a logo is present. I'll use logo-2.webp from Logo.js logic if generic dark logo is missing, or just assume enfycon.png exists based on list_dir earlier.
-    // Checking list_dir from earlier: enfycon.png (77KB) exists.
-
-    const logoToUse = showCustomize ? "/images/logos/enfycon.png" : "/images/logos/enfycon-white.png";
 
     const CONSENT_EXPIRY_DAYS = 30;
 
@@ -95,7 +88,7 @@ const CookieConsent = () => {
                     <div className="content-wrapper">
                         {/* Header */}
                         <div className="logo-wrapper">
-                            <Image src="/images/logos/enfycon.png" alt="Logo" width={120} height={40} className="dark-logo" />
+                            <Image src={siteConfig.logo} alt="Alcalix System Inc." width={150} height={50} className="dark-logo" />
                             <button className="close-btn" onClick={() => setIsVisible(false)}>&times;</button>
                         </div>
 
@@ -238,7 +231,7 @@ const CookieConsent = () => {
                 <div className="content-wrapper">
                     {/* Logo */}
                     <div className="logo-wrapper">
-                        <Image src="/images/logos/enfycon-white.png" alt="Logo" width={120} height={40} className="white-logo" />
+                        <Image src={siteConfig.logoLight} alt="Alcalix System Inc." width={185} height={45} className="white-logo" />
                     </div>
 
                     {/* Heading */}

@@ -4,6 +4,7 @@ import { industriesData } from "@/data/industriesData";
 import { footerData } from "@/data/footerData";
 import { usePathname } from "next/navigation";
 import getNavItems from "@/libs/getNavItems";
+import siteConfig from "@/config/siteConfig";
 
 const Footer2 = () => {
 	const pathname = usePathname();
@@ -26,7 +27,7 @@ const Footer2 = () => {
 							<div className="footer-widget footer-col-1">
 								<div className="logo-area mb-4">
 									<Link href="/">
-										<img src="/images/logos/enfycon-white.png" alt="Logos" />
+										<img src={siteConfig.logoLight} alt="Alcalix System Inc." />
 									</Link>
 								</div>
 								<p className="desc mb-4">

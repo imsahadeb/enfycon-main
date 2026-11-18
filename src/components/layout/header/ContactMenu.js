@@ -25,7 +25,7 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 						<div className="hamburger_top d-flex align-items-center justify-content-between">
 							<div className="hamburger_logo">
 								<Link href="/" className="mobile_logo">
-									<img src="/images/logos/enfycon-logo-only.png" alt="Logo" />
+									<img src={siteConfig.logoLight} alt="Alcalix System Inc." />
 								</Link>
 							</div>
 							<div className="hamburger_close">

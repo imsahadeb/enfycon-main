@@ -76,6 +76,13 @@
             width: 100%;
             margin-bottom: 1rem; // Reduced
 
+            img.white-logo {
+                display: block;
+                width: 175px;
+                height: auto;
+                object-fit: contain;
+            }
+
             img.dark-logo {
                 display: none;
             }
@@ -88,8 +95,9 @@
 
             img.dark-logo {
                 display: block;
-                width: 130px;
+                width: 150px;
                 height: auto;
+                object-fit: contain;
             }
         }
 

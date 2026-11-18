@@ -108,30 +108,35 @@ export async function getAllBlogs(categoryName = null, limit = 20) {
     }
     `;
 
-  const data = await fetchAPI(query, {
-    variables: categoryName ? { categoryName, first: safeLimit } : { first: safeLimit },
-  });
+  try {
+    const data = await fetchAPI(query, {
+      variables: categoryName ? { categoryName, first: safeLimit } : { first: safeLimit },
+    });
 
-  const posts = data?.posts?.nodes;
+    const posts = data?.posts?.nodes;
 
-  return (
-    posts?.map((post) => {
-      const date = new Date(post.date);
-      return {
-        id: post.slug,
-        featuredImage: post.featuredImage?.node?.sourceUrl || null,
-        title: post.title || "",
-        desc: post.excerpt || "",
-        author: post.author?.node?.name || "enfycon",
-        authorSlug: post.author?.node?.slug || "enfycon",
-        day: date.getDate(),
-        month: date.toLocaleString("en-US", { month: "short" }),
-        year: date.getFullYear(),
-        category: post.categories?.nodes[0]?.name || "Technology",
-        categorySlug: post.categories?.nodes[0]?.slug || "technology",
-      };
-    }) || []
-  );
+    return (
+      posts?.map((post) => {
+        const date = new Date(post.date);
+        return {
+          id: post.slug,
+          featuredImage: post.featuredImage?.node?.sourceUrl || null,
+          title: post.title || "",
+          desc: post.excerpt || "",
+          author: post.author?.node?.name || "enfycon",
+          authorSlug: post.author?.node?.slug || "enfycon",
+          day: date.getDate(),
+          month: date.toLocaleString("en-US", { month: "short" }),
+          year: date.getFullYear(),
+          category: post.categories?.nodes[0]?.name || "Technology",
+          categorySlug: post.categories?.nodes[0]?.slug || "technology",
+        };
+      }) || []
+    );
+  } catch (error) {
+    console.error("Error fetching blogs:", error);
+    return [];
+  }
 }
 
 export async function getBlogBySlug(slug) {

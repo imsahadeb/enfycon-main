@@ -653,11 +653,30 @@ START: Theme Footer CSS
 
 			// Specific styles for the logo/contact column
 			.logo-area {
-				max-width: 140px; // Reduced logo size
+				max-width: 190px;
 				margin-bottom: 25px;
+
+				a {
+					display: inline-flex;
+					align-items: center;
+					line-height: 1;
+
+					&:focus-visible {
+						outline: 2px solid var(--tj-color-theme-primary);
+						outline-offset: 4px;
+						border-radius: 4px;
+					}
+				}
 
 				img {
 					width: 100%;
+					height: auto;
+					display: block;
+					object-fit: contain;
+				}
+
+				@media #{$xs} {
+					max-width: 170px;
 				}
 			}
 

@@ -299,10 +299,42 @@ START: Theme Header CSS
 	align-items: center;
 
 	.logo {
-		display: inline-block;
-		// max-width: 136px;
+		display: inline-flex;
+		align-items: center;
 		width: auto;
+		line-height: 1;
 
+		&:focus-visible {
+			outline: 2px solid var(--tj-color-theme-primary);
+			outline-offset: 4px;
+			border-radius: 4px;
+		}
+
+		.brand-logo-img {
+			height: 40px;
+			width: auto;
+			max-width: 100%;
+			display: block;
+			object-fit: contain;
+		}
+
+		@media #{$lg} {
+			.brand-logo-img {
+				height: 36px;
+			}
+		}
+
+		@media #{$md, $sm} {
+			.brand-logo-img {
+				height: 34px;
+			}
+		}
+
+		@media #{$xs} {
+			.brand-logo-img {
+				height: 30px;
+			}
+		}
 	}
 }
 

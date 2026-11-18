@@ -366,8 +366,8 @@ const Search = ({ active, resultsPlacement = "dropdown" }) => {
                                                 )}
                                                 {!post.featuredImage?.node?.sourceUrl && (
                                                     <img
-                                                        src="/images/logos/enfycon.png"
-                                                        alt="Enfycon Logo"
+                                                        src={siteConfig.logo}
+                                                        alt="Alcalix System Inc."
                                                         className="img-fluid p-2"
                                                         style={{ objectFit: "contain" }}
                                                     />

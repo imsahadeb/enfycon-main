@@ -63,7 +63,7 @@ const Footer5 = () => {
 							>
 								<div className="footer-logo">
 									<Link href="/">
-										<img src="/images/logos/logo-2.webp" alt="Logos" />
+										<img src={siteConfig.logoLight} alt="Alcalix System Inc." />
 									</Link>
 								</div>
 								<div className="footer-text">
