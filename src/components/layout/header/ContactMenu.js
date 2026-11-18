@@ -1,5 +1,8 @@
 "use client";
 import Link from "next/link";
+import siteConfig from "@/config/siteConfig";
+import { footerData } from "@/data/footerData";
+import Search from "@/components/Search/Search";
 
 const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 	const handleClick = () => {
@@ -13,9 +16,8 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 				onClick={handleClick}
 			></div>
 			<div
-				className={`tj-offcanvas-area d-none d-lg-block  ${
-					isContactOpen ? "opened" : ""
-				}`}
+				className={`tj-offcanvas-area d-none d-lg-block  ${isContactOpen ? "opened" : ""
+					}`}
 			>
 				<div className="hamburger_bg"></div>
 				<div className="hamburger_wrapper">
@@ -23,7 +25,7 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 						<div className="hamburger_top d-flex align-items-center justify-content-between">
 							<div className="hamburger_logo">
 								<Link href="/" className="mobile_logo">
-									<img src="/images/logos/logo-2.webp" alt="Logo" />
+									<img src="/images/logos/enfycon-logo-only.png" alt="Logo" />
 								</Link>
 							</div>
 							<div className="hamburger_close">
@@ -42,17 +44,7 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 						<div className="hamburger-search-area">
 							<h5 className="hamburger-title">Search Now!</h5>
 							<div className="hamburger_search">
-								<form method="get" action="/">
-									<button type="submit">
-										<i className="tji-search"></i>
-									</button>
-									<input
-										type="search"
-										autoComplete="off"
-										name="s"
-										placeholder="Search here..."
-									/>
-								</form>
+								<Search active={isContactOpen} resultsPlacement="offcanvas-left" />
 							</div>
 						</div>
 						<div className="hamburger-infos">
@@ -60,20 +52,20 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 							<div className="contact-info">
 								<div className="contact-item">
 									<span className="subtitle">Phone</span>
-									<Link className="contact-link" href="tel:10095447818">
-										+1 (009) 544-7818
+									<Link className="contact-link" href={`tel:${siteConfig.phone.link}`}>
+										{siteConfig.phone.display}
 									</Link>
 								</div>
 								<div className="contact-item">
 									<span className="subtitle">Email</span>
-									<Link className="contact-link" href="mailto:info@bexon.com">
-										info@bexon.com
+									<Link className="contact-link" href={`mailto:${siteConfig.email}`}>
+										{siteConfig.email}
 									</Link>
 								</div>
 								<div className="contact-item">
 									<span className="subtitle">Location</span>
 									<span className="contact-link">
-										993 Renner Burg, West Rond, MT 94251-030
+										{footerData.contactInfo.address}
 									</span>
 								</div>
 							</div>
@@ -84,22 +76,22 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 						<div className="social-links style-3">
 							<ul>
 								<li>
-									<a href="https://www.facebook.com/" target="_blank">
+									<a href={siteConfig.socialLinks.facebook} target="_blank">
 										<i className="fa-brands fa-facebook-f"></i>
 									</a>
 								</li>
 								<li>
-									<a href="https://www.instagram.com/" target="_blank">
+									<a href={siteConfig.socialLinks.instagram} target="_blank">
 										<i className="fa-brands fa-instagram"></i>
 									</a>
 								</li>
 								<li>
-									<a href="https://x.com/" target="_blank">
+									<a href={siteConfig.socialLinks.twitter} target="_blank">
 										<i className="fa-brands fa-x-twitter"></i>
 									</a>
 								</li>
 								<li>
-									<a href="https://www.linkedin.com/" target="_blank">
+									<a href={siteConfig.socialLinks.linkedin} target="_blank">
 										<i className="fa-brands fa-linkedin-in"></i>
 									</a>
 								</li>
@@ -107,7 +99,7 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 						</div>
 					</div>
 				</div>
-			</div>
+			</div >
 		</>
 	);
 };

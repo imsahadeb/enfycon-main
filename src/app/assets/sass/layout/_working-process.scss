@@ -3,21 +3,43 @@
 /**----------------------------------------
 START: Working process CSS
 ----------------------------------------*/
-.tj-working-process {
-	background-color: var(--tj-color-theme-bg);
+.tj-working-process,
+.tj-working-proces {
+	
+	background-color: var(--tj-color-grey-1);
 	position: relative;
 	z-index: 1;
 	border-radius: 12px;
 	.sec-heading-wrap {
+		background-color: var(--tj-color-grey-1);
+		// background-color:  red;
 		.sub-title {
 			color: var(--tj-color-theme-primary);
-			background-color: var(--tj-color-common-white);
 			border: 0;
 			padding: 7px 10px;
 		}
 	}
 	.content-wrap {
 		margin-bottom: 45px;
+	}
+
+	.working-process-swiper {
+		display: none;
+	}
+
+	@media #{$md, $sm, $xs} {
+		.working-process-area {
+			display: none;
+		}
+		.working-process-swiper {
+			display: block;
+		}
+		.working-process-swiper .process-item::after {
+			display: none;
+		}
+		.working-process-swiper .swiper-slide {
+			height: auto;
+		}
 	}
 }
 .working-process-area {
@@ -28,7 +50,7 @@ START: Working process CSS
 .process-item {
 	max-width: 422px;
 	width: 100%;
-	background-color: var(--tj-color-common-white);
+	background-color: var(--tj-color-grey-1);
 	padding: 25px 28px 40px 28px;
 	position: relative;
 	border-radius: 10px;
@@ -81,7 +103,7 @@ START: Working process CSS
 		background: linear-gradient(
 			180deg,
 			var(--tj-color-theme-primary) 0%,
-			var(--tj-color-common-white) 90%
+			var(--tj-color-grey-1) 90%
 		);
 		background-clip: text;
 		-webkit-background-clip: text;

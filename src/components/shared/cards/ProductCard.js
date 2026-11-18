@@ -1,142 +1,130 @@
 "use client";
 import { useCartContext } from "@/context_api/CartContext";
 import { useWishlistContext } from "@/context_api/WshlistContext";
-import modal from "@/libs/modal";
 import Image from "next/image";
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import React from "react";
 
-const ProductCard = ({ item, idx, setCurrentItem }) => {
-	const { addProductToCart } = useCartContext();
-	const { addProductToWishlist } = useWishlistContext();
-	const [isAdded, setIsAdded] = useState(false);
-	const { id, title, price, previousPrice, status, img, category, date } =
-		item || {};
-	useEffect(() => {
-		modal();
-	}, []);
-	// handle add to cart
-	const handleAddToCart = () => {
-		addProductToCart({
-			...item,
-			quantity: 1,
-		});
-		setIsAdded(true);
-	};
-	return (
-		<div className="tj-product">
-			<div className="tj-product-item">
-				<div className="tj-product-thumb">
-					<Link href={`/shop/${id}`}>
-						<Image
-							src={img ? img : "/images/product/product-1.webp"}
-							alt=""
-							width={520}
-							height={601}
-							style={{ height: "auto" }}
-						/>{" "}
-					</Link>
-
-					{status ? (
-						<div className="tj-product-badge product-on-sale">
-							<span className={`onsale ${status === "Sold" ? "sold-out" : ""}`}>
-								{status}
-							</span>
-						</div>
-					) : (
-						""
-					)}
-
-					{/* <!-- product action --> */}
-					<div className="tj-product-action">
-						<div className="tj-product-action-item d-flex flex-column">
-							<div
-								className="tj-product-action-btn product-add-wishlist-btn"
-								onClick={() => addProductToWishlist({ ...item, quantity: 1 })}
-							>
-								<button>Add to wishlist</button>{" "}
-								<span className="tj-product-action-btn-tooltip">
-									Add to wishlist
-								</span>
-							</div>
-
-							<div
-								className="tj-product-action-btn tj-modal-open"
-								onMouseEnter={() => setCurrentItem(item)}
-							>
-								<button className="tj-quick-product-details ">
-									<i className="fal fa-eye"></i>
-								</button>
-								<span className="tj-product-action-btn-tooltip">
-									Quick view
-								</span>
-							</div>
-						</div>
-					</div>
-					{status === "Sold" ? (
-						""
-					) : (
-						<div className="tj-product-cart-btn">
-							<button
-								onClick={handleAddToCart}
-								className={`cart-button button tj-cart-btn stock-available`}
-								style={{ display: isAdded ? "none" : "flex" }}
-							>
-								<span className="btn-icon">
-									<i className="fal fa-shopping-cart"></i>
-									<i className="fal fa-shopping-cart"></i>
-								</span>
-								<span className="btn-text">
-									<span>Add to cart</span>
-								</span>
-							</button>
-							{isAdded ? (
-								<Link
-									href="/cart/"
-									className="added_to_cart wc-forward"
-									title="View cart"
-								>
-									View cart
-								</Link>
-							) : (
-								""
-							)}
-						</div>
-					)}
-				</div>
-				<div className="tj-product-content">
-					<h3 className="tj-product-title">
-						<Link href={`/shop/${id}`}>{title}</Link>
-					</h3>
-
-					<div className="tj-product-price-wrapper">
-						<span className="price">
-							{previousPrice ? (
-								<del>
-									<span>
-										<bdi>
-											<span>$</span>
-											{previousPrice.toFixed(2)}
-										</bdi>
-									</span>
-								</del>
-							) : (
-								""
-							)}
-							<ins>
-								<span>
-									<bdi>
-										<span>$</span>
-										{price.toFixed(2)}
-									</bdi>
-								</span>
-							</ins>
-						</span>
-					</div>
-				</div>
-			</div>
-		</div>
-	);
+const ProductCard = ({ item, setCurrentItem }) => {
+    const { addProductToCart } = useCartContext();
+    const { addProductToWishlist } = useWishlistContext();
+    const {
+        id,
+        title,
+        price,
+        previousPrice,
+        img,
+        reviews,
+        status,
+        category,
+        discount,
+        slug,
+    } = item;
+    const isStockOut = status === "Sold" ? true : false;
+    const isNew = status === "New" ? true : false;
+    return (
+        <div className="col">
+            <div className="tj-shop-item">
+                <div className="tj-shop-item-top">
+                    <div className="tj-shop-item-image">
+                        <Link href={`/product/${slug ? slug : id}`}>
+                            <Image
+                                src={img ? img : "/images/product/product-1.webp"}
+                                alt={title}
+                                width={300}
+                                height={300}
+                            />
+                        </Link>
+                    </div>
+                    <div className="tj-shop-item-content">
+                        <div className="tj-shop-item-content-left">
+                            {/* <div className="tj-rating-area">
+								<div className="tj-rating-icon">
+									<i className="fa-solid fa-star"></i>
+									<i className="fa-solid fa-star"></i>
+									<i className="fa-solid fa-star"></i>
+									<i className="fa-solid fa-star"></i>
+									<i className="fa-regular fa-star"></i>
+								</div>
+								<div className="tj-rating-points">
+									<p>({reviews} Reviews)</p>
+								</div>
+							</div> */}
+                            <h5 className="tj-shop-item-title">
+                                <Link href={`/product/${slug ? slug : id}`}>{title}</Link>
+                            </h5>
+                            <div className="tj-shop-item-price-area">
+                                <span className="price-amount amount">
+                                    <span className="currency-symbol">$</span>
+                                    {price?.toFixed(2)}
+                                </span>
+                                {previousPrice ? (
+                                    <del>
+                                        <span className="price-amount amount">
+                                            <span className="currency-symbol">$</span>
+                                            {previousPrice?.toFixed(2)}
+                                        </span>
+                                    </del>
+                                ) : (
+                                    ""
+                                )}
+                            </div>
+                        </div>
+                        <div className="tj-shop-item-content-right">
+                            <div className="tj-shop-item-action">
+                                <ul>
+                                    <li>
+                                        <button
+                                            type="button"
+                                            className="tj-transparent-btn"
+                                            onClick={() =>
+                                                addProductToCart({
+                                                    id,
+                                                    title,
+                                                    price,
+                                                    quantity: 1,
+                                                    img,
+                                                })
+                                            }
+                                        >
+                                            <i className="fal fa-shopping-cart"></i>
+                                        </button>
+                                    </li>
+                                    <li>
+                                        <button
+                                            type="button"
+                                            className="tj-transparent-btn"
+                                            onClick={() =>
+                                                addProductToWishlist({ ...item, quantity: 1 })
+                                            }
+                                        >
+                                            <i className="fal fa-heart"></i>
+                                        </button>
+                                    </li>
+                                    <li>
+                                        <button
+                                            type="button"
+                                            className="tj-transparent-btn modal-active-btn"
+                                            onClick={() => setCurrentItem(item)}
+                                        >
+                                            <i className="fal fa-eye"></i>
+                                        </button>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    {discount ? (
+                        <div className="tj-shop-item-badge">
+                            <span className="badge-text">{discount}% Off</span>
+                        </div>
+                    ) : (
+                        ""
+                    )}
+                </div>
+            </div>
+        </div>
+    );
 };
 
 export default ProductCard;

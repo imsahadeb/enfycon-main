@@ -5,7 +5,7 @@
 @forward "./assets/sass/components/footer";
 @forward "./assets/sass/components/search";
 @forward "./assets/sass/components/hamburger";
-@forward "./assets/sass/components/preloader";
+
 @forward "./assets/sass/components/404";
 @forward "./assets/sass/components/backtotop";
 @forward "./assets/sass/components/h4-footer";
@@ -13,6 +13,8 @@
 @forward "./assets/sass/components/cursor";
 @forward "./assets/sass/components/rangeSlider";
 @forward "./assets/sass/components/tj-modal";
+@forward "./assets/sass/components/cookie-consent";
+@forward "./assets/sass/components/skeleton";
 
 @forward "./assets/sass/layout/heading";
 @forward "./assets/sass/layout/hero";
@@ -50,6 +52,7 @@
 @forward "./assets/sass/layout/careers";
 @forward "./assets/sass/layout/history";
 @forward "./assets/sass/layout/terms-and-conditions";
+@forward "./assets/sass/layout/contact-custom";
 
 // home 5
 @forward "./assets/sass/components/h5-header";
@@ -78,6 +81,8 @@
 @forward "./assets/sass/layout/h6-testimonial";
 @forward "./assets/sass/layout/h6-blog";
 @forward "./assets/sass/layout/h6-client";
+@forward "./assets/sass/layout/industry";
+@forward "./assets/sass/layout/industries";
 
 // home 7
 @forward "./assets/sass/components/h7-header";
@@ -137,3 +142,103 @@
 @forward "./assets/sass/ecommerce/woo-product";
 @forward "./assets/sass/ecommerce/woo-details";
 @forward "./assets/sass/ecommerce/woo-wishlist";
+@forward "./assets/sass/layout/csr";
+@forward "./assets/sass/layout/enfycon-life";
+@forward "./assets/sass/layout/culture-testimonials";
+@forward "./assets/sass/layout/impact-section";
+@forward "./assets/sass/layout/cyber-security";
+@forward "./assets/sass/layout/why-us";
+
+.wp-content {
+	p {
+		margin-bottom: 20px;
+	}
+
+	img {
+		max-width: 100%;
+		height: auto;
+		border-radius: 10px;
+		margin: 20px 0;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		margin: 30px 0 20px;
+	}
+
+	ul {
+		display: block !important;
+		list-style-type: disc !important;
+		list-style-position: outside !important;
+		margin-bottom: 20px;
+		padding-left: 1.5em !important;
+		columns: 1 !important;
+		column-count: 1 !important;
+		-webkit-columns: 1 !important;
+		-moz-columns: 1 !important;
+		width: 100% !important;
+
+		li {
+			display: list-item !important;
+			float: none !important;
+			width: 100% !important;
+			margin-bottom: 10px;
+		}
+	}
+
+	ol {
+		display: block !important;
+		list-style-type: decimal !important;
+		list-style-position: outside !important;
+		margin-bottom: 20px;
+		padding-left: 1.5em !important;
+		columns: 1 !important;
+		column-count: 1 !important;
+		-webkit-columns: 1 !important;
+		-moz-columns: 1 !important;
+		width: 100% !important;
+
+		li {
+			display: list-item !important;
+			float: none !important;
+			width: 100% !important;
+			margin-bottom: 10px;
+		}
+	}
+
+	blockquote {
+		border-left: 4px solid var(--tj-color-primary);
+		padding-left: 20px;
+		margin: 30px 0;
+		font-style: italic;
+	}
+
+	table {
+		width: 100%;
+		border-collapse: collapse;
+		margin: 30px 0;
+		font-size: 16px;
+		border: 1px solid var(--tj-color-border, #e5e5e5);
+
+		th,
+		td {
+			padding: 12px 15px;
+			border: 1px solid var(--tj-color-border, #e5e5e5);
+			text-align: left;
+		}
+
+		th {
+			background-color: var(--tj-color-theme-primary, #f5f5f5);
+			color: var(--tj-color-common-white, #fff);
+			font-weight: 600;
+		}
+
+		tr:nth-child(even) {
+			background-color: rgba(0, 0, 0, 0.02);
+		}
+	}
+}

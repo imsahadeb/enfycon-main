@@ -1,5 +1,5 @@
 {
-	"name": "bexon",
+	"name": "enfcon-inc",
 	"version": "0.1.0",
 	"private": true,
 	"scripts": {
@@ -14,6 +14,8 @@
 	],
 	"dependencies": {
 		"@gsap/react": "^2.1.2",
+		"@vercel/analytics": "^1.6.1",
+		"@vercel/speed-insights": "^1.3.1",
 		"bootstrap": "^5.3.7",
 		"chart.js": "^4.5.0",
 		"glightbox": "^3.3.1",
@@ -22,17 +24,23 @@
 		"isotope-layout": "^3.0.6",
 		"next": "^16.0.7",
 		"nice-select2": "^2.4.0",
+		"nodemailer": "^7.0.12",
 		"react": "^19.2.1",
 		"react-chartjs-2": "^5.3.0",
 		"react-dom": "^19.2.1",
 		"react-intersection-observer": "^9.16.0",
 		"react-odometerjs": "^3.1.3",
+		"react-phone-input-2": "^2.15.1",
 		"react-range-slider-input": "^3.2.1",
 		"sweetalert2": "^11.22.5",
 		"swiper": "^11.2.10",
 		"wow.js": "^1.2.2"
 	},
 	"devDependencies": {
-		"sass": "^1.94.2"
+		"@tailwindcss/postcss": "^4.1.18",
+		"autoprefixer": "^10.4.23",
+		"postcss": "^8.5.6",
+		"sass": "^1.94.2",
+		"tailwindcss": "^4.1.18"
 	}
 }

@@ -1,45 +1,55 @@
-import Footer from "@/components/layout/footer/Footer";
+import Footer2 from "@/components/layout/footer/Footer2";
 import Header from "@/components/layout/header/Header";
-import About1 from "@/components/sections/about/About1";
-import Blogs1 from "@/components/sections/blogs/Blogs1";
-import Brands1 from "@/components/sections/brands/Brands1";
-import Contact2 from "@/components/sections/contacts/Contact2";
-import Cta from "@/components/sections/cta/Cta";
-import Faq2 from "@/components/sections/faq/Faq2";
-import Features from "@/components/sections/features/Features";
-import Funfact1 from "@/components/sections/funfacts/Funfact1";
-import Hero from "@/components/sections/hero/Hero";
-import Portfolios1 from "@/components/sections/portfolios/Portfolios1";
-import Services1 from "@/components/sections/services/Services1";
-import Testimonials1 from "@/components/sections/testimonials/Testimonials1";
-import BackToTop from "@/components/shared/others/BackToTop";
-import HeaderSpace from "@/components/shared/others/HeaderSpace";
-import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
+import About3 from "@/components/sections/about/About3";
+import Brands2 from "@/components/sections/brands/Brands2";
+import Hero2 from "@/components/sections/hero/Hero2";
+import dynamic from "next/dynamic";
 
-export default function Home() {
+const Blogs2 = dynamic(() => import("@/components/sections/blogs/Blogs2"));
+const Products2 = dynamic(() => import("@/components/sections/products/Products2"));
+const Process = dynamic(() => import("@/components/sections/process/Process"));
+const Services6 = dynamic(() => import("@/components/sections/services/Services6"));
+const Testimonials2 = dynamic(() => import("@/components/sections/testimonials/Testimonials2"));
+const Industries6 = dynamic(() => import("@/components/sections/industries/Industries6"));
+const Faq2 = dynamic(() => import("@/components/sections/faq/Faq2"));
+import BackToTop from "@/components/shared/others/BackToTop";
+import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
+import { getAllBlogs } from "@/libs/wpBlogs";
+
+export const metadata = {
+	title: "Enterprise AI, Cybersecurity & IT Staffing Solutions | enfycon",
+	description: "Empowering businesses with cutting-edge AI, robust cybersecurity, and expert IT staffing solutions. Partner with enfycon for digital transformation.",
+};
+
+export default async function Home() {
+	// Temporary delay removed
+	const blogs = await getAllBlogs(null, 4);
+
 	return (
 		<div>
 			<BackToTop />
 			<Header />
-			<Header isStickyHeader={true} />
 			<div id="smooth-wrapper">
 				<div id="smooth-content">
 					<main>
-						<HeaderSpace />
-						<Hero />
-						<Features />
-						<Brands1 />
-						<About1 />
-						<Services1 />
-						<Portfolios1 />
-						<Funfact1 />
-						<Testimonials1 />
-						<Faq2 type={1} />
-						<Contact2 />
-						<Blogs1 />
-						<Cta />
+						<Hero2 />
+						<Brands2 />
+						<About3 />
+						<Services6 />
+					
+						<Industries6 />
+					
+
+						<Products2 />
+						<Process />
+
+						{/* <Team1 /> */}
+						{/* <PricingPlan /> */}
+						<Blogs2 blogs={blogs} />
+						<Testimonials2 />
+						<Faq2 type={2} />
 					</main>
-					<Footer />
+					<Footer2 />
 				</div>
 			</div>
 

@@ -3,12 +3,39 @@ import BlogCard1 from "@/components/shared/cards/BlogCard1";
 import Paginations from "@/components/shared/others/Paginations";
 import BlogSidebar from "@/components/shared/sidebar/BlogSidebar";
 import usePagination from "@/hooks/usePagination";
-import getBlogs from "@/libs/getBlogs";
-import { useEffect, useMemo } from "react";
+import { getAllBlogs } from "@/libs/wpBlogs";
+import { useEffect, useState } from "react";
+import { useLoading } from "@/components/shared/others/LoadingProvider";
 
 const BlogsGridPrimary = ({ isSidebar = false }) => {
-	const items = useMemo(() => getBlogs());
+	const [allItems, setAllItems] = useState([]);
+	const { isLoading, setLoading } = useLoading();
 	const limit = 6;
+
+	useEffect(() => {
+		let fetchTimer;
+		const fetchBlogs = async () => {
+			setLoading(true);
+			try {
+				const blogs = await getAllBlogs();
+				setAllItems(blogs);
+			} catch (error) {
+				console.error("Error fetching grid blogs:", error);
+			} finally {
+				// Prevent flickering by ensuring loader shows for at least 800ms
+				fetchTimer = setTimeout(() => {
+					setLoading(false);
+				}, 800);
+			}
+		};
+		fetchBlogs();
+
+		return () => {
+			if (fetchTimer) clearTimeout(fetchTimer);
+			setLoading(false);
+		};
+	}, []);
+
 	// get pagination details
 	const {
 		currentItems,
@@ -20,12 +47,19 @@ const BlogsGridPrimary = ({ isSidebar = false }) => {
 		handleCurrentPage,
 		firstItem,
 		lastItem,
-	} = usePagination(items, limit);
-	const totalItems = items?.length;
+	} = usePagination(allItems, limit);
+
+	const totalItems = allItems?.length;
 	const totalItemsToShow = currentItems?.length;
+
 	useEffect(() => {
 		setCurrentpage(0);
 	}, [totalItems]);
+
+	if (isLoading) {
+		return null;
+	}
+
 	return (
 		<section className="tj-blog-section section-gap">
 			<div className="container">
@@ -34,13 +68,13 @@ const BlogsGridPrimary = ({ isSidebar = false }) => {
 						<div className="row row-gap-4">
 							{currentItems?.length
 								? currentItems?.map((blog, idx) => (
-										<div
-											key={idx}
-											className={`col-md-6 ${isSidebar ? "" : "col-xl-4"}`}
-										>
-											<BlogCard1 blog={blog} idx={idx} />
-										</div>
-								  ))
+									<div
+										key={idx}
+										className={`col-md-6 ${isSidebar ? "" : "col-xl-4"}`}
+									>
+										<BlogCard1 blog={blog} idx={idx} />
+									</div>
+								))
 								: ""}
 						</div>
 						<Paginations

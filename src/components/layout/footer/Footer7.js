@@ -1,4 +1,5 @@
 import Link from "next/link";
+import siteConfig from "@/config/siteConfig";
 
 const Footer7 = () => {
 	return (
@@ -65,7 +66,7 @@ const Footer7 = () => {
 								<h5 className="title">Resources</h5>
 								<ul>
 									<li>
-										<Link href="/contact">Contact us</Link>
+										<Link href="/contact-us">Contact us</Link>
 									</li>
 									<li>
 										<Link href="/team">Team Member</Link>
@@ -125,19 +126,19 @@ const Footer7 = () => {
 								<div className="footer-contact">
 									<ul>
 										<li>
-											<Link href="tel:10095447818">
+											<Link href="tel:${siteConfig.phone.link}">
 												<span className="icon">
 													<i className="tji-phone-2"></i>
 												</span>
-												<span className="text">+1 (009) 544-7818</span>
+												<span className="text">{siteConfig.phone.display}</span>
 											</Link>
 										</li>
 										<li>
-											<Link href="mailto:info@bexon.com">
+											<Link href="mailto:{siteConfig.email}">
 												<span className="icon">
 													<i className="tji-envelop-2"></i>
 												</span>
-												<span className="text">info@bexon.com</span>
+												<span className="text">{siteConfig.email}</span>
 											</Link>
 										</li>
 									</ul>

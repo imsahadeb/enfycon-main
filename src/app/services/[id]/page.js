@@ -1,41 +1,64 @@
-import Footer from "@/components/layout/footer/Footer";
+import Footer2 from "@/components/layout/footer/Footer2";
 import Header from "@/components/layout/header/Header";
-import ServiceDetailsMain from "@/components/layout/main/ServiceDetailsMain";
-import Cta from "@/components/sections/cta/Cta";
+import Contact2 from "@/components/sections/contacts/Contact2";
+import HeroInner from "@/components/sections/hero/HeroInner";
+import ServicesCategorized from "@/components/sections/services/ServicesCategorized";
 import BackToTop from "@/components/shared/others/BackToTop";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
-import getALlServices from "@/libs/getALlServices";
-import { notFound } from "next/navigation";
-const items = getALlServices();
+import { serviceCategories } from "@/data/servicesData";
+import { constructMetadata } from "@/libs/seo";
 
-export default async function ServiceDetails({ params }) {
-	const { id } = await params;
-
-	const isExistItem = items?.find(({ id: id1 }) => id1 === parseInt(id));
-	if (!isExistItem) {
-		notFound();
-	}
-	return (
-		<div>
-			<BackToTop />
-			<Header />
-			<Header isStickyHeader={true} />
-			<div id="smooth-wrapper">
-				<div id="smooth-content">
-					<main>
-						<HeaderSpace />
-						<ServiceDetailsMain currentItemId={parseInt(id)} />
-						<Cta />
-					</main>
-					<Footer />
-				</div>
-			</div>
-
-			<ClientWrapper />
-		</div>
-	);
-}
 export async function generateStaticParams() {
-	return items?.map(({ id }) => ({ id: id.toString() }));
+    return serviceCategories.map((category) => ({
+        id: category.id,
+    }));
+}
+
+export async function generateMetadata({ params }) {
+    const { id } = await params;
+    const category = serviceCategories.find(c => c.id === id);
+
+    if (!category) {
+        return constructMetadata({
+            title: "Service Category - enfycon",
+            description: "Discover our specialized services.",
+        });
+    }
+
+    return constructMetadata({
+        title: category.metaTitle || `${category.name} - Services - enfycon`,
+        description: category.metaDescription || category.desc || "Discover our specialized services.",
+        // You might want to map specific images if available in category data
+        // image: category.img4 
+    });
+}
+
+export default async function ServiceCategoryPage({ params }) {
+    const { id } = await params;
+    const category = serviceCategories.find(c => c.id === id);
+
+    // Fallback title if category not found (though generateStaticParams handles valid paths)
+    const pageTitle = category ? category.name : "Services";
+    const pageText = category ? category.title : "Services";
+
+    return (
+        <div>
+            <BackToTop />
+            <Header />
+            <div id="smooth-wrapper">
+                <div id="smooth-content">
+                    <main>
+                        <HeaderSpace />
+                        <HeroInner title={pageTitle} text={pageText} />
+                        <ServicesCategorized activeCategoryId={id} />
+                        <Contact2 />
+                    </main>
+                    <Footer2 />
+                </div>
+            </div>
+
+            <ClientWrapper />
+        </div>
+    );
 }

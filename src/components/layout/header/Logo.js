@@ -12,14 +12,16 @@ const Logo = ({ headerType, isStickyHeader }) => {
 							headerType === 5 ||
 							headerType === 7 ||
 							headerType === 9) &&
-						!isStickyHeader
-							? "/images/logos/logo-2.webp"
-							: "/images/logos/logo.webp"
+							!isStickyHeader
+
+							? "/images/logos/logo-large.webp"
+							: "/images/logos/logo-2.webp"
 					}
 					alt=""
-					width={544}
-					height={152}
-					style={{ height: "auto" }}
+					width={167}
+  height={48}
+					style={{ height: "48px", width: "auto" }}
+					priority={true}
 				/>
 			</Link>
 		</div>

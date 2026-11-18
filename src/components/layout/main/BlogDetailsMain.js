@@ -1,20 +1,19 @@
 import BlogDetailsPrimary from "@/components/sections/blogs/BlogDetailsPrimary";
-import HeroInner from "@/components/sections/hero/HeroInner";
-import getBlogs from "@/libs/getBlogs";
+import BlogHeroEnterprise from "@/components/sections/blogs/BlogHeroEnterprise";
 import getPreviousNextItem from "@/libs/getPreviousNextItem";
-const BlogDetailsMain = ({ currentItemId }) => {
-	const items = getBlogs();
-	const currentId = currentItemId;
-	const option = getPreviousNextItem(items, currentId);
-	const { title } = option?.currentItem || {};
+import { getAllBlogs } from "@/libs/wpBlogs";
+
+import RelatedBlogs from "./RelatedBlogs";
+
+const BlogDetailsMain = async ({ post, relatedPosts }) => {
+	const items = await getAllBlogs();
+	const option = getPreviousNextItem(items, post.id);
+
 	return (
 		<div>
-			<HeroInner
-				title={"Blog Details"}
-				text={title ? title : "Blog Details"}
-				breadcrums={[{ name: "Blogs", path: "/blogs" }]}
-			/>
-			<BlogDetailsPrimary option={option} />
+			<BlogHeroEnterprise post={post} />
+			<BlogDetailsPrimary post={post} option={option} relatedPosts={relatedPosts} />
+			{/* <RelatedBlogs blogs={relatedPosts} /> */}
 		</div>
 	);
 };

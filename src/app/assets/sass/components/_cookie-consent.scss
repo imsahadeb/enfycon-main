@@ -1,0 +1,315 @@
+// @import "../../utils/variables";
+// @import "../../utils/mixins";
+@use "../utilities" as *;
+
+.cookie-consent-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background-color: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    transition: opacity 0.3s ease;
+
+    // Default Dark Modal
+    // Default Dark Modal
+    // Default Dark Modal
+    .cookie-consent-modal {
+        background-color: #000;
+        color: #fff;
+        padding: 2rem 3rem; // Reduced vertical padding, kept horizontal
+        border-radius: 0.75rem;
+        max-width: 60rem; // Increased width significantly
+        width: 100%;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        border: 1px solid #333;
+        position: relative;
+        animation: fadeInUp 0.5s ease-out forwards;
+
+        &.customize-view {
+            background-color: #fff;
+            color: #1f2937;
+            border: 1px solid #e5e7eb;
+            max-width: 65rem; // Increased width for customize view
+
+            .logo-wrapper {
+                justify-content: space-between;
+                display: flex;
+                align-items: center;
+                border-bottom: 1px solid #e5e7eb;
+                padding-bottom: 0.75rem; // Reduced
+                margin-bottom: 1rem; // Reduced
+                width: 100%;
+
+                .close-btn {
+                    background: none;
+                    border: none;
+                    cursor: pointer;
+                    font-size: 1.75rem;
+                    color: #6b7280;
+                    padding: 0.5rem;
+                    line-height: 1;
+
+                    &:hover {
+                        color: #111;
+                    }
+                }
+            }
+
+            h2 {
+                color: #111;
+                font-size: 1.5rem;
+                margin-bottom: 0.5rem;
+            }
+
+            p {
+                color: #4b5563;
+                font-size: 0.95rem;
+                margin-bottom: 1rem; // Reduced
+            }
+        }
+
+        .logo-wrapper {
+            width: 100%;
+            margin-bottom: 1rem; // Reduced
+
+            img.dark-logo {
+                display: none;
+            }
+        }
+
+        &.customize-view .logo-wrapper {
+            img.white-logo {
+                display: none;
+            }
+
+            img.dark-logo {
+                display: block;
+                width: 130px;
+                height: auto;
+            }
+        }
+
+        h2 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem; // Reduced
+            color: #fff;
+        }
+
+        p {
+            color: #d1d5db;
+            font-size: 1rem;
+            line-height: 1.5; // Reduced line height slightly
+            margin-bottom: 1.5rem; // Reduced
+
+            a {
+                color: #3b82f6;
+                text-decoration: none;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+        }
+
+        // Cookie Options List
+        .cookie-options {
+            max-height: 55vh;
+            overflow-y: auto;
+            margin-bottom: 1.5rem;
+            padding-right: 0.5rem;
+
+            &::-webkit-scrollbar {
+                width: 6px;
+            }
+
+            &::-webkit-scrollbar-track {
+                background: #f1f1f1;
+            }
+
+            &::-webkit-scrollbar-thumb {
+                background: #888;
+                border-radius: 3px;
+            }
+
+            .cookie-option-item {
+                margin-bottom: 1.5rem;
+                padding-bottom: 1.5rem;
+                border-bottom: 1px solid #f3f4f6;
+
+                &:last-child {
+                    border-bottom: none;
+                    margin-bottom: 0;
+                    padding-bottom: 0;
+                }
+
+                .option-header {
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    margin-bottom: 0.5rem;
+
+                    h3 {
+                        margin: 0;
+                        font-size: 1.125rem;
+                        font-weight: 600;
+                        color: #111;
+                    }
+
+                    .toggle-wrapper {
+                        display: flex;
+                        align-items: center;
+                        gap: 0.75rem;
+                        font-size: 0.875rem;
+                        color: #6b7280;
+
+                        .toggle-switch {
+                            position: relative;
+                            display: inline-block;
+                            width: 3rem;
+                            height: 1.625rem;
+
+                            input {
+                                opacity: 0;
+                                width: 0;
+                                height: 0;
+
+                                &:checked+.slider {
+                                    background-color: #2563eb;
+                                }
+
+                                &:focus+.slider {
+                                    box-shadow: 0 0 1px #2563eb;
+                                }
+
+                                &:checked+.slider:before {
+                                    transform: translateX(1.375rem);
+                                }
+
+                                &:disabled+.slider {
+                                    opacity: 0.7;
+                                    cursor: not-allowed;
+                                }
+                            }
+
+                            .slider {
+                                position: absolute;
+                                cursor: pointer;
+                                top: 0;
+                                left: 0;
+                                right: 0;
+                                bottom: 0;
+                                background-color: #ccc;
+                                transition: .4s;
+                                border-radius: 1.625rem;
+
+                                &:before {
+                                    position: absolute;
+                                    content: "";
+                                    height: 1.125rem;
+                                    width: 1.125rem;
+                                    left: 0.25rem;
+                                    bottom: 0.25rem;
+                                    background-color: white;
+                                    transition: .4s;
+                                    border-radius: 50%;
+                                }
+                            }
+                        }
+                    }
+                }
+
+                p {
+                    margin: 0;
+                    color: #6b7280;
+                    font-size: 0.875rem;
+                    line-height: 1.5;
+                }
+            }
+        }
+
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            align-items: center;
+            justify-content: flex-end;
+
+            // Full width border hack because of parent padding
+            margin: 0 -3rem -2rem -3rem; // Adjusted for new padding
+            padding: 1.25rem 3rem 1.5rem 3rem; // Reduced vertical padding
+            border-top: 1px solid #333;
+            width: calc(100% + 6rem);
+            background-color: #000; // Ensure it covers backdrop if needed
+            border-radius: 0 0 0.75rem 0.75rem;
+
+            @media (min-width: 720px) {
+                flex-direction: row;
+            }
+
+            .btn-customize {
+                color: #fff;
+                font-size: 0.95rem;
+                font-weight: 500;
+                background: none;
+                border: none;
+                cursor: pointer;
+                padding: 0; // Remove padding to look like link
+                text-decoration: underline; // Explicit underline
+                text-underline-offset: 4px;
+
+                &:hover {
+                    color: #e5e7eb;
+                }
+            }
+
+            // Style override for customize view button (undoing the negative margin hack for the customize view inner part if needed, or keeping it consistent)
+            &.customize-actions {
+                border-top: 1px solid #e5e7eb;
+                margin-top: 0; // Reset for customize view if structure is different
+                margin-left: 0;
+                margin-right: 0;
+                margin-bottom: 0;
+                padding: 1.5rem 0 0 0;
+                width: 100%;
+                background-color: transparent;
+
+                .btn-accept {
+                    margin-left: auto;
+                }
+            }
+
+            .btn-accept {
+                background-color: #2563eb;
+                color: #fff;
+                font-weight: 600;
+                padding: 0.75rem 2rem;
+                font-size: 1rem;
+                border-radius: 4px; // Square corners like screenshot
+                border: none;
+                cursor: pointer;
+                transition: background-color 0.2s;
+
+                &:hover {
+                    background-color: #1d4ed8;
+                }
+            }
+        }
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translate3d(0, 40px, 0);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}

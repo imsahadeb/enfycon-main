@@ -1,4 +1,5 @@
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
+import siteConfig from "@/config/siteConfig";
 import Link from "next/link";
 
 const Footer10 = () => {
@@ -63,7 +64,7 @@ const Footer10 = () => {
 								<h5 className="title">Resources</h5>
 								<ul>
 									<li>
-										<Link href="/contact">Contact us</Link>
+										<Link href="/contact-us">Contact us</Link>
 									</li>
 									<li>
 										<Link href="/team">Team Member</Link>
@@ -96,7 +97,7 @@ const Footer10 = () => {
 										<span>993 Renner Burg, West Rond, MT 94251-030, USA.</span>
 									</div>
 									<div className="contact-item">
-										<Link href="tel:10095447818">P: +1 (009) 544-7818</Link>
+										<Link href="tel:${siteConfig.phone.link}">P: {siteConfig.phone.display}</Link>
 										<Link href="mailto:support@bexon.com">
 											M: support@bexon.com
 										</Link>
@@ -209,7 +210,7 @@ const Footer10 = () => {
 								<div className="copyright-menu">
 									<ul>
 										<li>
-											<Link href="/contact">Privacy Policy</Link>
+											<Link href="/contact-us">Privacy Policy</Link>
 										</li>
 										<li>
 											<Link href="/terms-and-conditions">

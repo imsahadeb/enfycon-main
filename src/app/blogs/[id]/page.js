@@ -1,40 +1,53 @@
-import Footer from "@/components/layout/footer/Footer";
-import Header from "@/components/layout/header/Header";
 import BlogDetailsMain from "@/components/layout/main/BlogDetailsMain";
-import Cta from "@/components/sections/cta/Cta";
-import BackToTop from "@/components/shared/others/BackToTop";
-import HeaderSpace from "@/components/shared/others/HeaderSpace";
-import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
-import getBlogs from "@/libs/getBlogs";
+import { getAllBlogs, getBlogBySlug, getRelatedPosts } from "@/libs/wpBlogs";
 import { notFound } from "next/navigation";
-const items = getBlogs();
 
 export default async function BlogDetails({ params }) {
+
+
 	const { id } = await params;
-	const isExistItem = items?.find(({ id: id1 }) => id1 === parseInt(id));
-	if (!isExistItem) {
+	const post = await getBlogBySlug(id);
+
+	if (!post) {
 		notFound();
 	}
+
+	const relatedPosts = await getRelatedPosts(post.categorySlug, post.id);
+
 	return (
-		<div>
-			<BackToTop />
-			<Header />
-			<Header isStickyHeader={true} />
-			<div id="smooth-wrapper">
-				<div id="smooth-content">
-					<main>
-						<HeaderSpace />
-						<BlogDetailsMain currentItemId={parseInt(id)} />
-						<Cta />
-					</main>
-					<Footer />
-				</div>
-			</div>
-			<ClientWrapper />
-		</div>
+		<BlogDetailsMain post={post} relatedPosts={relatedPosts} />
 	);
 }
 
-export async function generateStaticParams() {
-	return items?.map(({ id }) => ({ id: id.toString() }));
+export async function generateMetadata({ params }) {
+	const { id } = await params;
+	const post = await getBlogBySlug(id);
+
+	if (!post) {
+		return {
+			title: "Blog Not Found | enfycon",
+			description: "The requested blog post could not be found.",
+		};
+	}
+
+	return {
+		title: `${post.title} | enfycon`,
+		description: post.desc || post.title,
+		openGraph: {
+			title: post.title,
+			description: post.desc,
+			images: post.featuredImage ? [post.featuredImage] : [],
+		},
+	};
 }
+
+export async function generateStaticParams() {
+	try {
+		const items = await getAllBlogs();
+		return items?.map(({ id }) => ({ id: id.toString() })) || [];
+	} catch (error) {
+		console.error("Error generating static params for blogs:", error);
+		return [];
+	}
+}
+

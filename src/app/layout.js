@@ -15,6 +15,9 @@ import "./assets/css/meanmenu.css";
 import "./assets/css/nice-select2.css";
 import "./assets/css/odometer-theme-default.css";
 import "./globals.scss";
+import "./tailwind.css";
+import { SpeedInsights } from "@vercel/speed-insights/next"
+import { Analytics } from "@vercel/analytics/next"
 
 const bodyFont = Mona_Sans({
 	variable: "--tj-ff-body",
@@ -31,16 +34,26 @@ const headingFont = Mona_Sans({
 	display: "swap",
 });
 
-export const metadata = {
-	title: "Bexon - Corporate Business React NextJs Template",
-	description: "Bexon - Corporate Business React NextJs Template",
-};
+import { constructMetadata } from "@/libs/seo";
+
+export const metadata = constructMetadata({
+	title: "Empowering Business with Technology | enfycon",
+	description: "Empowering businesses with cutting-edge AI, robust cybersecurity, and expert IT staffing solutions. Partner with enfycon for digital transformation.",
+});
+
+import { LoadingProvider } from "@/components/shared/others/LoadingProvider";
+import CookieConsent from "@/components/shared/CookieConsent";
 
 export default function RootLayout({ children }) {
 	return (
 		<html lang="en" data-scroll-behavior="smooth" dir="ltr">
-			<body className={`${bodyFont.variable} ${headingFont.variable}`}>
-				{children}
+			<body className={`${bodyFont.variable} ${headingFont.variable}`} suppressHydrationWarning>
+				<LoadingProvider>
+					{children}
+					<CookieConsent />
+					<SpeedInsights />
+					<Analytics />
+				</LoadingProvider>
 			</body>
 		</html>
 	);

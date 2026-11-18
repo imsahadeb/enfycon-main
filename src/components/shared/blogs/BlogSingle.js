@@ -2,6 +2,7 @@
 import makePath from "@/libs/makePath";
 import makeWowDelay from "@/libs/makeWowDelay";
 import modifyNumber from "@/libs/modifyNumber";
+import sliceText from "@/libs/sliceText";
 import Image from "next/image";
 import Link from "next/link";
 import ButtonPrimary from "../buttons/ButtonPrimary";
@@ -9,19 +10,13 @@ import ButtonPrimary from "../buttons/ButtonPrimary";
 const BlogSingle = ({ blog, idx }) => {
 	const {
 		id,
-		detailsImg,
-		img = "/images/blog/blog-1.webp",
+		featuredImage,
 		title,
 		desc,
-		blogTopList,
 		category,
-		slider,
 		author,
-		popupVideo,
 		day,
 		month,
-		date,
-		comments,
 	} = blog ? blog : {};
 
 	return (
@@ -31,8 +26,26 @@ const BlogSingle = ({ blog, idx }) => {
 		>
 			<div className="blog-thumb">
 				<Link href={`/blogs/${id}`}>
-					<Image src={img} alt="" width={870} height={450} />
+					{featuredImage ? (
+						<Image
+							src={featuredImage}
+							alt={title || "Blog Image"}
+							width={870}
+							height={450}
+							unoptimized={true}
+						/>
+					) : (
+						<Image
+							src="/images/blog/blogs-backdrop.jpg"
+							alt="Fallback Blog Image"
+							width={870}
+							height={450}
+							unoptimized={true}
+						/>
+					)}
 				</Link>
+
+
 				<div className="blog-date">
 					<span className="date">{modifyNumber(day)}</span>
 					<span className="month">{month}</span>
@@ -46,19 +59,17 @@ const BlogSingle = ({ blog, idx }) => {
 						</Link>
 					</span>
 					<span>
-						By <Link href={`/blogs/${id}`}>Ellinien Loma</Link>
+						By <Link href={`/blogs/${id}`}>{author || "enfycon"}</Link>
 					</span>
 				</div>
 				<h3 className="title">
-					<Link href={`/blogs/${id}`}>{title}</Link>
+					<Link href={`/blogs/${id}`}>{sliceText(title, 60, true)}</Link>
 				</h3>
-				<p className="desc">
-					In today’s fast-paced business environment, the key to staying ahead
-					of the competition lies in embracing innovation. At [Company Name], we
-					specialize in unlocking your business’s full potential by providing
-					tailored, forward-thinking solutions that drive growth, efficiency,
-					and lasting success.
-				</p>
+
+				<div
+					className="desc"
+					dangerouslySetInnerHTML={{ __html: desc }}
+				/>
 				<ButtonPrimary
 					text={"Read More"}
 					url={`/blogs/${id}`}
@@ -68,5 +79,6 @@ const BlogSingle = ({ blog, idx }) => {
 		</article>
 	);
 };
+
 
 export default BlogSingle;
