@@ -438,4 +438,341 @@ START: Theme Slider CSS
 	}
 }
 
+/* Cinematic Auto-Advancing Hero (Out-to-In Image + Left-to-Right/Top-to-Bottom Text Reveal + Vertical 1-2-3 Stepper) */
+@keyframes heroImgOutToIn {
+	0% {
+		transform: scale(1.13);
+	}
+	100% {
+		transform: scale(1);
+	}
+}
+
+@keyframes heroRevealLTR {
+	0% {
+		opacity: 0;
+		clip-path: inset(0 100% 0 0);
+		transform: translate(-22px, -10px);
+	}
+	100% {
+		opacity: 1;
+		clip-path: inset(0 0% 0 0);
+		transform: translate(0, 0);
+	}
+}
+
+@keyframes heroCtaReveal {
+	0% {
+		opacity: 0;
+		transform: translate(-16px, 12px);
+	}
+	100% {
+		opacity: 1;
+		transform: translate(0, 0);
+	}
+}
+
+.tj-slider-section.hero-cinematic {
+	position: relative;
+	width: 100%;
+	min-height: 100vh;
+	min-height: 100svh;
+	display: flex;
+	align-items: center;
+	background-color: #040b24;
+	overflow: hidden;
+
+	.hero-bg-layers {
+		position: absolute;
+		inset: 0;
+		z-index: 1;
+		overflow: hidden;
+	}
+
+	.hero-bg-layer {
+		position: absolute;
+		inset: 0;
+		opacity: 0;
+		visibility: hidden;
+		transform: scale(1.13);
+		transition: opacity 0.8s cubic-bezier(0.4, 0, 0.2, 1), visibility 0.8s;
+		will-change: opacity, transform;
+
+		&.is-active {
+			opacity: 1;
+			visibility: visible;
+			z-index: 1;
+			animation: heroImgOutToIn 4.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+		}
+	}
+
+	.hero-bg-img {
+		object-fit: cover;
+		object-position: center 25%;
+	}
+
+	.hero-scrim {
+		position: absolute;
+		inset: 0;
+		z-index: 2;
+		background:
+			linear-gradient(
+				90deg,
+				rgba(6, 16, 66, 0.94) 0%,
+				rgba(10, 26, 94, 0.80) 40%,
+				rgba(12, 30, 88, 0.36) 72%,
+				rgba(8, 20, 62, 0.24) 100%
+			),
+			linear-gradient(
+				180deg,
+				rgba(4, 10, 38, 0.50) 0%,
+				rgba(4, 10, 38, 0.05) 30%,
+				rgba(4, 10, 38, 0.44) 100%
+			);
+
+		@media #{$sm, $xs} {
+			background: linear-gradient(
+				180deg,
+				rgba(6, 16, 66, 0.72) 0%,
+				rgba(8, 22, 82, 0.84) 55%,
+				rgba(4, 12, 48, 0.96) 100%
+			);
+		}
+	}
+
+	.hero-content-container {
+		position: relative;
+		z-index: 5;
+		width: 100%;
+		padding-top: 120px;
+		padding-bottom: 84px;
+
+		@media #{$md} {
+			padding-inline-end: 84px;
+		}
+
+		@media #{$sm, $xs} {
+			padding-top: 112px;
+			padding-bottom: 112px;
+		}
+	}
+
+	.hero-content-wrap {
+		max-width: 660px;
+
+		@media #{$md} {
+			max-width: 560px;
+		}
+	}
+
+	.hero-eyebrow {
+		display: inline-flex;
+		align-items: center;
+		gap: 14px;
+		font-size: 13px;
+		font-weight: var(--tj-fw-sbold);
+		letter-spacing: 0.16em;
+		text-transform: uppercase;
+		color: rgba(255, 255, 255, 0.92);
+		margin-bottom: 22px;
+		opacity: 0;
+		animation: heroRevealLTR 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.05s forwards;
+
+		&::before {
+			content: "";
+			width: 34px;
+			height: 1.5px;
+			background-color: var(--tj-color-common-white);
+			flex-shrink: 0;
+		}
+
+		@media #{$sm, $xs} {
+			font-size: 11.5px;
+			gap: 10px;
+			margin-bottom: 16px;
+
+			&::before {
+				width: 24px;
+			}
+		}
+	}
+
+	.hero-title {
+		font-family: var(--tj-ff-heading);
+		font-size: clamp(36px, 5vw, 68px);
+		font-weight: var(--tj-fw-bold);
+		line-height: 1.07;
+		letter-spacing: -0.028em;
+		color: var(--tj-color-common-white);
+		margin-bottom: 24px;
+
+		.hero-title-line {
+			display: block;
+			opacity: 0;
+			animation: heroRevealLTR 0.78s cubic-bezier(0.22, 1, 0.36, 1) calc(0.16s + var(--line-index, 0) * 0.14s) forwards;
+			will-change: clip-path, transform, opacity;
+		}
+
+		@media #{$sm, $xs} {
+			font-size: clamp(34px, 9.2vw, 44px);
+			line-height: 1.1;
+			margin-bottom: 18px;
+		}
+	}
+
+	.hero-desc {
+		font-size: 17.5px;
+		line-height: 1.62;
+		color: rgba(232, 238, 250, 0.88);
+		max-width: 540px;
+		margin-bottom: 36px;
+		opacity: 0;
+		animation: heroRevealLTR 0.82s cubic-bezier(0.22, 1, 0.36, 1) 0.48s forwards;
+
+		@media #{$sm, $xs} {
+			font-size: 15.5px;
+			line-height: 1.58;
+			margin-bottom: 28px;
+		}
+	}
+
+	.hero-cta-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 16px;
+		opacity: 0;
+		animation: heroCtaReveal 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.64s forwards;
+
+		@media #{$xs} {
+			flex-direction: column;
+			align-items: stretch;
+
+			.tj-primary-btn {
+				width: 100%;
+			}
+		}
+	}
+
+	/* Vertical Numbered Stepper (Desktop & Tablet) -> Horizontal Bottom Stepper (Mobile) */
+	.hero-stepper {
+		position: absolute;
+		inset-inline-end: 56px;
+		top: 52%;
+		transform: translateY(-50%);
+		z-index: 10;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+
+		@media #{$xl, $lg} {
+			inset-inline-end: 28px;
+		}
+
+		@media #{$md} {
+			inset-inline-end: 24px;
+		}
+
+		@media #{$sm, $xs} {
+			inset-inline-end: auto;
+			inset-inline-start: 20px;
+			top: auto;
+			bottom: 32px;
+			transform: none;
+			flex-direction: row;
+		}
+	}
+
+	.hero-stepper-node {
+		width: 42px;
+		height: 42px;
+		border-radius: 50%;
+		border: 1.5px solid rgba(255, 255, 255, 0.72);
+		background-color: rgba(6, 16, 54, 0.24);
+		-webkit-backdrop-filter: blur(6px);
+		backdrop-filter: blur(6px);
+		color: var(--tj-color-common-white);
+		font-family: var(--tj-ff-heading);
+		font-size: 14px;
+		font-weight: var(--tj-fw-sbold);
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		cursor: pointer;
+		padding: 0;
+		transition:
+			background-color 0.3s ease,
+			border-color 0.3s ease,
+			box-shadow 0.3s ease,
+			transform 0.25s ease;
+
+		&:hover {
+			border-color: var(--tj-color-common-white);
+			background-color: rgba(67, 97, 238, 0.45);
+			transform: scale(1.06);
+		}
+
+		&:focus-visible {
+			outline: 2.5px solid #7c96ff;
+			outline-offset: 3px;
+		}
+
+		&.is-active {
+			background-color: var(--tj-color-theme-primary);
+			border-color: var(--tj-color-theme-primary);
+			box-shadow: 0 0 0 5px rgba(67, 97, 238, 0.28);
+		}
+
+		@media #{$md} {
+			width: 38px;
+			height: 38px;
+			font-size: 13px;
+		}
+
+		@media #{$sm, $xs} {
+			width: 36px;
+			height: 36px;
+			font-size: 13px;
+		}
+	}
+
+	.hero-stepper-line {
+		width: 1.5px;
+		height: 22px;
+		background-color: rgba(255, 255, 255, 0.38);
+		transition: background-color 0.3s ease;
+
+		&.is-active {
+			background-color: rgba(124, 150, 255, 0.85);
+		}
+
+		@media #{$sm, $xs} {
+			width: 22px;
+			height: 1.5px;
+		}
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tj-slider-section.hero-cinematic {
+		.hero-bg-layer,
+		.hero-bg-layer.is-active,
+		.hero-eyebrow,
+		.hero-title,
+		.hero-title-line,
+		.hero-desc,
+		.hero-cta-row {
+			animation: none !important;
+			transition: none !important;
+			opacity: 1;
+			clip-path: none;
+			transform: none;
+		}
+
+		.hero-bg-layer:not(.is-active) {
+			opacity: 0;
+		}
+	}
+}
+
 /* !END: Slider CSS */

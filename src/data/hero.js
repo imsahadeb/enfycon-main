@@ -1,39 +1,35 @@
 export const heroSlides = [
     {
         subtitle: "Artificial Intelligence",
-        title: (
-            <>
-                Personalized AI Services
-            </>
-        ),
-        desc: "Leveraging advanced Artificial Intelligence to drive innovation and streamline your business operations.",
+        title: "Personalized AI & Enterprise Solutions",
+        titleLines: ["Personalized AI &", "Enterprise Solutions"],
+        desc: "Leveraging autonomous AI workflows, intelligent platforms, and modern engineering to streamline mission-critical business operations.",
         img: "/images/hero/ai.jpeg",
         thumbImg: "/images/hero/ai_80x80.jpg",
-        slug: "ai-agentic-solutions"
+        slug: "ai-allied-services",
+        ctaText: "Let's Talk With Us",
+        secondaryText: "Explore AI Services",
     },
     {
         subtitle: "Cyber Security",
-        title: (
-            <>
-                Cyber Security
-            </>
-        ),
-        desc: "Protecting your digital assets with robust security measures to ensure business continuity and safety.",
+        title: "Resilient Security Solutions For Your Enterprise",
+        titleLines: ["Resilient Security", "Solutions For", "Your Enterprise"],
+        desc: "Protecting digital assets, cloud workloads, and AI pipelines with proactive security assessments and continuous enterprise defense.",
         img: "/images/hero/cyber.jpg",
         thumbImg: "/images/hero/cyber_80x80.jpg",
-        slug: "security-assessment"
+        slug: "cybersecurity-services",
+        ctaText: "Let's Talk With Us",
+        secondaryText: "Explore Security",
     },
     {
-        subtitle: "Talent Acquisition",
-        title: (
-            <>
-                Technology Hiring Solutions
-            </>
-        ),
-        desc: "Providing exceptional technology hiring solutions for both US and domestic markets to meet your workforce needs.",
+        subtitle: "Technology Hiring Solutions",
+        title: "Enterprise AI & Technology Partners For Your Business",
+        titleLines: ["Enterprise AI &", "Technology Partners", "For Your Business"],
+        desc: "Delivering specialized technology hiring solutions and dedicated engineering teams across US and global markets.",
         img: "/images/hero/it-stuffing.jpg",
         thumbImg: "/images/hero/it-staffing_80x80.jpg",
-        slug: "us-it-staffing"
+        slug: "it-professional-staffing",
+        ctaText: "Let's Talk With Us",
+        secondaryText: "Explore Staffing",
     },
-
 ];

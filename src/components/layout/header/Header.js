@@ -14,7 +14,13 @@ const Header = ({ isStickyHeader = false }) => {
 	const [isSearchOpen, setIsSearchOpen] = useState(false);
 	const [isContactOpen, setIsContactOpen] = useState(false);
 	const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-	const isSticky = useIsSticky(isStickyHeader);
+	const isScrolled = useIsSticky(40, !isStickyHeader);
+
+	// Legacy pages sometimes mount a second <Header isStickyHeader={true} />;
+	// the primary header is already fixed and morphs smoothly on scroll.
+	if (isStickyHeader) {
+		return null;
+	}
 
 	const handleContactTogglerClick = () => {
 		setIsContactOpen(true);
@@ -22,6 +28,13 @@ const Header = ({ isStickyHeader = false }) => {
 
 	const handleMobileTogglerClick = () => {
 		setIsMobileMenuOpen(true);
+	};
+
+	const handleKeyToggle = (e, handler) => {
+		if (e.key === "Enter" || e.key === " ") {
+			e.preventDefault();
+			handler();
+		}
 	};
 
 	return (
@@ -46,9 +59,7 @@ const Header = ({ isStickyHeader = false }) => {
 			></div>
 
 			<header
-				className={`header-area header-2 section-gap-x ${isStickyHeader
-					? `header-duplicate header-sticky ${isSticky ? "sticky" : ""}`
-					: "header-absolute"
+				className={`header-area header-2 section-gap-x header-absolute ${isScrolled ? "is-scrolled" : ""
 					}`}
 			>
 				<div className="container-fluid">
@@ -56,7 +67,7 @@ const Header = ({ isStickyHeader = false }) => {
 						<div className="col-12">
 							<div className="header-wrapper">
 								{/* Site Logo */}
-								<Logo headerType={2} isStickyHeader={isStickyHeader} />
+								<Logo headerType={2} isStickyHeader={isScrolled} />
 
 								{/* Navigation */}
 								<Navbar />
@@ -66,6 +77,9 @@ const Header = ({ isStickyHeader = false }) => {
 									{/* Search */}
 									<div className="header-search">
 										<button
+											type="button"
+											aria-label="Open search"
+											aria-expanded={isSearchOpen}
 											className={`search ${isSearchOpen ? "search-hide" : ""}`}
 											onClick={() => setIsSearchOpen(true)}
 										>
@@ -73,6 +87,7 @@ const Header = ({ isStickyHeader = false }) => {
 										</button>
 										<button
 											type="button"
+											aria-label="Close search"
 											className={`search_close_btn ${isSearchOpen ? "close-show" : ""
 												}`}
 											onClick={() => setIsSearchOpen(false)}
@@ -110,8 +125,13 @@ const Header = ({ isStickyHeader = false }) => {
 
 									{/* Offcanvas Menu Toggle */}
 									<div
+										role="button"
+										tabIndex={0}
+										aria-label="Open quick contact menu"
+										aria-expanded={isContactOpen}
 										className="menu_bar menu_offcanvas d-none d-lg-inline-flex"
 										onClick={handleContactTogglerClick}
+										onKeyDown={(e) => handleKeyToggle(e, handleContactTogglerClick)}
 									>
 										<span></span>
 										<span></span>
@@ -121,8 +141,13 @@ const Header = ({ isStickyHeader = false }) => {
 
 								{/* Mobile Menu Bar */}
 								<div
+									role="button"
+									tabIndex={0}
+									aria-label="Open navigation menu"
+									aria-expanded={isMobileMenuOpen}
 									className="menu_bar mobile_menu_bar d-lg-none"
 									onClick={handleMobileTogglerClick}
+									onKeyDown={(e) => handleKeyToggle(e, handleMobileTogglerClick)}
 								>
 									<span></span>
 									<span></span>

@@ -1,42 +1,30 @@
 "use client";
 
 import { useEffect, useState } from "react";
-const useIsSticky = isStickyHeader => {
-	const [isSticky, setIsSticky] = useState(false);
 
-	// sticky header related
+const useIsSticky = (threshold = 40, enabled = true) => {
+	const [isScrolled, setIsScrolled] = useState(false);
+
 	useEffect(() => {
-		let lastScrollTop = 0;
-		const handleScroll = () => {
-			const st = window.scrollY;
-			if (st > 500) {
-				if (st > lastScrollTop) {
-					// Scrolling down → remove sticky
-					setIsSticky(false);
-				} else {
-					// Scrolling up → add sticky
-
-					setIsSticky(true);
-				}
-			} else {
-				// Reset when near top
-				setIsSticky(false);
-			}
-
-			lastScrollTop = st;
-		};
-		if (isStickyHeader) {
-			handleScroll();
-			window.addEventListener("scroll", handleScroll);
+		if (!enabled) {
+			setIsScrolled(false);
+			return;
 		}
 
-		return () => {
-			if (isStickyHeader) {
-				window.removeEventListener("scroll", handleScroll);
-			}
+		const handleScroll = () => {
+			const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+			setIsScrolled(scrollTop > threshold);
 		};
-	}, [isStickyHeader]);
-	return isSticky;
+
+		handleScroll();
+		window.addEventListener("scroll", handleScroll, { passive: true });
+
+		return () => {
+			window.removeEventListener("scroll", handleScroll);
+		};
+	}, [threshold, enabled]);
+
+	return isScrolled;
 };
 
 export default useIsSticky;
