@@ -1,6 +1,6 @@
 export const heroSlides = [
     {
-        subtitle: "IT Staffing Solutions",
+        subtitle: "IT Consulting & Staffing",
         title: "Enterprise IT Staffing Built For Speed And Scale",
         titleLines: ["Enterprise IT Staffing", "Built For Speed And Scale"],
         desc: "Delivering pre-vetted senior software engineers, cloud architects, and dedicated technical pods across US and global markets with rapid turnaround.",
@@ -24,7 +24,7 @@ export const heroSlides = [
         secondaryText: "Explore AI Solutions",
     },
     {
-        subtitle: "Blue Collar Workforce Sectors",
+        subtitle: "Blue Collar Workforce ",
         title: "On-Demand Skilled Workforce For Industrial Sectors",
         titleLines: ["On-Demand Skilled Workforce", "For Industrial Sectors"],
         desc: "Supplying verified operators, technicians, and floor teams across manufacturing, warehousing, construction, and global logistics.",
