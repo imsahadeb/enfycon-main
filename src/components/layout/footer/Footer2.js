@@ -27,7 +27,7 @@ const Footer2 = () => {
 							<div className="footer-widget footer-col-1">
 								<div className="logo-area mb-4">
 									<Link href="/">
-										<img src={siteConfig.logoLight} alt="Alcalix System Inc." />
+										<img src={siteConfig.logoLight} alt="Alcalix" />
 									</Link>
 								</div>
 								<p className="desc mb-4">

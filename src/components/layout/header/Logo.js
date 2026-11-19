@@ -10,9 +10,9 @@ const Logo = () => {
 			<Link className="logo" href="/">
 				<Image
 					src={siteConfig.logoLight}
-					alt="Alcalix System Inc."
-					width={198}
-					height={48}
+					alt="Alcalix"
+					width={260}
+					height={56}
 					className="brand-logo-img"
 					priority={true}
 				/>

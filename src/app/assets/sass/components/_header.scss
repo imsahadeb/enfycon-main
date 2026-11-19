@@ -65,12 +65,12 @@ START: Theme Header CSS
 				}
 
 				.site_logo .logo .brand-logo-img {
-					height: 34px;
+					height: 48px;
 				}
 			}
 
 			.site_logo .logo .brand-logo-img {
-				height: 38px;
+				height: 56px;
 				transition: height 0.7s cubic-bezier(0.4, 0, 0.2, 1);
 			}
 
@@ -204,10 +204,14 @@ START: Theme Header CSS
 						padding: 0 20px;
 						border-radius: 0;
 					}
+
+					.site_logo .logo .brand-logo-img {
+						height: 44px;
+					}
 				}
 
 				.site_logo .logo .brand-logo-img {
-					height: 32px;
+					height: 50px;
 				}
 
 				.mainmenu > ul {
@@ -256,10 +260,14 @@ START: Theme Header CSS
 						padding: 10px 18px;
 						border-radius: 0;
 					}
+
+					.site_logo .logo .brand-logo-img {
+						height: 40px;
+					}
 				}
 
 				.site_logo .logo .brand-logo-img {
-					height: 32px;
+					height: 46px;
 				}
 
 				.menu_bar.mobile_menu_bar {
@@ -289,10 +297,14 @@ START: Theme Header CSS
 						padding: 9px 14px;
 						border-radius: 0;
 					}
+
+					.site_logo .logo .brand-logo-img {
+						height: 34px;
+					}
 				}
 
 				.site_logo .logo .brand-logo-img {
-					height: 28px;
+					height: 38px;
 				}
 
 				.menu_bar.mobile_menu_bar {
@@ -471,7 +483,7 @@ START: Theme Header CSS
 		}
 
 		.brand-logo-img {
-			height: 40px;
+			height: 56px;
 			width: auto;
 			max-width: 100%;
 			display: block;
@@ -480,19 +492,19 @@ START: Theme Header CSS
 
 		@media #{$lg} {
 			.brand-logo-img {
-				height: 36px;
+				height: 48px;
 			}
 		}
 
 		@media #{$md, $sm} {
 			.brand-logo-img {
-				height: 34px;
+				height: 44px;
 			}
 		}
 
 		@media #{$xs} {
 			.brand-logo-img {
-				height: 30px;
+				height: 38px;
 			}
 		}
 	}

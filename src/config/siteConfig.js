@@ -26,8 +26,8 @@ export const siteConfig = {
     regions: ["USA", "India", "UAE"],
 
     // Brand Assets
-    logo: "/images/logos/Alcalix System Inc. Logo.png",
-    logoLight: "/images/logos/alcalix-logo-white.png",
+    logo: "/logo/horizontal/png/alcalix-horizontal-color-1600.png",
+    logoLight: "/logo/horizontal/png/alcalix-horizontal-reversed-transparent-1600.png",
 
     // API Configuration
     blogApiUrl: (process.env.NEXT_PUBLIC_WORDPRESS_API_URL || "https://wp.enfyjobs.com").replace(/\/$/, ""),

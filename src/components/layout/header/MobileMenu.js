@@ -24,7 +24,7 @@ const MobileMenu = ({ isMobileMenuOpen, setIsMobileMenuOpen }) => {
 						<div className="hamburger_top d-flex align-items-center justify-content-between">
 							<div className="hamburger_logo">
 								<Link href="/" className="mobile_logo">
-									<img src={siteConfig.logoLight} alt="Alcalix System Inc." />
+									<img src={siteConfig.logoLight} alt="Alcalix" />
 								</Link>
 							</div>
 							<div className="hamburger_close">

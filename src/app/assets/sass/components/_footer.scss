@@ -83,6 +83,16 @@ START: Theme Footer CSS
 	}
 
 	&.footer-col-1 {
+		.logo-area {
+			max-width: 180px;
+
+			img {
+				max-height: 44px;
+				width: auto;
+				object-fit: contain;
+			}
+		}
+
 		.footer-text {
 			p {
 				color: var(--tj-color-text-body-2);
