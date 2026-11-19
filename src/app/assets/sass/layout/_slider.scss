@@ -708,19 +708,19 @@ START: Theme Slider CSS
 
 		&:hover {
 			border-color: var(--tj-color-common-white);
-			background-color: rgba(67, 97, 238, 0.45);
+			background-color: rgba(224, 56, 79, 0.45);
 			transform: scale(1.06);
 		}
 
 		&:focus-visible {
-			outline: 2.5px solid #7c96ff;
+			outline: 2.5px solid #ff6b7d;
 			outline-offset: 3px;
 		}
 
 		&.is-active {
 			background-color: var(--tj-color-theme-primary);
 			border-color: var(--tj-color-theme-primary);
-			box-shadow: 0 0 0 5px rgba(67, 97, 238, 0.28);
+			box-shadow: 0 0 0 5px rgba(224, 56, 79, 0.32);
 		}
 
 		@media #{$md} {
@@ -743,7 +743,7 @@ START: Theme Slider CSS
 		transition: background-color 0.3s ease;
 
 		&.is-active {
-			background-color: rgba(124, 150, 255, 0.85);
+			background-color: rgba(224, 56, 79, 0.85);
 		}
 
 		@media #{$sm, $xs} {

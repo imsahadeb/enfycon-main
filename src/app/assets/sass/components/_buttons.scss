@@ -17,9 +17,9 @@
 	letter-spacing: -0.01em;
 	padding: 15px 26px;
 	text-align: center;
-	border-radius: 14px 4px 14px 4px;
-	border: 1px solid rgba(255, 255, 255, 0.08);
-	box-shadow: 0 10px 24px rgba(67, 97, 238, 0.28);
+	border-radius: 8px;
+	border: 1px solid rgba(255, 255, 255, 0.12);
+	box-shadow: 0 8px 22px rgba(224, 56, 79, 0.28);
 	line-height: 1;
 	z-index: 2;
 	overflow: hidden;
@@ -37,7 +37,7 @@
 		content: "";
 		position: absolute;
 		inset: 0;
-		background-color: #2643c8;
+		background-color: #c8243a;
 		transform: scaleX(0);
 		transform-origin: right center;
 		transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
@@ -79,8 +79,8 @@
 
 	&:hover {
 		color: var(--tj-color-common-white);
-		transform: translateY(-1px);
-		box-shadow: 0 12px 28px rgba(38, 67, 200, 0.36);
+		transform: translateY(-2px);
+		box-shadow: 0 12px 28px rgba(224, 56, 79, 0.40);
 
 		&::before {
 			transform: scaleX(1);
@@ -105,14 +105,14 @@
 	}
 
 	&:focus-visible {
-		outline: 2.5px solid #7c96ff;
+		outline: 2.5px solid #ff6b7d;
 		outline-offset: 3px;
 	}
 
 	&.btn-dark {
-		background-color: #0e1538;
+		background-color: #081022;
 		color: var(--tj-color-common-white);
-		box-shadow: 0 8px 20px rgba(14, 21, 56, 0.24);
+		box-shadow: 0 8px 20px rgba(8, 16, 34, 0.32);
 
 		&::before {
 			background-color: var(--tj-color-theme-primary);
@@ -131,6 +131,7 @@
 		background-color: transparent;
 		color: var(--tj-color-heading-primary);
 		border: 1.5px solid var(--tj-color-border-1);
+		border-radius: 8px;
 		box-shadow: none;
 
 		&::before {
@@ -152,19 +153,20 @@
 	&.btn-outline-light {
 		background-color: rgba(255, 255, 255, 0.06);
 		color: var(--tj-color-common-white);
-		border: 1.5px solid rgba(255, 255, 255, 0.34);
+		border: 1.5px solid rgba(255, 255, 255, 0.32);
+		border-radius: 8px;
 		-webkit-backdrop-filter: blur(8px);
 		backdrop-filter: blur(8px);
 		box-shadow: none;
 
 		&::before {
-			background-color: rgba(255, 255, 255, 0.16);
+			background-color: rgba(224, 56, 79, 0.22);
 		}
 
 		&:hover {
 			color: var(--tj-color-common-white);
-			border-color: rgba(255, 255, 255, 0.62);
-			box-shadow: 0 10px 24px rgba(2, 8, 40, 0.24);
+			border-color: rgba(224, 56, 79, 0.65);
+			box-shadow: 0 10px 24px rgba(8, 16, 34, 0.32);
 		}
 	}
 
