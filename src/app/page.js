@@ -16,10 +16,12 @@ import BackToTop from "@/components/shared/others/BackToTop";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { getAllBlogs } from "@/libs/wpBlogs";
 
-export const metadata = {
-	title: "Enterprise AI, Cybersecurity & IT Staffing Solutions | Alcalix",
-	description: "Empowering businesses with cutting-edge AI, robust cybersecurity, and expert IT staffing solutions. Partner with Alcalix Systems Inc. for digital transformation.",
-};
+import { constructMetadata } from "@/libs/seo";
+
+export const metadata = constructMetadata({
+	title: "IT Staffing, Workforce & Enterprise AI Solutions | Alcalix",
+	description: "Delivering specialized IT staffing, industrial workforce solutions, and enterprise AI systems. Partner with Alcalix Systems Inc. for talent and technology transformation.",
+});
 
 export default async function Home() {
 	// Temporary delay removed

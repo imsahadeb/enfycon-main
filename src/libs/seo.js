@@ -1,6 +1,6 @@
 export function constructMetadata({
-    title = "Empowering Business with Technology | Alcalix",
-    description = "Empowering businesses with cutting-edge AI, robust cybersecurity, and expert IT staffing solutions. Partner with Alcalix Systems Inc. for digital transformation.",
+    title = "IT Staffing, Workforce & Enterprise AI Solutions | Alcalix",
+    description = "Delivering specialized IT staffing, industrial workforce solutions, and enterprise AI systems. Partner with Alcalix Systems Inc. for talent and technology transformation.",
     image = "/images/og-image.jpg", // Make sure to add a default OG image to your public folder
     icons = "/favicon.ico",
     noIndex = false,

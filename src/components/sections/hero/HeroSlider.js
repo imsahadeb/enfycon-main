@@ -93,7 +93,7 @@ const HeroSlider = ({ slides = [] }) => {
 							/>
 							<ButtonPrimary
 								text={currentSlide.secondaryText || "Explore Services"}
-								url={currentSlide.slug ? `/services/${currentSlide.slug}` : "/services"}
+								url={currentSlide.secondaryUrl || (currentSlide.slug ? (currentSlide.slug.startsWith('/') ? currentSlide.slug : `/services/${currentSlide.slug}`) : "/services")}
 								className="btn-outline-light"
 							/>
 						</div>
