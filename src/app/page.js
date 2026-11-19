@@ -34,18 +34,7 @@ export default async function Home() {
 				<div id="smooth-content">
 					<main>
 						<Hero2 />
-						<About3 />
-						<Services6 />
-					
-						<Industries6 />
-					
-
-						<Products2 />
-						<Process />
-
-						{/* <Team1 /> */}
-						{/* <PricingPlan /> */}
-						<Blogs2 blogs={blogs} />
+						
 						<Testimonials2 />
 						<Faq2 type={2} />
 					</main>
