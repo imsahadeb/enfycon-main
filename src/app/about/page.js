@@ -6,7 +6,6 @@ import AboutWhatWeDo from "@/components/sections/about/AboutWhatWeDo";
 import AboutServicesProvide from "@/components/sections/about/AboutServicesProvide";
 import AboutCompanyLocation from "@/components/sections/about/AboutCompanyLocation";
 import BackToTop from "@/components/shared/others/BackToTop";
-import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { constructMetadata } from "@/libs/seo";
 
@@ -24,7 +23,6 @@ export default function About() {
 			<div id="smooth-wrapper">
 				<div id="smooth-content">
 					<main>
-						<HeaderSpace />
 						<FullScreenHero
 							title={"About Alcalix Systems Inc."}
 							text={[
