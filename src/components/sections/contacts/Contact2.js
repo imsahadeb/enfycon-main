@@ -73,7 +73,7 @@ const Contact2 = () => {
 								<div className="location-indicator loc-1">
 									<div className="location-tooltip">
 										<span>Head office:</span>
-										<p>3921 Long Prairie Road, Building 5, Flower Mound, TX 75028, USA.</p>
+									<p>180 State Street, Suite 225, Southlake, TX, 76092.</p>
 										<Link href="tel:+12012017078">P: +1 (201) 201-7078</Link>
 										<Link href="mailto:office@enfycon.com">
 											M: office@enfycon.com

@@ -1,18 +1,17 @@
 import Footer2 from "@/components/layout/footer/Footer2";
 import Header from "@/components/layout/header/Header";
-import HeroInner from "@/components/sections/hero/HeroInner";
-import LocationSection from "@/components/sections/contacts/LocationSection";
-import ContactFormCustom from "@/components/sections/contacts/ContactFormCustom";
 import BackToTop from "@/components/shared/others/BackToTop";
-import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
-
 import { constructMetadata } from "@/libs/seo";
-import Contact2 from "@/components/sections/contacts/Contact2";
+
+import ContactHeroHub from "@/components/sections/contacts/ContactHeroHub";
+import ContactTeamsGrid from "@/components/sections/contacts/ContactTeamsGrid";
+import ContactProcessSteps from "@/components/sections/contacts/ContactProcessSteps";
+import ContactHeadquartersMap from "@/components/sections/contacts/ContactHeadquartersMap";
 
 export const metadata = constructMetadata({
-    title: "Get Expert IT & AI Consultation | enfycon Contact",
-    description: "Get in touch with enfycon. Our global presence ensures local excellence in delivering top-notch solutions.",
+    title: "Contact Us | Alcalix Enterprise IT & AI Solutions",
+    description: "Get in touch with Alcalix. Enterprise talent, consulting, and AI systems headquartered in Southlake, Texas.",
     image: "/images/bg/service-banner.jpg",
 });
 
@@ -25,13 +24,10 @@ export default function ContactUs() {
             <div id="smooth-wrapper">
                 <div id="smooth-content">
                     <main>
-                        <HeaderSpace />
-                           <Contact2 />
-                        {/* <HeroInner title={"Contact Us"} text={"Contact Us"} /> */}
-
-                        <LocationSection />
-                     
-                        {/* <ContactFormCustom /> */}
+                        <ContactHeroHub />
+                        <ContactTeamsGrid />
+                        <ContactProcessSteps />
+                        <ContactHeadquartersMap />
                     </main>
                     <Footer2 />
                 </div>

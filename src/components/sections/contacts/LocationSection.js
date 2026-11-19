@@ -5,7 +5,7 @@ import Link from "next/link";
 const locations = [
     {
         title: "Texas(HQ), USA",
-        address: "3921 Long Prairie Road, Building 5, Flower Mound, TX 75208",
+        address: "180 State Street, Suite 225, Southlake, TX, 76092",
         phone: "+1 201.201.7878",
         email: "texas@enfycon.com",
         image: "/images/locations/texas.png",
