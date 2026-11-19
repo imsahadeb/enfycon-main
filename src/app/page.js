@@ -1,7 +1,6 @@
 import Footer2 from "@/components/layout/footer/Footer2";
 import Header from "@/components/layout/header/Header";
 import About3 from "@/components/sections/about/About3";
-import Brands2 from "@/components/sections/brands/Brands2";
 import Hero2 from "@/components/sections/hero/Hero2";
 import dynamic from "next/dynamic";
 
@@ -35,7 +34,6 @@ export default async function Home() {
 				<div id="smooth-content">
 					<main>
 						<Hero2 />
-						<Brands2 />
 						<About3 />
 						<Services6 />
 					

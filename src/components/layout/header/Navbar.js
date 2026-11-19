@@ -11,15 +11,13 @@ const Navbar = ({ headerType, isStickyHeader }) => {
 	const router = useRouter();
 	const makeActiveLink = useActiveLink();
 	const navItems = getNavItems();
-	const homeNav = makeActiveLink(navItems[0]);
-	const aboutNav = makeActiveLink(navItems[1]);
-	const serviceNav = makeActiveLink(navItems[2]);
-	const industriesNav = makeActiveLink(navItems[3]);
-	const productsNav = makeActiveLink(navItems[4]);
-	const companyNav = makeActiveLink(navItems[5]);
-	const contactNav = makeActiveLink(navItems[6]);
-	const blogsNav = makeActiveLink(navItems[7]);
-
+	const homeNav = makeActiveLink(navItems.find((item) => item.id === 1));
+	const aboutNav = makeActiveLink(navItems.find((item) => item.id === 2));
+	const serviceNav = makeActiveLink(navItems.find((item) => item.id === 3));
+	const industriesNav = makeActiveLink(navItems.find((item) => item.id === 4));
+	const companyNav = makeActiveLink(navItems.find((item) => item.id === 6));
+	const contactNav = makeActiveLink(navItems.find((item) => item.id === 7));
+	const blogsNav = makeActiveLink(navItems.find((item) => item.id === 8));
 	const handleScroll = (e, href) => {
 		e.preventDefault();
 		const [path, hash] = href.split("#");
@@ -40,57 +38,11 @@ const Navbar = ({ headerType, isStickyHeader }) => {
 			<nav id="mobile-menu" className="mainmenu">
 				<ul>
 					{/* About Us */}
-					<li
-						className={`has-dropdown ${aboutNav?.isActive ? "current-menu-ancestor" : ""
-							}`}
-					>
-						<Link href={aboutNav?.path ? aboutNav?.path : "#"}>
+					<li className={aboutNav?.isActive ? "active current-menu-ancestor" : ""}>
+						<Link href={aboutNav?.path ? aboutNav?.path : "/about"}>
 							{aboutNav?.name ? aboutNav?.name : "About us"}
 						</Link>
-						<ul className="sub-menu mega-menu mega-menu-about mega-menu-pages">
-							<li>
-								<div className="mega-menu-wrapper">
-									{aboutNav?.submenu?.length
-										? aboutNav?.submenu?.map((section, idx) => (
-											<div key={idx} className="mega-menu-pages-single mega-menu-service-col">
-												<div className="mega-menu-pages-single-inner">
-													<h6 className="mega-menu-title">
-														{section?.name}
-													</h6>
-													<div className="mega-menu-list">
-														{section?.items?.length
-															? section?.items?.map((item, idx2) => (
-																<Link
-																	key={100 + idx2}
-																	href={item?.path ? item?.path : "/"}
-																	className={`mega-menu-service-single ${item?.isActive ? "active" : ""}`}
-																	onClick={(e) => handleScroll(e, item?.path)}
-																>
-																	<span className="mega-menu-service-icon">
-																		<i
-																			className={item?.icon ? item?.icon : "tji-service-1"}
-																		></i>
-																	</span>
-																	<span className="mega-menu-service-title">
-																		{item?.name}
-																	</span>
-																	<span className="mega-menu-service-nav">
-																		<i className="tji-arrow-right-long"></i>
-																		<i className="tji-arrow-right-long"></i>
-																	</span>
-																</Link>
-															))
-															: ""}
-													</div>
-												</div>
-											</div>
-										))
-										: ""}
-								</div>
-							</li>
-						</ul>
 					</li>
-
 					{/* Services */}
 					<li
 						className={`has-dropdown ${serviceNav?.isActive ? "current-menu-ancestor" : ""
@@ -174,55 +126,6 @@ const Navbar = ({ headerType, isStickyHeader }) => {
 																{item?.name
 																	? item?.name
 																	: "Industry"}
-															</span>
-															<span className="mega-menu-service-nav">
-																<i className="tji-arrow-right-long"></i>
-																<i className="tji-arrow-right-long"></i>
-															</span>
-														</Link>
-													))
-													: ""}
-											</div>
-										</div>
-									</div>
-								</div>
-							</li>
-						</ul>
-					</li>
-
-					{/* Products */}
-					<li
-						className={`has-dropdown ${productsNav?.isActive ? "current-menu-ancestor" : ""
-							}`}
-					>
-						<Link href={productsNav?.path ? productsNav?.path : "#"}>
-							{productsNav?.name}
-						</Link>
-						<ul className="sub-menu mega-menu mega-menu-pages" style={{ width: "auto" }}>
-							<li>
-								<div className="mega-menu-wrapper">
-									<div className="mega-menu-pages-single mega-menu-service-col" style={{ borderInlineStart: "none" }}>
-										<div className="mega-menu-pages-single-inner">
-											<div className="mega-menu-list">
-												{productsNav?.submenu?.length
-													? productsNav?.submenu?.map((item, idx) => (
-														<Link
-															key={idx}
-															href={item?.path ? item?.path : "/"}
-															className="mega-menu-service-single"
-															style={{ borderBottom: idx < productsNav?.submenu?.length - 1 ? "1px solid var(--tj-color-border-1)" : "none" }}
-														>
-															<span className="mega-menu-service-icon">
-																<i
-																	className={
-																		item?.icon ? item?.icon : "tji-industry"
-																	}
-																></i>
-															</span>
-															<span className="mega-menu-service-title">
-																{item?.name
-																	? item?.name
-																	: "Product"}
 															</span>
 															<span className="mega-menu-service-nav">
 																<i className="tji-arrow-right-long"></i>

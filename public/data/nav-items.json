@@ -7,87 +7,7 @@
 	{
 		"id": 2,
 		"name": "About us",
-		"path": "/about",
-		"submenu": [
-			{
-				"id": 1,
-				"name": "Our Story",
-				"items": [
-					{
-						"id": 1,
-						"name": "Building Success Together",
-						"icon": "fa-light fa-handshake",
-						"path": "/about#building-success-together"
-					},
-					{
-						"id": 2,
-						"name": "Founder's Story",
-						"icon": "fa-light fa-user-tie",
-						"path": "/about#founders-story"
-					},
-					{
-						"id": 3,
-						"name": "Our Journey",
-						"icon": "fa-light fa-history",
-						"path": "/about#history"
-					},
-					{
-						"id": 4,
-						"name": "Why Alcalix",
-						"icon": "fa-light fa-lightbulb",
-						"path": "/about#feature3"
-					}
-				]
-			},
-			{
-				"id": 2,
-				"name": "Partners",
-				"items": [
-					{
-						"id": 1,
-						"name": "Partner Values",
-						"icon": "fa-light fa-hand-holding-heart",
-						"path": "/about#partners"
-					},
-					{
-						"id": 2,
-						"name": "Portfolio",
-						"icon": "fa-light fa-briefcase",
-						"path": "/about#partners"
-					}
-				]
-			},
-			{
-				"id": 3,
-				"name": "Our Leaders",
-				"items": [
-					{
-						"id": 1,
-						"name": "Global Leaders",
-						"icon": "fa-light fa-users",
-						"path": "/about#leadership"
-					}
-				]
-			},
-			{
-				"id": 4,
-				"name": "Locations",
-				"items": [
-					{
-						"id": 1,
-						"name": "USA",
-						"icon": "fa-light fa-flag-usa",
-						"path": "/about#locations"
-					},
-					{
-						"id": 2,
-						"name": "India",
-						"icon": "fa-light fa-globe-asia",
-						"path": "/about#locations"
-					}
-				]
-			}
-		]
+		"path": "/about"
 	},
 	{
 		"id": 3,
@@ -260,49 +180,6 @@
 				"name": "Tourism",
 				"icon": "fa-light fa-plane-departure",
 				"path": "/industries/tourism"
-			}
-		]
-	},
-	{
-		"id": 5,
-		"name": "Products",
-		"path": "/products",
-		"submenu": [
-			{
-				"id": 1,
-				"name": "iCognito.ai",
-				"icon": "fa-regular fa-comments",
-				"path": "/products/icognito-ai"
-			},
-			{
-				"id": 2,
-				"name": "iDental.ai",
-				"icon": "fa-regular fa-tooth",
-				"path": "/products/idental-ai"
-			},
-			{
-				"id": 3,
-				"name": "lexGenie.ai",
-				"icon": "fa-regular fa-gavel",
-				"path": "/products/lexgenie-ai"
-			},
-			{
-				"id": 4,
-				"name": "QuantFin.ai",
-				"icon": "fa-regular fa-chart-mixed",
-				"path": "/products/quantfin-ai"
-			},
-			{
-				"id": 5,
-				"name": "PerformanceEdge.ai",
-				"icon": "fa-regular fa-gauge-high",
-				"path": "/products/performanceedge-ai"
-			},
-			{
-				"id": 6,
-				"name": "iWac.ai",
-				"icon": "fa-regular fa-chart-mixed",
-				"path": "/products/iwac-ai"
 			}
 		]
 	},

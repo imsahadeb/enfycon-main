@@ -6,14 +6,13 @@ import MobileMenuItem from "./MobileMenuItem";
 
 const MobileNavbar = () => {
 	const navItems = getNavItems();
-	const homeNav = navItems[0];
-	const pagesNav = navItems[1];
-	const serviceNav = navItems[2];
-	const industriesNav = navItems[3];
-	const productsNav = navItems[4];
-	const companyNav = navItems[5];
-	const contactNav = navItems[6];
-	const blogsNav = navItems[7];
+	const homeNav = navItems.find((item) => item.id === 1);
+	const pagesNav = navItems.find((item) => item.id === 2);
+	const serviceNav = navItems.find((item) => item.id === 3);
+	const industriesNav = navItems.find((item) => item.id === 4);
+	const companyNav = navItems.find((item) => item.id === 6);
+	const contactNav = navItems.find((item) => item.id === 7);
+	const blogsNav = navItems.find((item) => item.id === 8);
 	return (
 		<div className="hamburger_menu">
 			<div className="mobile_menu mean-container">
@@ -99,38 +98,6 @@ const MobileNavbar = () => {
 													{item?.name
 														? item?.name
 														: "Industry"}
-												</span>{" "}
-												<span className="mega-menu-service-nav">
-													<i className="tji-arrow-right-long"></i>
-													<i className="tji-arrow-right-long"></i>
-												</span>
-											</Link>
-										</li>
-									))
-									: ""}
-							</MobileMenuItem>
-							<MobileMenuItem
-								text={productsNav?.name}
-								url={productsNav?.path ? productsNav?.path : "#"}
-								submenuClass={"mega-menu-service"}
-							>
-								{productsNav?.submenu?.length
-									? productsNav?.submenu?.map((item, idx) => (
-										<li key={idx}>
-											<Link
-												className="mega-menu-service-single"
-												href={item?.path ? item?.path : "/"}
-											>
-												{" "}
-												<span className="mega-menu-service-icon">
-													<i
-														className={
-															item?.icon ? item?.icon : "fa-regular fa-comments"
-														}
-													></i>
-												</span>{" "}
-												<span className="mega-menu-service-title">
-													{item?.name}
 												</span>{" "}
 												<span className="mega-menu-service-nav">
 													<i className="tji-arrow-right-long"></i>

@@ -11,7 +11,6 @@ const Footer2 = () => {
 	const navItems = getNavItems();
 	const servicesNav = navItems.find((item) => item.id === 3);
 	const industriesNav = navItems.find((item) => item.id === 4);
-	const productsNav = navItems.find((item) => item.id === 5);
 
 	// Helper to determine if a link is active
 	const isActive = (path) => pathname === path;
@@ -83,25 +82,6 @@ const Footer2 = () => {
 								</ul>
 							</div>
 						</div>
-						{/* Col 4: Products */}
-						<div className="col-xl-auto col-lg-auto col-md-6">
-							<div className="footer-widget widget-nav-menu">
-								<h5 className="title">Products</h5>
-								<ul>
-									{productsNav?.submenu?.map((product, index) => (
-										<li key={index}>
-											<Link
-												href={product.path || "/"}
-												className={isActive(product.path) ? "active" : ""}
-											>
-												{product.name}
-											</Link>
-										</li>
-									))}
-								</ul>
-							</div>
-						</div>
-
 						{/* Col 3: Services */}
 						<div className="col-xl-auto col-lg-auto col-md-6">
 							<div className="footer-widget widget-nav-menu">
