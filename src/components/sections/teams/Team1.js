@@ -55,7 +55,7 @@ const Team1 = ({ type, id }) => {
 										className={`sec-title ${type === 2 ? "title-anim" : "text-anim"
 											}`}
 									>
-										People Behind <span>enfycon.</span>
+										People Behind <span>Alcalix.</span>
 									</h2>
 								)}
 							</div>

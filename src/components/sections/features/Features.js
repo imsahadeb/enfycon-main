@@ -28,7 +28,7 @@ const Features = ({ type, id }) => {
 						{type == 2 ? (
 							<div className="sec-heading-wrap">
 								<span className="sub-title wow fadeInUp" data-wow-delay=".3s">
-									<i className="tji-box"></i>Why Choose Enfycon
+									<i className="tji-box"></i>Why Choose Alcalix
 								</span>
 								<div className="heading-wrap-content">
 									<div className="sec-heading">
@@ -44,7 +44,7 @@ const Features = ({ type, id }) => {
 						) : (
 							<div className="sec-heading text-center">
 								<span className="sub-title wow fadeInUp" data-wow-delay=".3s">
-									<i className="tji-box"></i>Why Choose Enfycon
+									<i className="tji-box"></i>Why Choose Alcalix
 								</span>
 								<h2 className="sec-title title-anim">
 									Empowering Enterprises with <span>AI & Expertise.</span>

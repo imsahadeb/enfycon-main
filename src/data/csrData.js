@@ -58,7 +58,7 @@ export const csrData = {
     },
     impact: {
         title: "Putting People First",
-        desc: "The Enfycon Group is one of India's oldest conglomerates with diversified business interests. By adopting and adapting new business solutions, the Group has stayed relevant and an industry leader. The Group has also proactively worked on being responsible corporate citizens.",
+        desc: "Alcalix Systems Inc. is one of India's oldest conglomerates with diversified business interests. By adopting and adapting new business solutions, the Group has stayed relevant and an industry leader. The Group has also proactively worked on being responsible corporate citizens.",
         image: "/images/csr/grad.jpg" // Using clothes distribution image
     },
     featured: {
@@ -87,7 +87,7 @@ export const csrData = {
     },
     approach: {
         title: "OUR APPROACH",
-        description: "At enfycon, we view our role in the community as a thoughtful and evolving effort. As a growing technology company, we focus on contributing in meaningful ways within our current capacity, while building a foundation to do more as we grow. Our actions are guided by awareness, care, and a sense of shared responsibility toward the communities around us. We believe that meaningful contribution develops over time, shaped by learning, intent, and steady progress.",
+        description: "At Alcalix Systems Inc., we view our role in the community as a thoughtful and evolving effort. As a growing technology company, we focus on contributing in meaningful ways within our current capacity, while building a foundation to do more as we grow. Our actions are guided by awareness, care, and a sense of shared responsibility toward the communities around us. We believe that meaningful contribution develops over time, shaped by learning, intent, and steady progress.",
         items: [
             {
                 title: "Education First",

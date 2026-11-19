@@ -6,7 +6,7 @@ import BlogFilter from "@/components/sections/blogs/BlogFilter"; // Consumed by 
 import BlogContentWrapper from "@/components/sections/blogs/BlogContentWrapper";
 
 export const metadata = {
-	title: "Latest Technology & Industry Insights | enfycon Blogs",
+	title: "Latest Technology & Industry Insights | Alcalix Blogs",
 	description: "Explore our latest insights and news",
 };
 

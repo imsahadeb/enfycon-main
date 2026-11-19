@@ -12,7 +12,7 @@ import CsrApproach from "@/components/sections/csr/CsrApproach";
 import { csrData } from "@/data/csrData";
 
 export const metadata = {
-    title: "CSR - Corporate Social Responsibility | Enfycon",
+    title: "CSR - Corporate Social Responsibility | Alcalix",
     description: "Sustainable Impact, Transforming Lives through our CSR initiatives.",
 };
 

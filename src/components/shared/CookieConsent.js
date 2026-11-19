@@ -88,7 +88,7 @@ const CookieConsent = () => {
                     <div className="content-wrapper">
                         {/* Header */}
                         <div className="logo-wrapper">
-                            <Image src={siteConfig.logo} alt="Alcalix" width={150} height={50} className="dark-logo" />
+                            <Image src={siteConfig.logo} alt="Alcalix Systems Inc." width={150} height={50} className="dark-logo" />
                             <button className="close-btn" onClick={() => setIsVisible(false)}>&times;</button>
                         </div>
 
@@ -231,7 +231,7 @@ const CookieConsent = () => {
                 <div className="content-wrapper">
                     {/* Logo */}
                     <div className="logo-wrapper">
-                        <Image src={siteConfig.logoLight} alt="Alcalix" width={185} height={45} className="white-logo" />
+                        <Image src={siteConfig.logoLight} alt="Alcalix Systems Inc." width={185} height={45} className="white-logo" />
                     </div>
 
                     {/* Heading */}

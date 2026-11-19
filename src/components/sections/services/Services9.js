@@ -7,7 +7,7 @@ const Services9 = ({ id }) => {
 	const history = [
 		{
 			title: "Inception & Vision",
-			desc: "Ashutosh Dash founded enfycon Inc with a vision to build a company that delivers world-class technology while remaining deeply human at its core. It was designed to be a trusted technology partner, aligning with client goals as if they were its own.",
+			desc: "Ashutosh Dash founded Alcalix Systems Inc. with a vision to build a company that delivers world-class technology while remaining deeply human at its core. It was designed to be a trusted technology partner, aligning with client goals as if they were its own.",
 			images: [
 				"/images/history/history-inception.png",
 			],
@@ -25,7 +25,7 @@ const Services9 = ({ id }) => {
 		},
 		{
 			title: "Global Expansion",
-			desc: "enfycon expanded operations across the USA, India, and the UAE, supporting enterprises with Technology Hiring Solutions, AI-driven solutions, and digital transformation services, while emphasizing accountability and transparency.",
+			desc: "Alcalix expanded operations across the USA, India, and the UAE, supporting enterprises with Technology Hiring Solutions, AI-driven solutions, and digital transformation services, while emphasizing accountability and transparency.",
 			images: [
 				"/images/history/history-expansion.png",
 			],
@@ -65,7 +65,7 @@ const Services9 = ({ id }) => {
 								Milestones of Our <span>Success</span>
 							</h2>
 							<p className="desc mt-3 text-white opacity-75">
-								From inception to innovation, discover the key moments that shaped enfycon into a trusted technology partner.
+								From inception to innovation, discover the key moments that shaped Alcalix into a trusted technology partner.
 							</p>
 						</div>
 					</div>

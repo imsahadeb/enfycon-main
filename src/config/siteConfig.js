@@ -8,16 +8,16 @@ export const siteConfig = {
 
     // Company Information
     company: {
-        name: "enfycon Inc",
+        name: "Alcalix Systems Inc.",
         tagline: "AI-Driven Digital Transformation",
     },
 
     // Social Media & Contact
-    email: "office@enfycon.com",
+    email: "office@alcalix.com",
     socialLinks: {
-        linkedin: "https://www.linkedin.com/company/enfycon-inc/",
-        instagram: "https://www.instagram.com/enfycon.inc",
-        twitter: "https://x.com/EnfyconInc",
+        linkedin: "https://www.linkedin.com/company/alcalix-systems/",
+        instagram: "https://www.instagram.com/alcalix.inc",
+        twitter: "https://x.com/AlcalixInc",
         facebook: "https://www.facebook.com/", // Placeholder
         youtube: "https://www.youtube.com/" // Placeholder
     },

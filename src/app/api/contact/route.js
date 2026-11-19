@@ -17,7 +17,7 @@ export async function POST(request) {
         });
 
         const adminMailOptions = {
-            from: `"enfycon Contact" <${process.env.EMAIL_USER || "imsahadeb@gmail.com"}>`,
+            from: `"Alcalix Contact" <${process.env.EMAIL_USER || "imsahadeb@gmail.com"}>`,
             to: "imsahadeb@gmail.com",
             subject: `New Contact Form Submission: ${subject}`,
             text: `
@@ -39,28 +39,28 @@ export async function POST(request) {
         };
 
         const userMailOptions = {
-            from: `"enfycon Support" <${process.env.EMAIL_USER || "imsahadeb@gmail.com"}>`,
+            from: `"Alcalix Support" <${process.env.EMAIL_USER || "imsahadeb@gmail.com"}>`,
             to: email,
             subject: `Confirmation: We received your message - ${subject}`,
             text: `
                 Hi ${firstName},
 
-                Thank you for contacting enfycon! We have received your message regarding "${subject}".
+                Thank you for contacting Alcalix Systems Inc.! We have received your message regarding "${subject}".
                 Our team will review your request and get back to you shortly.
 
                 Best regards,
-                enfycon Team
+                Alcalix Systems Inc. Team
             `,
             html: `
                 <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
                     <h2 style="color: #007bff;">Hello ${firstName},</h2>
-                    <p>Thank you for reaching out to <strong>enfycon</strong>!</p>
+                    <p>Thank you for reaching out to <strong>Alcalix Systems Inc.</strong>!</p>
                     <p>We have received your message regarding <strong>"${subject}"</strong> and our team is already looking into it.</p>
                     <p>You can expect a response from us within the next 24-48 hours.</p>
                     <hr style="border: none; border-top: 1px solid #eee; margin: 20px 0;" />
                     <p style="font-size: 14px; color: #777;">
                         Best regards,<br />
-                        <strong>enfycon Team</strong>
+                        <strong>Alcalix Systems Inc. Team</strong>
                     </p>
                 </div>
             `,

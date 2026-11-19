@@ -9,8 +9,8 @@ import Link from "next/link";
 import React from "react";
 
 export const metadata = {
-    title: "Sitemap - enfycon",
-    description: "Explore the complete structure of the enfycon website.",
+    title: "Sitemap - Alcalix",
+    description: "Explore the complete structure of the Alcalix website.",
 };
 
 const Sitemap = () => {

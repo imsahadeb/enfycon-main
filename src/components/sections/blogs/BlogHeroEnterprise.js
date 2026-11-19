@@ -73,7 +73,7 @@ const BlogHeroEnterprise = ({ post, customTitle, breadcrumbOverride, backgroundO
                                     />
                                 </div>
                             )}
-                            <Link href={`/blogs?author=${authorSlug || author}`} className={styles.authorLink}>{author || "Enfycon"}</Link>
+                            <Link href={`/blogs?author=${authorSlug || author}`} className={styles.authorLink}>{author || "Alcalix"}</Link>
                         </div>
 
                         <div className={styles.separator}></div>

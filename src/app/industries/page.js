@@ -12,8 +12,8 @@ import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import { constructMetadata } from "@/libs/seo";
 
 export const metadata = constructMetadata({
-    title: "Banking, Healthcare, Finance & Legal Tech Solutions | enfycon Industries",
-    description: "Explore the diverse industries enfycon serves, from banking and finance to healthcare and human resources, delivering tailored technological solutions.",
+    title: "Banking, Healthcare, Finance & Legal Tech Solutions | Alcalix Industries",
+    description: "Explore the diverse industries Alcalix serves, from banking and finance to healthcare and human resources, delivering tailored technological solutions.",
     image: "/images/bg/service-banner.jpg",
 });
 

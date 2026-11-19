@@ -6,7 +6,7 @@ const nextConfig = {
 		remotePatterns: [
 			{
 				protocol: "https",
-				hostname: "enfycon.com",
+				hostname: "alcalix.com",
 			},
 			{
 				protocol: "https",

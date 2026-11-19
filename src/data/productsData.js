@@ -3,15 +3,15 @@ export const productsData = [
         id: "icognito-ai",
         title: "iCognito.ai",
         tagline: "Smart Chats for Smart Business",
-        desc: "WhatsApp-powered AI chatbot platform by enfycon delivering instant, intelligent customer engagement at scale with enterprise-grade security and customization.",
+        desc: "WhatsApp-powered AI chatbot platform by Alcalix delivering instant, intelligent customer engagement at scale with enterprise-grade security and customization.",
         image: "/images/product/icognito.jpg",
         category: "AI Intelligence",
-        metaTitle: "iCognito.ai - AI Chatbot & Customer Engagement Platform | enfycon",
-        metaDescription: "Enhance customer support with iCognito.ai by enfycon. An intelligent AI chatbot platform for instant, 24/7 personalized customer engagement.",
+        metaTitle: "iCognito.ai - AI Chatbot & Customer Engagement Platform | Alcalix",
+        metaDescription: "Enhance customer support with iCognito.ai by Alcalix. An intelligent AI chatbot platform for instant, 24/7 personalized customer engagement.",
         overviewTitle: "Transform Customer Engagement with AI",
         longDesc: [
-            "At enfycon, we don't just build AI tools — we craft intelligent ecosystems that redefine how enterprises operate, scale, and innovate. We're on a mission to digitally transform over a million businesses worldwide, helping them navigate the complexity of modern data, customer expectations, and operational challenges through advanced AI, Web 3.0, and software engineering.",
-            "Born out of deep IT expertise and fuelled by startup energy, enfycon bridges the gap between traditional enterprise systems and next-gen intelligent automation. Our work blends domain knowledge, emerging tech, and patent-pending innovation to deliver real impact — from automating decisions to enhancing customer experiences at scale."
+            "At Alcalix, we don't just build AI tools — we craft intelligent ecosystems that redefine how enterprises operate, scale, and innovate. We're on a mission to digitally transform over a million businesses worldwide, helping them navigate the complexity of modern data, customer expectations, and operational challenges through advanced AI, Web 3.0, and software engineering.",
+            "Born out of deep IT expertise and fuelled by startup energy, Alcalix bridges the gap between traditional enterprise systems and next-gen intelligent automation. Our work blends domain knowledge, emerging tech, and patent-pending innovation to deliver real impact — from automating decisions to enhancing customer experiences at scale."
         ],
         icon: "fa-regular fa-comments",
         benefits: [
@@ -32,7 +32,7 @@ export const productsData = [
             },
             {
                 title: "Continuous Learning",
-                desc: "Improves with each interaction using enfycon's ML and RAG for better accuracy and context.",
+                desc: "Improves with each interaction using Alcalix's ML and RAG for better accuracy and context.",
                 icon: "fa-regular fa-brain"
             },
             {
@@ -159,21 +159,21 @@ export const productsData = [
         id: "idental-ai",
         title: "iDental.ai",
         tagline: "Smart Dental Practice Management System",
-        desc: "Redefining Dentistry with AI-Powered Practice Management. Purpose-built for dentists, clinics, and dental hospitals, integrating administration, patient engagement, clinical workflows, and financial operations into a single AI-enabled cloud platform by enfycon.",
+        desc: "Redefining Dentistry with AI-Powered Practice Management. Purpose-built for dentists, clinics, and dental hospitals, integrating administration, patient engagement, clinical workflows, and financial operations into a single AI-enabled cloud platform by Alcalix.",
         image: "/images/product/idental.jpg",
         category: "Healthcare AI",
-        metaTitle: "iDental.ai - Smart Dental Practice Management Software | enfycon",
-        metaDescription: "Manage your dental clinic efficiently with iDental.ai by enfycon. An all-in-one cloud platform for appointments, billing, and patient records.",
+        metaTitle: "iDental.ai - Smart Dental Practice Management Software | Alcalix",
+        metaDescription: "Manage your dental clinic efficiently with iDental.ai by Alcalix. An all-in-one cloud platform for appointments, billing, and patient records.",
         overviewTitle: "Redefining Dentistry with AI-Powered Practice Management",
         longDesc: [
             "Managing a dental practice today is no easy task. From juggling patient records, scheduling appointments, handling billing, and maintaining treatment histories to ensuring seamless patient communication—the workload can overwhelm even the most efficient clinics.",
-            "iDental.ai, powered by enfycon, changes this narrative. Purpose-built for dentists, clinics, and dental hospitals, it integrates administration, patient engagement, clinical workflows, and financial operations—into a single AI-enabled cloud platform."
+            "iDental.ai, powered by Alcalix, changes this narrative. Purpose-built for dentists, clinics, and dental hospitals, it integrates administration, patient engagement, clinical workflows, and financial operations—into a single AI-enabled cloud platform."
         ],
         icon: "fa-regular fa-tooth",
         benefits: [
             {
                 title: "All-in-One Platform",
-                desc: "Unifies patient registration, history, clinical notes, imaging, billing, and inventory management. Eliminates fragmented systems with enfycon's unified approach and streamlines workflows.",
+                desc: "Unifies patient registration, history, clinical notes, imaging, billing, and inventory management. Eliminates fragmented systems with Alcalix's unified approach and streamlines workflows.",
                 icon: "fa-regular fa-layer-group"
             },
             {
@@ -349,21 +349,21 @@ export const productsData = [
         id: "lexgenie-ai",
         title: "lexGenie.ai",
         tagline: "Smart Legal Solutions for Modern Law Professionals",
-        desc: "enfycon's AI-powered legal research and document automation platform delivering precision, speed, and intelligent insights for law firms, corporate legal teams, and judiciary professionals.",
+        desc: "Alcalix's AI-powered legal research and document automation platform delivering precision, speed, and intelligent insights for law firms, corporate legal teams, and judiciary professionals.",
         image: "/images/product/lexgen.jpg",
         category: "Legal AI",
-        metaTitle: "lexGenie.ai - AI Legal Assistant & Research Tool | enfycon",
-        metaDescription: "Accelerate legal research with lexGenie.ai by enfycon. An AI-powered assistant for case summaries, contract review, and legal intelligence.",
+        metaTitle: "lexGenie.ai - AI Legal Assistant & Research Tool | Alcalix",
+        metaDescription: "Accelerate legal research with lexGenie.ai by Alcalix. An AI-powered assistant for case summaries, contract review, and legal intelligence.",
         overviewTitle: "Empower Your Legal Practice with AI-Powered Precision",
         longDesc: [
-            "The legal industry is at a digital crossroads—rising caseloads, manual research, and documentation bottlenecks collide with increasing client expectations. LexGenie, developed by enfycon, revolutionizes how legal professionals research, draft, review, and reason.",
+            "The legal industry is at a digital crossroads—rising caseloads, manual research, and documentation bottlenecks collide with increasing client expectations. LexGenie, developed by Alcalix, revolutionizes how legal professionals research, draft, review, and reason.",
             "Built by legal professionals for legal professionals, lexGenie.ai understands the nuances of legal language and reasoning. From due diligence to litigation support, our AI assistant augments your capabilities, allowing you to focus on strategy and client advocacy while we handle the heavy lifting of data analysis."
         ],
         icon: "fa-regular fa-gavel",
         benefits: [
             {
                 title: "AI-Powered Legal Research",
-                desc: "Identifies relevant laws, precedents, and judgments within seconds using enfycon's advanced natural language processing.",
+                desc: "Identifies relevant laws, precedents, and judgments within seconds using Alcalix's advanced natural language processing.",
                 icon: "fa-regular fa-magnifying-glass"
             },
             {
@@ -523,21 +523,21 @@ export const productsData = [
         id: "quantfin-ai",
         title: "QuantaFin.ai",
         tagline: "Intelligent Financial Insights Powered by GenAI",
-        desc: "Turn your financial data into actionable intelligence instantly. enfycon's GenAI-powered platform delivering validated, audit-ready business insights for modern finance teams.",
+        desc: "Turn your financial data into actionable intelligence instantly. Alcalix's GenAI-powered platform delivering validated, audit-ready business insights for modern finance teams.",
         image: "/images/product/ifin.jpg",
         category: "Financial AI",
-        metaTitle: "QuantaFin.ai - GenAI Financial Analytics Platform | enfycon",
-        metaDescription: "Gain real-time financial insights with QuantaFin.ai by enfycon. A Generative AI platform for automated reporting, budgeting, and forecasting.",
+        metaTitle: "QuantaFin.ai - GenAI Financial Analytics Platform | Alcalix",
+        metaDescription: "Gain real-time financial insights with QuantaFin.ai by Alcalix. A Generative AI platform for automated reporting, budgeting, and forecasting.",
         overviewTitle: "Turn Your Financial Data Into Actionable Intelligence",
         longDesc: [
-            "In the fast-paced world of modern finance, enfycon's QuantaFin uses Large Language Models (LLMs) and Generative AI to transform raw data into powerful, validated, and audit-ready business insights—instantly.",
+            "In the fast-paced world of modern finance, Alcalix's QuantaFin uses Large Language Models (LLMs) and Generative AI to transform raw data into powerful, validated, and audit-ready business insights—instantly.",
             "Designed for CFOs, finance teams, and business analysts, QuantaFin.ai combines traditional financial analysis with cutting-edge AI to deliver real-time insights that drive strategic decisions. From automated reporting to predictive forecasting, our platform provides the intelligence you need to stay ahead."
         ],
         icon: "fa-regular fa-chart-mixed",
         benefits: [
             {
                 title: "Instant Report Generation",
-                desc: "Generate accurate, on-demand financial reports in seconds with enfycon's AI-powered automation.",
+                desc: "Generate accurate, on-demand financial reports in seconds with Alcalix's AI-powered automation.",
                 icon: "fa-regular fa-file-chart-column"
             },
             {
@@ -703,21 +703,21 @@ export const productsData = [
         id: "performanceedge-ai",
         title: "PerformEdge.ai",
         tagline: "Intelligent Attendance and Workforce Management",
-        desc: "enfycon's AI-driven facial recognition attendance system that eliminates proxy punching, tracks absenteeism in real-time, and empowers management with actionable workforce insights.",
+        desc: "Alcalix's AI-driven facial recognition attendance system that eliminates proxy punching, tracks absenteeism in real-time, and empowers management with actionable workforce insights.",
         image: "/images/product/performance.jpg",
         category: "Workforce AI",
-        metaTitle: "PerformEdge.ai - Facial Recognition Attendance System | enfycon",
-        metaDescription: "Ensure accurate attendance with PerformEdge.ai by enfycon. An AI-driven facial recognition system for tamper-proof workforce management.",
+        metaTitle: "PerformEdge.ai - Facial Recognition Attendance System | Alcalix",
+        metaDescription: "Ensure accurate attendance with PerformEdge.ai by Alcalix. An AI-driven facial recognition system for tamper-proof workforce management.",
         overviewTitle: "Redefining Workforce Management with AI-Driven Accuracy",
         longDesc: [
             "In today's fast-moving business landscape, managing workforce attendance is no longer just about recording entry and exit times—it's about ensuring efficiency, transparency, and productivity. Manual systems and traditional biometric devices often fail to provide real-time visibility, allow manipulation, or create bottlenecks in workforce management.",
-            "enfycon's Facial Recognition-based Attendance Management System revolutionizes attendance tracking by combining AI-driven facial recognition technology with real-time analytics. This modern, intelligent solution not only records attendance with unmatched accuracy but also identifies absenteeism patterns, improves compliance, and empowers management with actionable workforce insights."
+            "Alcalix's Facial Recognition-based Attendance Management System revolutionizes attendance tracking by combining AI-driven facial recognition technology with real-time analytics. This modern, intelligent solution not only records attendance with unmatched accuracy but also identifies absenteeism patterns, improves compliance, and empowers management with actionable workforce insights."
         ],
         icon: "fa-regular fa-face-viewfinder",
         benefits: [
             {
                 title: "Accurate Attendance Tracking",
-                desc: "Facial recognition by enfycon ensures foolproof, real-time identification—eliminating proxy punching and ensuring fairness.",
+                desc: "Facial recognition by Alcalix ensures foolproof, real-time identification—eliminating proxy punching and ensuring fairness.",
                 icon: "fa-regular fa-user-check"
             },
             {
@@ -893,19 +893,19 @@ export const productsData = [
         id: "iwac-ai",
         title: "iWac.ai",
         tagline: "AI Chatbots & WhatsApp Business Integration",
-        desc: "Transform customer engagement with enfycon's seamless conversations on WhatsApp. Deliver instant, automated, and intelligent customer interactions through the world's most popular messaging app.",
+        desc: "Transform customer engagement with Alcalix's seamless conversations on WhatsApp. Deliver instant, automated, and intelligent customer interactions through the world's most popular messaging app.",
         image: "/images/product/iwac.jpg",
         category: "Conversational AI",
         overviewTitle: "Transform Customer Engagement with Seamless Conversations",
         longDesc: [
-            "iWac.ai by enfycon delivers instant, automated, and intelligent customer interactions through the world's most popular messaging app—WhatsApp. From QR code scans to real-time bookings and AI-powered support, we make customer engagement effortless.",
+            "iWac.ai by Alcalix delivers instant, automated, and intelligent customer interactions through the world's most popular messaging app—WhatsApp. From QR code scans to real-time bookings and AI-powered support, we make customer engagement effortless.",
             "Built for businesses that want to meet customers where they are, iWac.ai combines WhatsApp Business API with intelligent chatbots to provide personalized, 24/7 customer support, seamless transactions, and instant confirmations—all within a single conversation."
         ],
         icon: "fa-brands fa-whatsapp",
         benefits: [
             {
                 title: "Personalized, Instant Engagement",
-                desc: "enfycon's real-time, personalized WhatsApp chats build trust and drive customer engagement.",
+                desc: "Alcalix's real-time, personalized WhatsApp chats build trust and drive customer engagement.",
                 icon: "fa-regular fa-comments"
             },
             {

@@ -21,13 +21,13 @@ export async function generateMetadata({ params }) {
 
     if (!category) {
         return constructMetadata({
-            title: "Service Category - enfycon",
+            title: "Service Category - Alcalix",
             description: "Discover our specialized services.",
         });
     }
 
     return constructMetadata({
-        title: category.metaTitle || `${category.name} - Services - enfycon`,
+        title: category.metaTitle || `${category.name} - Services - Alcalix`,
         description: category.metaDescription || category.desc || "Discover our specialized services.",
         // You might want to map specific images if available in category data
         // image: category.img4 

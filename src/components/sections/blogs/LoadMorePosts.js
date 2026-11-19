@@ -17,7 +17,7 @@ const LoadMorePosts = ({ initialPosts, initialPageInfo }) => {
             featuredImage: node.featuredImage?.node?.sourceUrl || null,
             title: node.title || "",
             desc: node.excerpt || "",
-            author: node.author?.node?.name || "enfycon",
+            author: node.author?.node?.name || "Alcalix",
             day: date.getDate(),
             month: date.toLocaleString("en-US", { month: "short" }),
             year: date.getFullYear(),

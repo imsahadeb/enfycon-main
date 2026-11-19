@@ -11,7 +11,7 @@ import "swiper/css/pagination";
 const testimonialData = [
     {
         id: 1,
-        quote: "Joining enfycon was the best decision of my career.",
+        quote: "Joining Alcalix was the best decision of my career.",
         content: "The culture of innovation and collaboration here is incredible. Every day I'm surrounded by talented people who push me to grow. The leadership truly cares about our development and wellbeing.",
         name: "Priya Sharma",
         role: "Senior Software Engineer",
@@ -31,7 +31,7 @@ const testimonialData = [
     },
     {
         id: 3,
-        quote: "Innovation meets inclusivity at enfycon.",
+        quote: "Innovation meets inclusivity at Alcalix.",
         content: "The diversity of thought and backgrounds here drives amazing solutions. Leadership encourages experimentation and supports us when we take risks. It's empowering to work somewhere that invests in your ideas.",
         name: "Anita Desai",
         role: "UX Design Lead",

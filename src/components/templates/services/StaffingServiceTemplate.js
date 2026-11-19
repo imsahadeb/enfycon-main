@@ -52,7 +52,7 @@ const StaffingServiceTemplate = ({ serviceSlug }) => {
         items: benefit.items || [benefit.desc] // Fallback for safety
     }));
 
-    // 3. Why Enfycon -> WhyUsSection Items
+    // 3. Why Alcalix -> WhyUsSection Items
     // WhyUsSection expects: { title, desc, icon }
     // Data is now an array of objects which perfectly matches the prop requirement.
     // We already destructured `whyUsItems` from the service object.

@@ -11,8 +11,8 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { constructMetadata } from "@/libs/seo";
 
 export const metadata = constructMetadata({
-	title: "AI, Staffing, Data & Cybersecurity Solutions | enfycon Services",
-	description: "Discover the range of services enfycon offers to empower your business with cutting-edge technology.",
+	title: "AI, Staffing, Data & Cybersecurity Solutions | Alcalix Services",
+	description: "Discover the range of services Alcalix offers to empower your business with cutting-edge technology.",
 	image: "/images/bg/service-banner.jpg",
 });
 

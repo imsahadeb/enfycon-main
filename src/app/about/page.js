@@ -24,8 +24,8 @@ import { constructMetadata } from "@/libs/seo";
 import Services9 from "@/components/sections/services/Services9";
 
 export const metadata = constructMetadata({
-	title: "Leading AI & Technology Consulting Firm | enfycon About",
-	description: "Learn about enfycon, our mission, vision, and the team driving technological excellence.",
+	title: "Leading AI & Technology Consulting Firm | Alcalix About",
+	description: "Learn about Alcalix Systems Inc., our mission, vision, and the team driving technological excellence.",
 	image: "/images/bg/service-banner.jpg",
 });
 
@@ -42,7 +42,7 @@ export default function About() {
 						<FullScreenHero
 							title={"Building Success Together"}
 							text={[
-								"At enfycon, we empower enterprises to navigate the digital future with confidence. Specializing in AI-driven solutions and agentic workflows, we partner with clients globally to drive innovation, modernize legacy systems, and achieve sustainable growth.",
+								"At Alcalix Systems Inc., we empower enterprises to navigate the digital future with confidence. Specializing in AI-driven solutions and agentic workflows, we partner with clients globally to drive innovation, modernize legacy systems, and achieve sustainable growth.",
 								"Our commitment to excellence and client success is the cornerstone of everything we build.",
 							]}
 							breadcrums={[{ name: "About Us", path: "/about" }]}

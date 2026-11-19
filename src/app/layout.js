@@ -37,8 +37,8 @@ const headingFont = Mona_Sans({
 import { constructMetadata } from "@/libs/seo";
 
 export const metadata = constructMetadata({
-	title: "Empowering Business with Technology | enfycon",
-	description: "Empowering businesses with cutting-edge AI, robust cybersecurity, and expert IT staffing solutions. Partner with enfycon for digital transformation.",
+	title: "Empowering Business with Technology | Alcalix",
+	description: "Empowering businesses with cutting-edge AI, robust cybersecurity, and expert IT staffing solutions. Partner with Alcalix Systems Inc. for digital transformation.",
 });
 
 import { LoadingProvider } from "@/components/shared/others/LoadingProvider";

@@ -36,8 +36,8 @@ export async function generateMetadata({ params }) {
             const challenges = item.challenges?.map(c => `${c.title} ${c.desc}`).join(" ") || "";
             const keyBenefits = item.keyBenefits?.map(b => `${b.title} ${b.desc}`).join(" ") || "";
             const faqs = item.faqs?.map(f => `${f.question} ${f.answer}`).join(" ") || "";
-            const whyenfycon = item.whyenfycon?.join(" ") || "";
-            return `${item.title} ${item.desc} ${item.overview || ""} ${challenges} ${keyBenefits} ${faqs} ${whyenfycon}`;
+            const whyAlcalix = item.whyAlcalix?.join(" ") || "";
+            return `${item.title} ${item.desc} ${item.overview || ""} ${challenges} ${keyBenefits} ${faqs} ${whyAlcalix}`;
         },
         idParamName: "slug"
     });

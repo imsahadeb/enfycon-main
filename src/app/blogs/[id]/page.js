@@ -25,13 +25,13 @@ export async function generateMetadata({ params }) {
 
 	if (!post) {
 		return {
-			title: "Blog Not Found | enfycon",
+			title: "Blog Not Found | Alcalix",
 			description: "The requested blog post could not be found.",
 		};
 	}
 
 	return {
-		title: `${post.title} | enfycon`,
+		title: `${post.title} | Alcalix`,
 		description: post.desc || post.title,
 		openGraph: {
 			title: post.title,

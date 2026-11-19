@@ -86,13 +86,13 @@ const ServicesDetailsPrimary = ({ option }) => {
 									</div>
 								)}
 
-								{/* Why enfycon Section */}
-								{currentItem?.whyenfycon?.length > 0 && (
+								{/* Why Alcalix Section */}
+								{currentItem?.whyAlcalix?.length > 0 && (
 									<div className="service-section mt-5 wow fadeInUp" data-wow-delay=".3s">
-										<h3 className="h4 mb-4">Why Choose enfycon?</h3>
+										<h3 className="h4 mb-4">Why Choose Alcalix?</h3>
 										<div className="bg-light p-4 rounded border-start border-primary border-4">
 											<ul className="list-unstyled mb-0">
-												{currentItem.whyenfycon.map((item, idx) => (
+												{currentItem.whyAlcalix.map((item, idx) => (
 													<li key={idx} className="smb-2">
 														<i className="tji-star me-2 text-warning"></i> {item}
 													</li>

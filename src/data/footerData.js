@@ -16,8 +16,6 @@ export const footerData = {
     ],
     company: [
         { label: "About Us", link: "/about" },
-        { label: "Our Culture", link: "/our-culture" },
-        { label: "Social Responsibility", link: "/csr" },
         { label: "Contact Us", link: "/contact-us" },
         { label: "Blogs", link: "/blogs" },
 
@@ -28,20 +26,13 @@ export const footerData = {
         // { label: "Code of Ethics", link: "#" },
         // { label: "Social Responsibility", link: "#" },
     ],
-    products: [
-        { label: "iCognito.ai", link: "#" },
-        { label: "iDental.ai", link: "#" },
-        { label: "lexGenie.ai", link: "#" },
-        { label: "quantfin.ai", link: "#" },
-        { label: "PerformanceEdge.ai", link: "#" },
-        { label: "iWac.ai", link: "#" },
-    ],
+  
     otherLinks: [
         { label: "Contact Us", link: "/contact-us" },
         { label: "Feedback", link: "#" },
         { label: "Career", link: "/careers" },
         // { label: "Recruitment Fraud Alert", link: "#" },
-        { label: "Privacy Policy", link: "/terms-and-conditions" },
+        { label: "Privacy Policy", link: "/privacy-policy" },
         // { label: "Cookie Policy", link: "/terms-and-conditions" },
         { label: "Terms of use", link: "/terms-and-conditions" },
         // { label: "Disclaimer", link: "#" },
@@ -52,6 +43,6 @@ export const footerData = {
         description: "Accelerating your digital future with AI-driven innovation and engineering excellence.",
         address: "180 State Street, Suite 225, Southlake, TX 76092, United States",
         phone: "+1 201.201.7078",
-        email: "office@enfycon.com"
+        email: "office@alcalix.com"
     }
 };

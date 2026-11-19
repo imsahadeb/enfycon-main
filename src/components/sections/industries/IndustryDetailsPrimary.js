@@ -92,7 +92,7 @@ const IndustryDetailsPrimary = ({ option }) => {
 
             {/* The Edge Section - Full Width (White) */}
             <CheckListSection
-                title="The enfycon Edge"
+                title="The Alcalix Edge"
                 items={currentItem.edge}
                 sectionClass="industry-edge-section py-5"
             />

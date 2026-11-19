@@ -1,6 +1,6 @@
 export function constructMetadata({
-    title = "Empowering Business with Technology | enfycon",
-    description = "Empowering businesses with cutting-edge AI, robust cybersecurity, and expert IT staffing solutions. Partner with enfycon for digital transformation.",
+    title = "Empowering Business with Technology | Alcalix",
+    description = "Empowering businesses with cutting-edge AI, robust cybersecurity, and expert IT staffing solutions. Partner with Alcalix Systems Inc. for digital transformation.",
     image = "/images/og-image.jpg", // Make sure to add a default OG image to your public folder
     icons = "/favicon.ico",
     noIndex = false,
@@ -24,10 +24,10 @@ export function constructMetadata({
             title,
             description,
             images: [image],
-            creator: "@enfycon",
+            creator: "@AlcalixInc",
         },
         icons,
-        metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://dev.enfyjobs.com"),
+        metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://alcalix.com"),
         ...(noIndex && {
             robots: {
                 index: false,
@@ -43,13 +43,13 @@ export function constructMetadata({
     };
 }
 
-const BASE_KEYWORDS = ["enfycon", "Business Technology", "IT Solutions", "Digital Transformation", "Consulting", "Software Development"];
+const BASE_KEYWORDS = ["Alcalix", "Alcalix Systems Inc", "Business Technology", "IT Solutions", "Digital Transformation", "Consulting", "Software Development"];
 
 function extractKeywords(text) {
     if (!text) return BASE_KEYWORDS;
 
     const stopWords = new Set([
-        "and", "the", "in", "of", "to", "a", "is", "for", "on", "with", "as", "by", "at", "an", "be", "this", "that", "from", "or", "enfycon", "- goldfish",
+        "and", "the", "in", "of", "to", "a", "is", "for", "on", "with", "as", "by", "at", "an", "be", "this", "that", "from", "or", "alcalix", "- goldfish",
         "empowering", "revolutionizing", "transforming", "enhancing", "streamlining", "modernizing", "delivering", "leveraging", "providing", "driving", "accelerating", "optimizing", "navigating", "focusing", "using", "helping", "building", "creating", "ensure", "offer"
     ]);
 
@@ -87,7 +87,7 @@ export async function generateDynamicMetadata({
 
     if (!item) {
         return constructMetadata({
-            title: `${resourceName} Not Found - enfycon`,
+            title: `${resourceName} Not Found - Alcalix`,
             description: `The requested ${resourceName.toLowerCase()} could not be found.`,
             noIndex: true,
         });
@@ -104,7 +104,7 @@ export async function generateDynamicMetadata({
     }
 
     return constructMetadata({
-        title: item.metaTitle || `${item[titleField]} | enfycon`,
+        title: item.metaTitle || `${item[titleField]} | Alcalix`,
         description: item.metaDescription || item[descField] || `${resourceName} details for ${item[titleField]}`,
         image: item[imageField] || item.img, // Fallback for inconsistent naming
         keywords: item.keywords && item.keywords.length > 0 ? item.keywords : extractKeywords(keywordsText),

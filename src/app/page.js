@@ -17,8 +17,8 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { getAllBlogs } from "@/libs/wpBlogs";
 
 export const metadata = {
-	title: "Enterprise AI, Cybersecurity & IT Staffing Solutions | enfycon",
-	description: "Empowering businesses with cutting-edge AI, robust cybersecurity, and expert IT staffing solutions. Partner with enfycon for digital transformation.",
+	title: "Enterprise AI, Cybersecurity & IT Staffing Solutions | Alcalix",
+	description: "Empowering businesses with cutting-edge AI, robust cybersecurity, and expert IT staffing solutions. Partner with Alcalix Systems Inc. for digital transformation.",
 };
 
 export default async function Home() {

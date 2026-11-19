@@ -12,8 +12,8 @@ import FullScreenHero from "@/components/sections/hero/FullScreenHero";
 import SplitImageQuote from "@/components/shared/sections/SplitImageQuote";
 
 export const metadata = constructMetadata({
-	title: "Our Culture - enfycon",
-	description: "Discover the culture that drives innovation at enfycon.",
+	title: "Our Culture - Alcalix",
+	description: "Discover the culture that drives innovation at Alcalix Systems Inc.",
 });
 
 export default function OurCulture() {
@@ -27,7 +27,7 @@ export default function OurCulture() {
 						<HeaderSpace />
 						<FullScreenHero
 							title={"A Culture of Innovation & Excellence"}
-							text={"At enfycon, we thrive on collaboration, diversity, and a shared passion for technology. We foster an environment where every idea matters, creativity knows no bounds, and our people are empowered to shape the future."}
+							text={"At Alcalix Systems Inc., we thrive on collaboration, diversity, and a shared passion for technology. We foster an environment where every idea matters, creativity knows no bounds, and our people are empowered to shape the future."}
 							breadcrums={[{ name: "Our Culture", path: "/our-culture" }]}
 							image={"/images/culture/culture-banner.jpg"}
 						/>
@@ -35,9 +35,9 @@ export default function OurCulture() {
 						{/* <CoreValues /> */}
 						<ImpactSection
 							imageSrc="/images/culture/enfycon-touch.jpg"
-							title="The enfycon Touch"
+							title="The Alcalix Touch"
 							texts={[
-								"At enfycon, culture is something we build every day—not a policy, not a poster. It’s shaped by the people we work with, the way we collaborate, and the respect we show each other.",
+								"At Alcalix Systems Inc., culture is something we build every day—not a policy, not a poster. It’s shaped by the people we work with, the way we collaborate, and the respect we show each other.",
 								"We believe great work happens in an environment where people feel trusted, heard, and supported. Ideas are welcomed openly, learning is continuous, and teamwork comes naturally. We move fast, adapt quickly, and grow together—while keeping things honest, inclusive, and human.",
 								"As we grow, we aim to create positive impact not just through our work, but through the way we treat people and contribute back to the communities around us."
 							]}
@@ -54,7 +54,7 @@ export default function OurCulture() {
 							imageSrc="/images/csr/food-distribution-banner.jpg"
 							title="Driving Purposeful Impact"
 							texts={[
-								"At enfycon, we believe technology should serve a greater purpose. As a global leader in AI-driven digital transformation, we are committed to using our innovation to drive positive change. Our culture is built on integrity and responsibility, inspiring our team to create solutions that not only empower businesses but also uplift communities.",
+								"At Alcalix Systems Inc., we believe technology should serve a greater purpose. As a global leader in AI-driven digital transformation, we are committed to using our innovation to drive positive change. Our culture is built on integrity and responsibility, inspiring our team to create solutions that not only empower businesses but also uplift communities.",
 								"We actively support initiatives that foster digital inclusion, sustainability, and education. Through our corporate social responsibility programs, we empower our employees to contribute to causes they care about, ensuring that the future we build is accessible, equitable, and sustainable for everyone.",
 								"Together, we are shaping a better tomorrow."
 							]}

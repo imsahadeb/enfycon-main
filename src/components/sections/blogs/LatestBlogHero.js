@@ -48,7 +48,7 @@ const LatestBlogHero = ({ post }) => {
     const postDate = new Date(date);
     const formattedDate = `${modifyNumber(postDate.getDate())} ${postDate.toLocaleString("en-US", { month: "short" })} ${postDate.getFullYear()}`;
     const categoryName = categories?.nodes[0]?.name || "Uncategorized";
-    const authorName = author?.node?.name || "Enfycon";
+    const authorName = author?.node?.name || "Alcalix";
     // Dynamic read time
     const readTime = content ? `${calculateReadTime(content)} Mins Read` : "4 Mins Read";
 

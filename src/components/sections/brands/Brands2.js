@@ -17,7 +17,7 @@ const Brands2 = () => {
 									</div>
 									<div className="desc">
 										<p>
-											At enfycon, we are committed to driving innovation through cutting-edge technology. Our focus is on delivering impactful, scalable, and future-ready solutions that help organizations modernize and operate efficiently. We specialize in GovTech solutions and end-to-end digital transformation across mining, government, agriculture, education, healthcare, and more—enabling us to deliver impactful, scalable, and future-ready solutions helping organizations modernize and operate efficiently.
+											At Alcalix Systems Inc., we are committed to driving innovation through cutting-edge technology. Our focus is on delivering impactful, scalable, and future-ready solutions that help organizations modernize and operate efficiently. We specialize in GovTech solutions and end-to-end digital transformation across mining, government, agriculture, education, healthcare, and more—enabling us to deliver impactful, scalable, and future-ready solutions helping organizations modernize and operate efficiently.
 										</p>
 									</div>
 								</div>

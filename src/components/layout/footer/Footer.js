@@ -171,10 +171,10 @@ const Footer = () => {
 									<p>
 										&copy; {new Date().getFullYear()}
 										<Link
-											href="https://enfycon.com"
+											href="https://alcalix.com"
 											target="_blank"
 										>
-											enfycon
+											Alcalix Systems Inc.
 										</Link>{" "}
 										All right reserved
 									</p>

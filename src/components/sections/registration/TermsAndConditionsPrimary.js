@@ -11,13 +11,13 @@ const TermsAndConditionsPrimary = () => {
 								<h2>
 									Terms & Conditions
 								</h2>
-								<p className="muted">enfycon Inc.</p>
+								<p className="muted">Alcalix Systems Inc.</p>
 
 								<div id="who-we-are">
 									<h3>Who we are</h3>
 									<p>
-										enfycon is a trusted IT solutions provider committed to delivering innovative technology solutions tailored to the unique needs of businesses. With a focus on excellence and a dedication to customer satisfaction, we empower organizations to thrive in today's digital landscape. Explore our website at{" "}
-										<Link href="https://enfycon.com">https://enfycon.com</Link> to learn more about our services and how we can help your business succeed.
+										Alcalix Systems Inc. is a trusted enterprise IT and AI solutions provider committed to delivering innovative technology solutions tailored to the unique needs of businesses. With a focus on excellence and a dedication to customer satisfaction, we empower organizations to thrive in today's digital landscape. Explore our website at{" "}
+										<Link href="https://alcalix.com">https://alcalix.com</Link> to learn more about our services and how we can help your business succeed.
 									</p>
 								</div>
 
@@ -91,16 +91,16 @@ const TermsAndConditionsPrimary = () => {
 										Visitor comments may be checked through an automated spam detection service.
 									</p>
 									<p>
-										enfycon builds custom AI-driven software using modern, cutting-edge technologies.
+										Alcalix Systems Inc. builds custom AI-driven software using modern, cutting-edge technologies.
 									</p>
 								</div>
 
 								<div id="contact-us" className="mt-5">
 									<h3>Contact Us</h3>
 									<p>
-										3921 Long Prairie Road,<br />
-										Building 5,<br />
-										Flower Mound, TX 75028,<br />
+										180 State Street,<br />
+										Suite 225,<br />
+										Southlake, TX 76092,<br />
 										United States
 									</p>
 									<p>
@@ -109,7 +109,7 @@ const TermsAndConditionsPrimary = () => {
 									</p>
 									<p>
 										<strong>Email:</strong>{" "}
-										<Link href="mailto:office@enfycon.com">office@enfycon.com</Link>
+										<Link href="mailto:office@alcalix.com">office@alcalix.com</Link>
 									</p>
 								</div>
 

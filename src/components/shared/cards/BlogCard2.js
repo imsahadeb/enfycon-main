@@ -35,7 +35,7 @@ const BlogCard2 = ({ blog, idx }) => {
 							</Link>
 						</span>
 						<span>
-							By <Link href={`/blogs/${id}`}>{author || "enfycon"}</Link>
+							By <Link href={`/blogs/${id}`}>{author || "Alcalix"}</Link>
 						</span>
 					</div>
 					<h4 className="title">

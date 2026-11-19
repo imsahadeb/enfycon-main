@@ -18,7 +18,7 @@ const EnfyconLife = () => {
                     <div className="enfycon-life__image-item enfycon-life__image-item--large wow fadeIn" data-wow-delay="0.2s">
                         <Image
                             src="/images/culture/enfylife3.jpeg"
-                            alt="Team collaboration at Enfycon"
+                            alt="Team collaboration at Alcalix"
                             width={600}
                             height={400}
                             className="enfycon-life__image"
@@ -29,7 +29,7 @@ const EnfyconLife = () => {
                     <div className="enfycon-life__image-item enfycon-life__image-item--medium wow fadeIn" data-wow-delay="0.3s">
                         <Image
                             src="/images/culture/enfylife1.jpeg"
-                            alt="Enfycon culture moment"
+                            alt="Alcalix culture moment"
                             width={400}
                             height={350}
                             className="enfycon-life__image"
@@ -50,7 +50,7 @@ const EnfyconLife = () => {
 
                 {/* Hashtag - Bottom Left Overlay */}
                 <div className="enfycon-life__hashtag-wrapper wow fadeInUp" data-wow-delay="0.5s">
-                    <h2 className="enfycon-life__hashtag">#enfyconLife</h2>
+                    <h2 className="enfycon-life__hashtag">#AlcalixLife</h2>
                 </div>
             </div>
         </section>

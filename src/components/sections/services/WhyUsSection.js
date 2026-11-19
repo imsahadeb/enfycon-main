@@ -11,7 +11,7 @@ const WhyUsSection = ({ items: propItems }) => {
         },
         {
             title: "Practical Guidance",
-            desc: "enfycon provides hands-on IT experts with extensive knowledge and real-world experience to help your business navigate complex challenges.",
+            desc: "Alcalix provides hands-on IT experts with extensive knowledge and real-world experience to help your business navigate complex challenges.",
             icon: "fa-light fa-clipboard-list-check"
         },
         {
@@ -26,7 +26,7 @@ const WhyUsSection = ({ items: propItems }) => {
         },
         {
             title: "Proven Track Records",
-            desc: "enfycon has an exceptional reputation and a proven track record of delivering successful projects and ensuring client satisfaction.",
+            desc: "Alcalix has an exceptional reputation and a proven track record of delivering successful projects and ensuring client satisfaction.",
             icon: "fa-light fa-file-certificate" // or fa-award
         },
         {
