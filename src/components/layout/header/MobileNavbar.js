@@ -10,7 +10,6 @@ const MobileNavbar = () => {
 	const pagesNav = navItems.find((item) => item.id === 2);
 	const serviceNav = navItems.find((item) => item.id === 3);
 	const industriesNav = navItems.find((item) => item.id === 4);
-	const companyNav = navItems.find((item) => item.id === 6);
 	const contactNav = navItems.find((item) => item.id === 7);
 	const blogsNav = navItems.find((item) => item.id === 8);
 	return (
@@ -98,38 +97,6 @@ const MobileNavbar = () => {
 													{item?.name
 														? item?.name
 														: "Industry"}
-												</span>{" "}
-												<span className="mega-menu-service-nav">
-													<i className="tji-arrow-right-long"></i>
-													<i className="tji-arrow-right-long"></i>
-												</span>
-											</Link>
-										</li>
-									))
-									: ""}
-							</MobileMenuItem>
-							<MobileMenuItem
-								text={companyNav?.name}
-								url={companyNav?.path ? companyNav?.path : "#"}
-								submenuClass={"mega-menu-service"}
-							>
-								{companyNav?.submenu?.length
-									? companyNav?.submenu?.map((item, idx) => (
-										<li key={idx}>
-											<Link
-												className="mega-menu-service-single"
-												href={item?.path ? item?.path : "/"}
-											>
-												{" "}
-												<span className="mega-menu-service-icon">
-													<i
-														className={
-															item?.icon ? item?.icon : "fa-light fa-users"
-														}
-													></i>
-												</span>{" "}
-												<span className="mega-menu-service-title">
-													{item?.name}
 												</span>{" "}
 												<span className="mega-menu-service-nav">
 													<i className="tji-arrow-right-long"></i>

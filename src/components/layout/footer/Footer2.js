@@ -22,7 +22,7 @@ const Footer2 = () => {
 				<div className="footer-main-area">
 					<div className="row justify-content-between">
 						{/* Col 1: Contact & Info (Left Side) */}
-						<div className="col-xl-3 col-lg-4 col-md-6">
+						<div className="col-xl-4 col-lg-5 col-md-6">
 							<div className="footer-widget footer-col-1">
 								<div className="logo-area mb-4">
 									<Link href="/">
@@ -94,27 +94,6 @@ const Footer2 = () => {
 												className={isActive(service.link) ? "active" : ""}
 											>
 												{service.label}
-											</Link>
-										</li>
-									))}
-								</ul>
-							</div>
-						</div>
-
-
-
-						{/* Col 5: About & Other (Combined to save space if needed, or kept separate) */}
-						<div className="col-xl-auto col-lg-auto col-md-6">
-							<div className="footer-widget widget-nav-menu mb-4">
-								<h5 className="title">Company</h5>
-								<ul>
-									{footerData.company.map((item, index) => (
-										<li key={index}>
-											<Link
-												href={item.link}
-												className={isActive(item.link) ? "active" : ""}
-											>
-												{item.label}
 											</Link>
 										</li>
 									))}
