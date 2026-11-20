@@ -1,5 +1,6 @@
 import FaqItem2 from "@/components/shared/faq/FaqItem2";
 import BootstrapWrapper from "@/components/shared/wrappers/BootstrapWrapper";
+import siteConfig from "@/config/siteConfig";
 
 const Faq3 = () => {
 	const items = [
@@ -25,7 +26,7 @@ const Faq3 = () => {
 		},
 		{
 			title: "How do I get started with Alcalix?",
-			desc: "\tGetting started is easy! Simply reach out to us through our contact form or send us an email at office@alcalix.com, and we'll schedule a consultation to discuss your technology needs and how we can best assist you. Our team keeps you informed throughout the entire process, ensuring quality control, transparency, and timely delivery aligned with your business objectives.",
+			desc: `\tGetting started is easy! Simply reach out to us through our contact form or send us an email at ${siteConfig.email}, and we'll schedule a consultation to discuss your technology needs and how we can best assist you. Our team keeps you informed throughout the entire process, ensuring quality control, transparency, and timely delivery aligned with your business objectives.`,
 			initActive: false,
 		},
 	];

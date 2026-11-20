@@ -1,4 +1,5 @@
 import Link from "next/link";
+import siteConfig from "@/config/siteConfig";
 
 const TermsAndConditionsPrimary = () => {
 	return (
@@ -98,13 +99,13 @@ const TermsAndConditionsPrimary = () => {
 								<div id="contact-us" className="mt-5">
 									<h3>Contact Us</h3>
 									<p>
-										Alcalix Systems Inc.<br />
-										180 State Street, Suite 225,<br />
-										Southlake, TX 76092, USA
+										{siteConfig.company.name}<br />
+										{siteConfig.address.street},<br />
+										{siteConfig.address.city}, {siteConfig.address.state} {siteConfig.address.zip}, {siteConfig.address.country}
 									</p>
 									<p>
 										<strong>Email:</strong>{" "}
-										<Link href="mailto:office@alcalix.com">office@alcalix.com</Link>
+										<Link href={`mailto:${siteConfig.email}`}>{siteConfig.email}</Link>
 									</p>
 								</div>
 

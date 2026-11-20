@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import siteConfig from "@/config/siteConfig";
 
 const OurLegacy = () => {
 	return (
@@ -15,7 +16,7 @@ const OurLegacy = () => {
 								Our Legacy
 							</span>
 							<h2 className="legacy-title sec-title title-anim">
-								Driving Enterprise Excellence Across Global Talent &amp; Intelligent Systems
+								U.S. Staffing Expertise &amp; Intelligent Systems
 							</h2>
 						</div>
 					</div>
@@ -60,7 +61,7 @@ const OurLegacy = () => {
 								</span>
 								<h3 className="dock-title">USA Nationwide Delivery</h3>
 								<p className="dock-text">
-									Dedicated engineering pods and technical staffing across US markets from our Southlake, Texas office.
+									Dedicated engineering pods and technical staffing across US markets from our {siteConfig.address.city}, {siteConfig.address.stateFull} office.
 								</p>
 							</div>
 						</div>
@@ -80,9 +81,9 @@ const OurLegacy = () => {
 									</svg>
 								</div>
 								<div className="card-body-wrap">
-									<h4 className="card-title">IT Staffing Solutions</h4>
+									<h4 className="card-title">U.S. IT &amp; Non-IT Staffing</h4>
 									<p className="card-desc">
-										Contract, contract-to-hire, and dedicated technical pods across cloud, DevOps, and full-stack software engineering.
+										Contract, contract-to-hire, and dedicated technical teams for IT and non-IT roles across the United States.
 									</p>
 								</div>
 							</div>

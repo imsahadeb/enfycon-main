@@ -14,6 +14,26 @@ export const siteConfig = {
 
     // Social Media & Contact
     email: "connect@alcalix.com",
+
+    // Primary Office Address
+    address: {
+        street: "180 State Street, Suite 225",
+        city: "Southlake",
+        state: "TX",
+        stateFull: "Texas",
+        zip: "76092",
+        country: "USA",
+        countryFull: "United States",
+        full: "180 State Street, Suite 225, Southlake, TX, 76092, USA",
+        fullWithoutCountry: "180 State Street, Suite 225, Southlake, TX, 76092",
+        cityState: "Southlake, Texas, USA",
+        mapDirectionsUrl: "https://www.google.com/maps/dir/?api=1&destination=180+State+Street+Suite+225+Southlake+TX+76092",
+        mapViewUrl: "https://maps.google.com/?q=180+State+Street+Suite+225+Southlake+TX+76092",
+        mapEmbedUrl: "https://maps.google.com/maps?q=180%20State%20Street%2C%20Suite%20225%2C%20Southlake%2C%20TX%2076092&t=&z=15&ie=UTF8&iwloc=&output=embed",
+        toString() {
+            return this.full;
+        },
+    },
     socialLinks: {
         linkedin: "https://www.linkedin.com/company/alcalix-systems/",
         instagram: "https://www.instagram.com/alcalix.inc",

@@ -6,6 +6,7 @@ import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 
 import Link from "next/link";
 import Swal from "sweetalert2";
+import siteConfig from "@/config/siteConfig";
 
 const Contact2 = () => {
 	const [phone, setPhone] = useState("");
@@ -73,9 +74,9 @@ const Contact2 = () => {
 								<div className="location-indicator loc-1">
 									<div className="location-tooltip">
 										<span>USA Office:</span>
-										<p>180 State Street, Suite 225, Southlake, TX, 76092, USA</p>
-										<Link href="mailto:office@alcalix.com">
-											E: office@alcalix.com
+										<p>{siteConfig.address.full}</p>
+										<Link href={`mailto:${siteConfig.email}`}>
+											E: {siteConfig.email}
 										</Link>
 									</div>
 									<span className="hq-text">USA</span>

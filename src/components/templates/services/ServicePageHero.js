@@ -10,6 +10,8 @@ const ServicePageHero = ({ serviceSlug, breadcrums }) => {
 	const isDedicatedEngineeringPods = serviceSlug === "dedicated-engineering-pods";
 	const heroStyle = serviceSlug === "us-it-staffing"
 		? heroStyles[2]
+		: serviceSlug === "industrial-skilled-workforce"
+			? heroStyles[0]
 		: isDedicatedEngineeringPods ? heroStyles[0] : heroStyles[serviceIndex % heroStyles.length];
 	const capabilities = heroStyle === "service-editorial-clean"
 		? []
@@ -29,6 +31,7 @@ const ServicePageHero = ({ serviceSlug, breadcrums }) => {
 				? "/images/service/technology-talent-hero.webp"
 				: service.img4 || service.img}
 			imageAlt={`${service.title} service`}
+			ctaText={serviceSlug === "industrial-skilled-workforce" ? "Request workforce" : undefined}
 			capabilities={capabilities}
 			variant={heroStyle}
 		/>

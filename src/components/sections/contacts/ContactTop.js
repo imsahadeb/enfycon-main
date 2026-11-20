@@ -1,4 +1,5 @@
 import Link from "next/link";
+import siteConfig from "@/config/siteConfig";
 
 const ContactTop = () => {
 	return (
@@ -26,7 +27,7 @@ const ContactTop = () => {
 								<i className="tji-location-3"></i>
 							</div>
 							<h3 className="contact-title">Our Location</h3>
-							<p>180 State Street, Suite 225, Southlake, TX, 76092</p>
+							<p>{siteConfig.address.fullWithoutCountry}</p>
 						</div>
 					</div>
 					<div className="col-xl-3 col-lg-6 col-sm-6">
@@ -40,10 +41,7 @@ const ContactTop = () => {
 							<h3 className="contact-title">Email us</h3>
 							<ul className="contact-list">
 								<li>
-									<Link href="mailto:support@alcalix.com">support@alcalix.com</Link>
-								</li>
-								<li>
-									<Link href="mailto:info@alcalix.com">info@alcalix.com</Link>
+									<Link href={`mailto:${siteConfig.email}`}>{siteConfig.email}</Link>
 								</li>
 							</ul>
 						</div>

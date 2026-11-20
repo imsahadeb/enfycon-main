@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Swal from "sweetalert2";
+import siteConfig from "@/config/siteConfig";
 
 const ContactHeadquartersMap = () => {
 	const [email, setEmail] = useState("");
@@ -41,7 +42,7 @@ const ContactHeadquartersMap = () => {
 			Swal.fire({
 				icon: "info",
 				title: "Inquiry Logged",
-				text: "Thank you! Your inquiry has been forwarded to our Southlake office.",
+				text: `Thank you! Your inquiry has been forwarded to our ${siteConfig.address.city} office.`,
 				confirmButtonColor: "var(--tj-color-theme-primary)",
 			});
 			setEmail("");
@@ -61,7 +62,7 @@ const ContactHeadquartersMap = () => {
 							Where is our <span className="accent-text">USA office located?</span>
 						</h2>
 						<p className="section-subtitle">
-							Alcalix Systems Inc. is located in Southlake, Texas. Get directions to our Southlake Town Square office or email our team directly.
+							{siteConfig.company.name} is located in {siteConfig.address.city}, {siteConfig.address.stateFull}. Get directions to our {siteConfig.address.city} office or email our team directly.
 						</p>
 					</div>
 				</div>
@@ -76,14 +77,14 @@ const ContactHeadquartersMap = () => {
 									<i className="fa-solid fa-building"></i>
 								</div>
 								<div className="hq-block-text">
-									<h3 className="hq-block-title">USA Office, Southlake</h3>
+									<h3 className="hq-block-title">USA Office, {siteConfig.address.city}</h3>
 									<p className="hq-address">
-										<strong>Alcalix Systems Inc.</strong><br />
-										180 State Street, Suite 225<br />
-										Southlake, TX, 76092, USA
+										<strong>{siteConfig.company.name}</strong><br />
+										{siteConfig.address.street}<br />
+										{siteConfig.address.city}, {siteConfig.address.state}, {siteConfig.address.zip}, {siteConfig.address.country}
 									</p>
 									<a
-										href="https://www.google.com/maps/dir/?api=1&destination=180+State+Street+Suite+225+Southlake+TX+76092"
+										href={siteConfig.address.mapDirectionsUrl}
 										target="_blank"
 										rel="noopener noreferrer"
 										className="hq-direction-link"
@@ -101,8 +102,8 @@ const ContactHeadquartersMap = () => {
 								<div className="hq-block-text">
 									<h3 className="hq-block-title">Direct Email</h3>
 									<p className="hq-phone">
-										<Link href="mailto:office@alcalix.com" className="phone-link">
-											office@alcalix.com
+										<Link href={`mailto:${siteConfig.email}`} className="phone-link">
+											{siteConfig.email}
 										</Link>
 									</p>
 									<span className="hq-hours-note">Monday – Friday: 8:30 AM – 6:00 PM CST</span>
@@ -143,11 +144,11 @@ const ContactHeadquartersMap = () => {
 						<div className="hq-map-card">
 							<div className="map-card-topbar">
 								<div className="map-badge-info">
-									<div className="map-badge-title">Alcalix Systems Inc.</div>
-									<div className="map-badge-sub">180 State Street, Suite 225, Southlake, TX, 76092</div>
+									<div className="map-badge-title">{siteConfig.company.name}</div>
+									<div className="map-badge-sub">{siteConfig.address.fullWithoutCountry}</div>
 								</div>
 								<a
-									href="https://maps.google.com/?q=180+State+Street+Suite+225+Southlake+TX+76092"
+									href={siteConfig.address.mapViewUrl}
 									target="_blank"
 									rel="noopener noreferrer"
 									className="map-open-btn"
@@ -157,8 +158,8 @@ const ContactHeadquartersMap = () => {
 							</div>
 							<div className="map-iframe-container">
 								<iframe
-									title="Alcalix USA Office Southlake Texas"
-									src="https://maps.google.com/maps?q=180%20State%20Street%2C%20Suite%20225%2C%20Southlake%2C%20TX%2076092&t=&z=15&ie=UTF8&iwloc=&output=embed"
+									title={`${siteConfig.company.name} USA Office ${siteConfig.address.city} ${siteConfig.address.stateFull}`}
+									src={siteConfig.address.mapEmbedUrl}
 									width="100%"
 									height="100%"
 									style={{ border: 0 }}

@@ -1,11 +1,12 @@
 "use client";
 import Link from "next/link";
+import siteConfig from "@/config/siteConfig";
 
 const routingCards = [
 	{
 		title: "Office location",
 		description:
-			"Alcalix office is located in Southlake, Texas, serving enterprise clients across the United States.",
+			`Alcalix office is located in ${siteConfig.address.city}, ${siteConfig.address.stateFull}, serving enterprise clients across the United States.`,
 		linkText: "View office details ➔",
 		url: "#hq",
 		isAnchor: true,
@@ -23,7 +24,7 @@ const routingCards = [
 		description:
 			"Scope a project or program with our consulting team: custom teams and managed delivery that execute the outcome, not just advise on it.",
 		linkText: "Talk to consulting ➔",
-		url: "mailto:office@alcalix.com",
+		url: `mailto:${siteConfig.email}`,
 		isAnchor: false,
 	},
 	{

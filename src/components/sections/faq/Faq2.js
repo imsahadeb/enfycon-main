@@ -29,7 +29,7 @@ const Faq2 = ({
 		},
 		{
 			title: "How do I get started with Alcalix?",
-			desc: "\tGetting started is easy! Simply reach out to us through our contact form or send us an email at office@alcalix.com, and we'll schedule a consultation to discuss your technology needs and how we can best assist you. Our team keeps you informed throughout the entire process, ensuring quality control, transparency, and timely delivery aligned with your business objectives.",
+			desc: `\tGetting started is easy! Simply reach out to us through our contact form or send us an email at ${siteConfig.email}, and we'll schedule a consultation to discuss your technology needs and how we can best assist you. Our team keeps you informed throughout the entire process, ensuring quality control, transparency, and timely delivery aligned with your business objectives.`,
 			initActive: false,
 		},
 	],
@@ -43,12 +43,12 @@ const Faq2 = ({
 	type = 1,
 	callBoxText = "Contact Us",
 	contactLink,
-	contactText = typeof siteConfig.email === "string" ? siteConfig.email : (siteConfig.email?.display || "office@alcalix.com"),
+	contactText = siteConfig.email,
 	rightTitle,
 	showCallBox = true,
 }) => {
 	const items = data;
-	const emailAddress = typeof siteConfig.email === "string" ? siteConfig.email : (siteConfig.email?.address || "office@alcalix.com");
+	const emailAddress = siteConfig.email;
 	return (
 		<section
 			className={`tj-faq-section section-gap  ${type === 3 || type === 4 ? "" : "tj-arrange-container-2"

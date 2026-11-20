@@ -2,6 +2,7 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
+import siteConfig from "@/config/siteConfig";
 
 const AboutCompanyLocation = () => {
 	return (
@@ -71,17 +72,17 @@ const AboutCompanyLocation = () => {
 											United States Office
 										</span>
 										<h3 className="location-title mb-3" style={{ fontSize: "24px", fontWeight: "700" }}>
-											Southlake, Texas, USA
+											{siteConfig.address.cityState}
 										</h3>
 										<div className="location-info mb-4">
 											<p className="address mb-2" style={{ display: "flex", gap: "10px", alignItems: "flex-start", color: "var(--tj-color-text-body)" }}>
 												<i className="tji-location-3" style={{ color: "var(--tj-color-theme-primary)", marginTop: "4px" }}></i>
-												<span>180 State Street, Suite 225, Southlake, TX, 76092, USA</span>
+												<span>{siteConfig.address.full}</span>
 											</p>
 											<p className="contact-link mb-0" style={{ display: "flex", gap: "10px", alignItems: "center" }}>
 												<i className="tji-envelop" style={{ color: "var(--tj-color-theme-primary)" }}></i>
-												<Link href="mailto:office@alcalix.com" style={{ color: "var(--tj-color-text-body)", textDecoration: "none" }}>
-													office@alcalix.com
+												<Link href={`mailto:${siteConfig.email}`} style={{ color: "var(--tj-color-text-body)", textDecoration: "none" }}>
+													{siteConfig.email}
 												</Link>
 											</p>
 										</div>

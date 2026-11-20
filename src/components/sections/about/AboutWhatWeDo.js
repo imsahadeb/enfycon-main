@@ -3,9 +3,9 @@ import React from "react";
 const pillars = [
 	{
 		id: 1,
-		title: "Enterprise IT Staffing",
+		title: "U.S. IT & Non-IT Staffing",
 		icon: "fa-light fa-laptop-code",
-		desc: "Rapidly source, screen, and deploy pre-vetted senior software engineers, cloud architects, cybersecurity specialists, and dedicated technical pods across the United States.",
+		desc: "Source, screen, and place qualified IT and non-IT talent for organizations hiring across the United States.",
 	},
 	{
 		id: 2,

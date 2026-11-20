@@ -3,7 +3,7 @@ import Image from "next/image";
 import React from "react";
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 
-const FullScreenHero = ({ title, text, breadcrums = [], image, id, variant, imageAlt, capabilities = [] }) => {
+const FullScreenHero = ({ title, text, breadcrums = [], image, id, variant, imageAlt, capabilities = [], ctaText = "Talk to a specialist" }) => {
 	const isDetailHero = variant?.startsWith("service-") || variant?.startsWith("industry-");
 	if (isDetailHero) {
 		const isIndustryHero = variant?.startsWith("industry-");
@@ -34,7 +34,7 @@ const FullScreenHero = ({ title, text, breadcrums = [], image, id, variant, imag
 						: <p>{text}</p>}
 				</div>
 				<div className="tj-service-detail-hero__actions">
-					<ButtonPrimary text="Talk to a specialist" url="/contact-us" />
+					<ButtonPrimary text={ctaText} url="/contact-us" />
 				</div>
 			</>
 		);

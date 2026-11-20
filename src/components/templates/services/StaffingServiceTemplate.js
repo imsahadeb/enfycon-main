@@ -24,8 +24,10 @@ const StaffingServiceTemplate = ({ serviceSlug }) => {
         keyBenefits,
         whyUsItems,
         faqs,
-        categoryId
+        categoryId,
+        staffingCategories
     } = currentItem;
+    const isIndustrialWorkforce = serviceSlug === "industrial-skilled-workforce";
 
     const breadcrums = [
         { name: "Services", path: "/services" },
@@ -83,12 +85,30 @@ const StaffingServiceTemplate = ({ serviceSlug }) => {
                 </div>
             </section>
 
+            {staffingCategories?.length > 0 && (
+                <section className="section-gap pt-0" aria-labelledby="staffing-categories-title">
+                    <div className="container">
+                        <h2 id="staffing-categories-title" className="section-title text-primary mb-4">Staffing Categories</h2>
+                        <div className="staffing-category-list">
+                            {staffingCategories.map(({ title: categoryTitle, desc: categoryDesc }) => (
+                                <div className="row g-3 py-3 border-bottom" key={categoryTitle}>
+                                    <div className="col-md-4"><h3 className="h5 mb-0">{categoryTitle}</h3></div>
+                                    <div className="col-md-8"><p className="mb-0">{categoryDesc}</p></div>
+                                </div>
+                            ))}
+                        </div>
+                    </div>
+                </section>
+            )}
+
             {/* Challenges Section (Using ApproachSection Layout) */}
             {approachItems && (
                 <ApproachSection
                     approach={{
                         title: "Challenges We Solve",
-                        desc: "Navigating the complexities of modern IT staffing requires overcoming significant hurdles.",
+                        desc: isIndustrialWorkforce
+                            ? "We help employers address the workforce challenges that affect industrial and field operations."
+                            : "Navigating the complexities of modern IT staffing requires overcoming significant hurdles.",
                         items: approachItems
                     }}
                 />

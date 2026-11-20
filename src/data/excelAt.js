@@ -22,8 +22,8 @@ export const excelCapabilities = [
 	},
 	{
 		id: 4,
-		title: "IT Staffing Solutions",
-		description: "Providing pre-vetted senior software engineers, cloud architects, and dedicated technical pods across US and global markets.",
+		title: "U.S. IT & Non-IT Staffing",
+		description: "Connecting U.S. employers with qualified IT and non-IT talent through contract, contract-to-hire, and dedicated team options.",
 		image: "/images/service/us-it-staffing.png",
 		iconType: "staffing",
 	},

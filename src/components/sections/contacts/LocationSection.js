@@ -1,13 +1,14 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
+import siteConfig from "@/config/siteConfig";
 
 const locations = [
     {
         title: "USA Office",
-        address: "180 State Street, Suite 225, Southlake, TX, 76092, USA",
-        phone: "",
-        email: "office@alcalix.com",
+        address: siteConfig.address.full,
+        phone: siteConfig.phone.display,
+        email: siteConfig.email,
         image: "/images/locations/texas.png",
     },
 ];

@@ -3,6 +3,7 @@ import Header from "@/components/layout/header/Header";
 import BackToTop from "@/components/shared/others/BackToTop";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { constructMetadata } from "@/libs/seo";
+import siteConfig from "@/config/siteConfig";
 
 import ContactHeroHub from "@/components/sections/contacts/ContactHeroHub";
 import ContactTeamsGrid from "@/components/sections/contacts/ContactTeamsGrid";
@@ -10,8 +11,8 @@ import ContactProcessSteps from "@/components/sections/contacts/ContactProcessSt
 import ContactHeadquartersMap from "@/components/sections/contacts/ContactHeadquartersMap";
 
 export const metadata = constructMetadata({
-    title: "Contact Us | Alcalix Systems Inc. IT & AI Solutions",
-    description: "Get in touch with Alcalix Systems Inc. Specialized talent, consulting, and AI systems located in Southlake, Texas.",
+    title: `Contact Us | ${siteConfig.company.name} IT & AI Solutions`,
+    description: `Get in touch with ${siteConfig.company.name}. Specialized talent, consulting, and AI systems located in ${siteConfig.address.city}, ${siteConfig.address.stateFull}.`,
     image: "/images/bg/service-banner.jpg",
 });
 

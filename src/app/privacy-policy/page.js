@@ -7,6 +7,7 @@ import { constructMetadata } from "@/libs/seo";
 import FullScreenHero from "@/components/sections/hero/FullScreenHero";
 import Link from "next/link";
 import { footerData } from "@/data/footerData";
+import siteConfig from "@/config/siteConfig";
 
 export const metadata = constructMetadata({
     title: "Privacy Policy - Alcalix Systems Inc.",
@@ -115,7 +116,7 @@ export default function PrivacyPolicy() {
 
                                             <h3 className="mt-5 mb-3">10. Contact Information</h3>
                                             <p className="mb-3">
-                                                Alcalix Systems Inc. welcomes feedback regarding this Privacy Policy. If at any time you believe that an Alcalix Site has not adhered to this Privacy Policy, please contact Alcalix Systems Inc. and we will use all commercially reasonable efforts to promptly investigate and correct any problems. Email should be sent to <a href="mailto:privacy@alcalix.com">privacy@alcalix.com</a>.
+                                                {siteConfig.company.name} welcomes feedback regarding this Privacy Policy. If at any time you believe that an Alcalix Site has not adhered to this Privacy Policy, please contact {siteConfig.company.name} and we will use all commercially reasonable efforts to promptly investigate and correct any problems. Email should be sent to <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>.
                                             </p>
 
                                             <div className="bg-light p-4 rounded mt-5">
@@ -216,8 +217,8 @@ export default function PrivacyPolicy() {
                                                 To ask questions or comment about this Privacy Policy and our privacy practices, contact us at:
                                             </p>
                                             <ul className="mb-4 ps-3">
-                                                <li><strong>By email:</strong> <a href={`mailto:${footerData.contactInfo.email}`}>{footerData.contactInfo.email}</a></li>
-                                                <li><strong>By mail:</strong> ATTN: Compliance Manager, Alcalix Systems Inc., {footerData.contactInfo.address}</li>
+                                                <li><strong>By email:</strong> <a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></li>
+                                                <li><strong>By mail:</strong> ATTN: Compliance Manager, {siteConfig.company.name}, {siteConfig.address.full}</li>
                                             </ul>
 
                                             <h3 className="mt-5 mb-3">Revisions to the Policy</h3>

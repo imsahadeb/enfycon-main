@@ -1,9 +1,9 @@
 export const heroSlides = [
     {
-        subtitle: "IT Consulting & Staffing",
-        title: "Enterprise IT Staffing Built For Speed And Scale",
-        titleLines: ["Enterprise IT Staffing", "Built For Speed And Scale"],
-        desc: "Delivering pre-vetted senior software engineers, cloud architects, and dedicated technical pods across US and global markets with rapid turnaround.",
+        subtitle: "U.S. IT & Non-IT Staffing",
+        title: "U.S. Staffing Built For Speed And Scale",
+        titleLines: ["U.S. Staffing", "Built For Speed And Scale"],
+        desc: "Connecting U.S. employers with qualified IT and non-IT talent through responsive, role-specific staffing support.",
         img: "/images/hero/it-stuffing.jpg",
         thumbImg: "/images/hero/it-staffing_80x80.jpg",
         slug: "it-professional-staffing",

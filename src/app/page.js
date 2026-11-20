@@ -4,6 +4,7 @@ import About3 from "@/components/sections/about/About3";
 import Hero2 from "@/components/sections/hero/Hero2";
 import OurLegacy from "@/components/sections/about/OurLegacy";
 import WhatWeExcelAt from "@/components/sections/services/WhatWeExcelAt";
+import USStaffingProcess from "@/components/sections/process/USStaffingProcess";
 import dynamic from "next/dynamic";
 
 const Blogs2 = dynamic(() => import("@/components/sections/blogs/Blogs2"));
@@ -38,6 +39,7 @@ export default async function Home() {
 						<Hero2 />
 						<OurLegacy />
 						<WhatWeExcelAt />
+						<USStaffingProcess id="home-us-staffing-process" />
 						<Testimonials2 />
 						<Faq2 type={2} />
 					</main>

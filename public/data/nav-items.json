@@ -30,6 +30,12 @@
 						"name": "Dedicated Engineering Pods",
 						"icon": "tji-service-3",
 						"path": "/services/it-professional-staffing/dedicated-engineering-pods"
+					},
+					{
+						"id": 7,
+						"name": "Industrial & Skilled Workforce",
+						"icon": "tji-service-2",
+						"path": "/services/it-professional-staffing/industrial-skilled-workforce"
 					}
 				]
 			},

@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import siteConfig from "@/config/siteConfig";
 
 const ContactHeroHub = ({ onSelectPath }) => {
 	const handlePathClick = (e, pathName) => {
@@ -18,7 +19,7 @@ const ContactHeroHub = ({ onSelectPath }) => {
 						<div className="hero-left-content">
 							<h1 className="hero-main-title">Contact us</h1>
 							<p className="hero-main-desc">
-								Alcalix Systems Inc. is an enterprise talent, consulting, and AI systems company that delivers mission-critical business outcomes across the United States. Contact us to hire for a role, build a dedicated engineering team, own an outcome, or plan your AI roadmap. Reach us by email at office@alcalix.com or at our USA office in Southlake, Texas.
+								{siteConfig.company.name} is an enterprise talent, consulting, and AI systems company that delivers mission-critical business outcomes across the United States. Contact us to hire for a role, build a dedicated engineering team, own an outcome, or plan your AI roadmap. Reach us by email at {siteConfig.email} or at our USA office in {siteConfig.address.city}, {siteConfig.address.stateFull}.
 							</p>
 
 							<div className="hero-contact-anchors">
@@ -28,8 +29,8 @@ const ContactHeroHub = ({ onSelectPath }) => {
 									</span>
 									<span>
 										Email us direct at{" "}
-										<Link href="mailto:office@alcalix.com" className="anchor-link">
-											<strong>office@alcalix.com</strong>
+										<Link href={`mailto:${siteConfig.email}`} className="anchor-link">
+											<strong>{siteConfig.email}</strong>
 										</Link>
 									</span>
 								</div>
@@ -39,7 +40,7 @@ const ContactHeroHub = ({ onSelectPath }) => {
 									</span>
 									<span>
 										USA Office:{" "}
-										<strong>Alcalix Systems Inc., 180 State Street, Suite 225, Southlake, TX, 76092</strong>
+										<strong>{siteConfig.company.name}, {siteConfig.address.fullWithoutCountry}</strong>
 									</span>
 								</div>
 							</div>
