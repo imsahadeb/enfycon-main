@@ -56,11 +56,11 @@ const OurLegacy = () => {
 										<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
 										<circle cx="12" cy="10" r="3"></circle>
 									</svg>
-									Global Delivery Footprint
+									United States Delivery Footprint
 								</span>
-								<h3 className="dock-title">USA &bull; UAE &bull; India</h3>
+								<h3 className="dock-title">USA Nationwide Delivery</h3>
 								<p className="dock-text">
-									Cross-border engineering squads, 24/7 follow-the-sun technical delivery, and localized executive governance.
+									Dedicated engineering pods and technical staffing across US markets from our Southlake, Texas office.
 								</p>
 							</div>
 						</div>

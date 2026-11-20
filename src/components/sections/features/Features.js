@@ -14,8 +14,8 @@ const Features = ({ type, id }) => {
 			icon: "tji-innovative",
 		},
 		{
-			title: "Global Reach & Support",
-			desc: "Operating across USA, India, and UAE, our dedicated teams provide world-class technology, talent, and support to transform businesses worldwide with transparency and accountability.",
+			title: "Nationwide Reach & Dedicated Support",
+			desc: "Operating across the United States, our dedicated teams provide world-class technology, talent, and support to transform enterprises with transparency and accountability.",
 			icon: "tji-support",
 		},
 	];
@@ -37,7 +37,7 @@ const Features = ({ type, id }) => {
 										</h2>
 									</div>
 									<div className="btn-wrap wow fadeInUp" data-wow-delay=".6s">
-										<ButtonPrimary text="Request a Call" url="/contact-us" />
+										<ButtonPrimary text="Get in Touch" url="/contact-us" />
 									</div>
 								</div>
 							</div>

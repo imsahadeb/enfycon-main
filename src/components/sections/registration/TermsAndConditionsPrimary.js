@@ -98,14 +98,9 @@ const TermsAndConditionsPrimary = () => {
 								<div id="contact-us" className="mt-5">
 									<h3>Contact Us</h3>
 									<p>
-										180 State Street,<br />
-										Suite 225,<br />
-										Southlake, TX 76092,<br />
-										United States
-									</p>
-									<p>
-										<strong>Phone:</strong>{" "}
-										<Link href="tel:+12012017078">+1 201.201.7078</Link>
+										Alcalix Systems Inc.<br />
+										180 State Street, Suite 225,<br />
+										Southlake, TX 76092, USA
 									</p>
 									<p>
 										<strong>Email:</strong>{" "}

@@ -20,7 +20,7 @@ const ContactHeadquartersMap = () => {
 					email: email,
 					firstName: "Direct Inquiry",
 					lastName: "(Website Lead)",
-					subject: "Headquarters Direct Inquiry",
+					subject: "Office Direct Inquiry",
 					message: `Direct inquiry from website visitor with email: ${email}`,
 				}),
 			});
@@ -41,7 +41,7 @@ const ContactHeadquartersMap = () => {
 			Swal.fire({
 				icon: "info",
 				title: "Inquiry Logged",
-				text: "Thank you! Your inquiry has been forwarded to our Southlake corporate office.",
+				text: "Thank you! Your inquiry has been forwarded to our Southlake office.",
 				confirmButtonColor: "var(--tj-color-theme-primary)",
 			});
 			setEmail("");
@@ -56,12 +56,12 @@ const ContactHeadquartersMap = () => {
 				{/* Section Header */}
 				<div className="row justify-content-center mb-5">
 					<div className="col-lg-8 text-center">
-						<span className="section-eyebrow">HEADQUARTERS</span>
+						<span className="section-eyebrow">OUR LOCATION</span>
 						<h2 className="section-main-title">
-							Where is Alcalix <span className="accent-text">headquartered?</span>
+							Where is our <span className="accent-text">USA office located?</span>
 						</h2>
 						<p className="section-subtitle">
-							Alcalix corporate office is in Southlake, Texas. Reach out to our executive line, get directions to our Southlake Town Square headquarters, or submit a direct inquiry below.
+							Alcalix Systems Inc. is located in Southlake, Texas. Get directions to our Southlake Town Square office or email our team directly.
 						</p>
 					</div>
 				</div>
@@ -76,10 +76,11 @@ const ContactHeadquartersMap = () => {
 									<i className="fa-solid fa-building"></i>
 								</div>
 								<div className="hq-block-text">
-									<h3 className="hq-block-title">Corporate office, Southlake</h3>
+									<h3 className="hq-block-title">USA Office, Southlake</h3>
 									<p className="hq-address">
+										<strong>Alcalix Systems Inc.</strong><br />
 										180 State Street, Suite 225<br />
-										Southlake, Texas 76092, United States
+										Southlake, TX, 76092, USA
 									</p>
 									<a
 										href="https://www.google.com/maps/dir/?api=1&destination=180+State+Street+Suite+225+Southlake+TX+76092"
@@ -92,16 +93,16 @@ const ContactHeadquartersMap = () => {
 								</div>
 							</div>
 
-							{/* Direct Phone Line */}
+							{/* Direct Email (No Phone) */}
 							<div className="hq-office-block mt-4">
 								<div className="hq-block-icon" aria-hidden="true">
-									<i className="fa-solid fa-phone"></i>
+									<i className="fa-solid fa-envelope"></i>
 								</div>
 								<div className="hq-block-text">
-									<h3 className="hq-block-title">Direct Line</h3>
+									<h3 className="hq-block-title">Direct Email</h3>
 									<p className="hq-phone">
-										<Link href="tel:+12012017078" className="phone-link">
-											+1 (201) 201-7078
+										<Link href="mailto:office@alcalix.com" className="phone-link">
+											office@alcalix.com
 										</Link>
 									</p>
 									<span className="hq-hours-note">Monday – Friday: 8:30 AM – 6:00 PM CST</span>
@@ -143,7 +144,7 @@ const ContactHeadquartersMap = () => {
 							<div className="map-card-topbar">
 								<div className="map-badge-info">
 									<div className="map-badge-title">Alcalix Systems Inc.</div>
-									<div className="map-badge-sub">180 State St, Suite 225, Southlake, TX 76092</div>
+									<div className="map-badge-sub">180 State Street, Suite 225, Southlake, TX, 76092</div>
 								</div>
 								<a
 									href="https://maps.google.com/?q=180+State+Street+Suite+225+Southlake+TX+76092"
@@ -156,7 +157,7 @@ const ContactHeadquartersMap = () => {
 							</div>
 							<div className="map-iframe-container">
 								<iframe
-									title="Alcalix Corporate Headquarters Southlake Texas"
+									title="Alcalix USA Office Southlake Texas"
 									src="https://maps.google.com/maps?q=180%20State%20Street%2C%20Suite%20225%2C%20Southlake%2C%20TX%2076092&t=&z=15&ie=UTF8&iwloc=&output=embed"
 									width="100%"
 									height="100%"

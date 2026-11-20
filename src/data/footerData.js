@@ -41,8 +41,8 @@ export const footerData = {
     ],
     contactInfo: {
         description: "Accelerating your digital future with AI-driven innovation and engineering excellence.",
-        address: "180 State Street, Suite 225, Southlake, TX 76092, United States",
-        phone: "+1 201.201.7078",
+        address: "180 State Street, Suite 225, Southlake, TX, 76092, USA",
+        phone: "",
         email: "office@alcalix.com"
     }
 };

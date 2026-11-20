@@ -18,18 +18,18 @@ const ContactHeroHub = ({ onSelectPath }) => {
 						<div className="hero-left-content">
 							<h1 className="hero-main-title">Contact us</h1>
 							<p className="hero-main-desc">
-								Alcalix Systems Inc. is a talent, consulting, and AI systems company that delivers mission-critical business outcomes. Contact us to hire for a role, build a dedicated engineering team, own an outcome, or plan your AI roadmap. Reach us by phone at +1 (201) 201-7078, through the direct team channels below, or at our corporate office in Southlake, Texas.
+								Alcalix Systems Inc. is an enterprise talent, consulting, and AI systems company that delivers mission-critical business outcomes across the United States. Contact us to hire for a role, build a dedicated engineering team, own an outcome, or plan your AI roadmap. Reach us by email at office@alcalix.com or at our USA office in Southlake, Texas.
 							</p>
 
 							<div className="hero-contact-anchors">
 								<div className="hero-anchor-item">
 									<span className="anchor-icon" aria-hidden="true">
-										<i className="fa-solid fa-phone"></i>
+										<i className="fa-solid fa-envelope"></i>
 									</span>
 									<span>
-										Call us direct at{" "}
-										<Link href="tel:+12012017078" className="anchor-link">
-											<strong>+1 (201) 201-7078</strong>
+										Email us direct at{" "}
+										<Link href="mailto:office@alcalix.com" className="anchor-link">
+											<strong>office@alcalix.com</strong>
 										</Link>
 									</span>
 								</div>
@@ -38,8 +38,8 @@ const ContactHeroHub = ({ onSelectPath }) => {
 										<i className="fa-solid fa-location-dot"></i>
 									</span>
 									<span>
-										Corporate headquarters:{" "}
-										<strong>180 State Street, Suite 225, Southlake, TX 76092</strong>
+										USA Office:{" "}
+										<strong>Alcalix Systems Inc., 180 State Street, Suite 225, Southlake, TX, 76092</strong>
 									</span>
 								</div>
 							</div>

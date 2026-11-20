@@ -72,54 +72,13 @@ const Contact2 = () => {
 								<img src="/images/bg/map.svg" alt="Image" />
 								<div className="location-indicator loc-1">
 									<div className="location-tooltip">
-										<span>Head office:</span>
-									<p>180 State Street, Suite 225, Southlake, TX, 76092.</p>
-										<Link href="tel:+12012017078">P: +1 (201) 201-7078</Link>
+										<span>USA Office:</span>
+										<p>180 State Street, Suite 225, Southlake, TX, 76092, USA</p>
 										<Link href="mailto:office@alcalix.com">
-											M: office@alcalix.com
+											E: office@alcalix.com
 										</Link>
 									</div>
-									<span className="hq-text">HQ</span>
-								</div>
-								<div className="location-indicator loc-2">
-									<div className="location-tooltip">
-										<span>Regional office:</span>
-										<p>N4/345, Block N4, IRC Village, Bhubaneswar, Odisha 751015, India.</p>
-										<Link href="tel:+916743513070">P: +91 674 351 3070</Link>
-										<Link href="mailto:odc@alcalix.com">
-											M: odc@alcalix.com
-										</Link>
-									</div>
-									<span className="odc-text">ODC</span>
-								</div>
-								<div className="location-indicator loc-3">
-									<div className="location-tooltip">
-										<span>Regional office:</span>
-										<p>6500 Emerald Parkway, Suite 100 Dublin, Ohio 43016, USA.</p>
-										<Link href="tel:+12168883007">P: +1 (216) 888-3007</Link>
-										<Link href="mailto:ohio@alcalix.com">
-											M: ohio@alcalix.com
-										</Link>
-									</div>
-								</div>
-								<div className="location-indicator loc-4">
-									<div className="location-tooltip">
-										<span>Regional office:</span>
-										<p>112 Capitol Trail, Suite A33, Newark DE 19711, USA.</p>
-										<Link href="tel:+13022731130">P: +1 (302) 273-1130</Link>
-										<Link href="mailto:delaware@alcalix.com">
-											M: delaware@alcalix.com
-										</Link>
-									</div>
-								</div>
-								<div className="location-indicator loc-5">
-									<div className="location-tooltip">
-										<span>Regional office:</span>
-										<p>Unit No. 308 & 309, Jains Sadguru Image's Capital Park, Madhapur, Hyderabad 500084, India.</p>
-										<Link href="mailto:hydrabad@alcalix.com">
-											M: hydrabad@alcalix.com
-										</Link>
-									</div>
+									<span className="hq-text">USA</span>
 								</div>
 							</div>
 						</div>

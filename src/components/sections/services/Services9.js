@@ -24,13 +24,13 @@ const Services9 = ({ id }) => {
 			icon: "fa-light fa-building",
 		},
 		{
-			title: "Global Expansion",
-			desc: "Alcalix expanded operations across the USA, India, and the UAE, supporting enterprises with Technology Hiring Solutions, AI-driven solutions, and digital transformation services, while emphasizing accountability and transparency.",
+			title: "Nationwide Growth",
+			desc: "Alcalix scaled operations across the United States, supporting enterprises with Technology Hiring Solutions, AI-driven solutions, and digital transformation services, while emphasizing accountability and transparency.",
 			images: [
 				"/images/history/history-expansion.png",
 			],
 			year: "2021",
-			icon: "fa-light fa-globe",
+			icon: "fa-light fa-network-wired",
 		},
 		{
 			title: "AI-Led Innovation",
@@ -42,8 +42,8 @@ const Services9 = ({ id }) => {
 			icon: "fa-light fa-brain-circuit",
 		},
 		{
-			title: "Strategic Partnerships",
-			desc: "Forged strategic partnerships with the Government of India and key technology partners to drive large-scale digital initiatives and foster technology-driven growth.",
+			title: "Enterprise Partnerships",
+			desc: "Forged strategic enterprise technology alliances to drive large-scale digital initiatives and foster technology-driven growth across key US industry sectors.",
 			images: [
 				"/images/history/history-partnerships.png",
 			],

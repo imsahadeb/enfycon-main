@@ -297,7 +297,7 @@ export const serviceCategories = [
         name: "IT Professional Staffing",
         title: "IT Professional Staffing",
         metaTitle: "IT Professional Staffing & Tech Recruitment | Alcalix",
-        metaDescription: "Hire top-tier IT talent with Alcalix's staffing solutions. We provide US Technology Hiring, Domestic Staffing, and Offshore Dedicated Teams for your digital needs.",
+        metaDescription: "Hire top-tier IT talent with Alcalix's staffing solutions. We provide US Technology Hiring, Domestic Staffing, and Dedicated Engineering Pods for your digital needs.",
         desc: "Connect with top-tier IT talent to power your digital transformation. Our staffing solutions provide skilled professionals across all technology domains, ensuring you have the expertise to drive innovation.",
         services: [
             {
@@ -489,95 +489,95 @@ export const serviceCategories = [
                 iconName: "tji-service-2",
             },
             {
-                id: "offshore-dedicated-teams",
-                title: "Offshore Dedicated Teams",
-                metaTitle: "Offshore Dedicated Development Teams | Remote Engineering | Alcalix",
-                metaDescription: "Scale your engineering capacity with Alcalix's Offshore Dedicated Teams. Access top global talent, reduce costs by 60%, and accelerate delivery with 24/7 productivity.",
-                keywords: ["Offshore Development Center", "Dedicated Remote Teams", "Offshore Software Development", "Remote Engineering Team", "Global Talent Pool", "Cost Effective Staffing", "ODC Services"],
-                desc: "Accelerate your product development and optimize costs with Alcalix's Offshore Dedicated Teams. We build and manage remote teams that function as a seamless extension of your in-house engineering department.",
-                catchyTitle: "Borderless Innovation, Infinite Scale",
-                overview: "Alcalix's Offshore Dedicated Teams service is a strategic game-changer that allows you to scale your engineering capabilities rapidly and cost-effectively without compromising on quality. We set up exclusive, high-performance teams in our state-of-the-art global delivery centers that work solely for you. Unlike traditional outsourcing, these are your teams—they adopt your tools, your methodologies, and your culture.\n\nYou retain full control over product direction, roadmap, and daily task management, while we handle the heavy lifting of recruitment, infrastructure, HR administration, and legal compliance. This model offers the perfect balance of control and flexibility. By tapping into global talent pools, you can accelerate your development cycles, accessing top-tier engineers who might be scarce or prohibitively expensive in your local market. We bridge the distance with rigorous communication protocols and overlapping work hours.",
+                id: "dedicated-engineering-pods",
+                title: "Dedicated Engineering Pods",
+                metaTitle: "Dedicated Engineering Pods | Agile Remote Teams | Alcalix",
+                metaDescription: "Scale your engineering capacity with Alcalix's Dedicated Engineering Pods. Access pre-vetted US technical talent and accelerate delivery with agile workflows.",
+                keywords: ["Dedicated Engineering Pods", "Dedicated Remote Teams", "Agile Software Pods", "Remote Engineering Team", "US Tech Talent", "Staff Augmentation", "Agile Engineering"],
+                desc: "Accelerate your product development and optimize velocity with Alcalix's Dedicated Engineering Pods. We assemble and manage focused technical squads that function as a seamless extension of your in-house engineering organization.",
+                catchyTitle: "Focused Engineering Agility, Seamless Execution",
+                overview: "Alcalix's Dedicated Engineering Pods service is designed to scale your technical capability rapidly and efficiently without compromising on software craft or code quality. We assemble exclusive, high-performance pods that work solely for you—adopting your stack, your Agile ceremonies, and your technical standards.\n\nYou retain full control over product architecture, roadmap priorities, and daily sprint goals, while we handle specialized talent curation, continuous onboarding, and technical alignment. Whether accelerating new feature development or tackling technical debt, our dedicated pods integrate seamlessly with your core teams with zero friction and total transparency.",
                 challenges: [
-                    { title: "Communication & Time Zone Barriers", desc: "Managing teams across different time zones and languages can lead to misaligned expectations and delayed feedback loops if not managed with precise protocols.", icon: "fa-regular fa-earth-americas" },
-                    { title: "Remote Quality Control", desc: "Ensuring consistent code quality and adherence to your specific engineering standards can be difficult when the team is not physically present in your office.", icon: "fa-regular fa-bug-slash" },
-                    { title: "Data Security & IP Protection", desc: "Protecting your Intellectual Property and sensitive data in offshore environments is a primary concern. You need a partner with ironclad legal and technical security frameworks.", icon: "fa-regular fa-file-shield" }
+                    { title: "Skill Bottlenecks", desc: "Sourcing niche senior talent quickly without months of recruiting delays and lost market opportunity.", icon: "fa-regular fa-stopwatch" },
+                    { title: "Onboarding Overhead", desc: "Lengthy ramp-up cycles that slow down sprint velocity and require heavy internal team supervision.", icon: "fa-regular fa-users-gear" },
+                    { title: "Engineering Alignment", desc: "Ensuring dedicated external squads maintain the same rigorous code standards, documentation, and security protocols.", icon: "fa-regular fa-file-shield" }
                 ],
                 keyBenefits: [
                     {
-                        title: "Significant Cost Efficiency",
-                        icon: "fa-regular fa-sack-dollar",
-                        items: [
-                            "Save up to 60% on costs.",
-                            "Leverage global arbitration.",
-                            "No overhead infrastructure expenses."
-                        ]
-                    },
-                    {
-                        title: "Access to Global Talent",
-                        icon: "fa-regular fa-globe-pointer",
-                        items: [
-                            "Unlock world-class engineers.",
-                            "Bypass local shortages.",
-                            "On-demand specialized skills."
-                        ]
-                    },
-                    {
-                        title: "Continuous 24/7 Productivity",
-                        icon: "fa-regular fa-sun-cloud",
-                        items: [
-                            "Folow-the-sun workflows.",
-                            "Accelerate release cycles.",
-                            "Round-the-clock support."
-                        ]
-                    },
-                    {
-                        title: "Rapid Scalability",
+                        title: "Rapid Team Assembly",
                         icon: "fa-regular fa-layer-group",
                         items: [
-                            "Add engineers in days.",
-                            "Scale down post-launch.",
-                            "Flexible resource allocation."
+                            "Deploy pods in 1-2 weeks.",
+                            "Pre-vetted senior talent.",
+                            "Zero recruiting friction."
+                        ]
+                    },
+                    {
+                        title: "Top US Technical Talent",
+                        icon: "fa-regular fa-code",
+                        items: [
+                            "Experienced engineers.",
+                            "Modern cloud & AI stacks.",
+                            "High technical aptitude."
+                        ]
+                    },
+                    {
+                        title: "High Sprint Velocity",
+                        icon: "fa-regular fa-bolt",
+                        items: [
+                            "Outcome-driven delivery.",
+                            "Accelerated feature release.",
+                            "Agile sprint integration."
+                        ]
+                    },
+                    {
+                        title: "Flexible Scalability",
+                        icon: "fa-regular fa-arrows-maximize",
+                        items: [
+                            "Scale pod size on demand.",
+                            "Align with product phases.",
+                            "No long-term commitments."
                         ]
                     }
                 ],
                 whyUsItems: [
                     {
-                        title: "World-Class ODCs",
-                        desc: "State-of-the-art offshore delivery centers equipped with enterprise-grade infrastructure and high-speed connectivity.",
-                        icon: "fa-regular fa-building-columns"
+                        title: "Pre-Vetted Senior Talent",
+                        desc: "Rigorous technical vetting ensures every engineer brings proven production-grade problem-solving ability.",
+                        icon: "fa-regular fa-user-check"
                     },
                     {
-                        title: "Guaranteed Overlap",
-                        desc: "Mandatory shared working hours to ensure real-time collaboration and seamless daily stand-ups.",
-                        icon: "fa-regular fa-clock-rotate-left"
+                        title: "Seamless Workflow Integration",
+                        desc: "Direct integration into your daily stand-ups, Jira sprints, GitHub repos, and CI/CD pipelines.",
+                        icon: "fa-regular fa-network-wired"
                     },
                     {
-                        title: "Ironclad Security",
-                        desc: "ISO-certified security protocols, strict NDAs, and secure VPS access to protect your IP at all costs.",
+                        title: "Ironclad Security & IP",
+                        desc: "Complete IP ownership and stringent NDA protections ensure your code and intellectual property remain 100% yours.",
                         icon: "fa-regular fa-lock-keyhole"
                     },
                     {
-                        title: "Cultural Alignment",
-                        desc: "Teams trained in western business culture and Agile methodologies to integrate smoothly with your staff.",
-                        icon: "fa-regular fa-handshake-angle"
+                        title: "Cultural & Time Zone Alignment",
+                        desc: "Engineers working in US business hours with proactive communication and transparent accountability.",
+                        icon: "fa-regular fa-clock"
                     },
                     {
                         title: "Transparent Management",
-                        desc: "Full visibility into your team's activity with direct access and regular performance reporting.",
+                        desc: "Full visibility into sprint progress, commit history, and milestone burndown charts.",
                         icon: "fa-regular fa-chalkboard-user"
                     },
                     {
                         title: "Scalability on Demand",
-                        desc: "Flexibility to add or remove resources quickly as your project requirements evolve.",
+                        desc: "Flexibility to add or adjust specialized skills as your roadmap and architectural needs evolve.",
                         icon: "fa-regular fa-layer-group"
                     }
                 ],
                 faqs: [
-                    { question: "How do you handle time zone differences?", answer: "We structure mandatory overlap hours for meetings and provide clear, asynchronous communication protocols to ensure smooth collaboration." },
-                    { question: "Who manages the team day-to-day?", answer: "You have direct control over the team's tasks and priorities. However, we provide a dedicated project coordinator to handle all administrative and HR management." },
-                    { question: "What security measures do you have in place for offshore teams?", answer: "We implement enterprise-grade security including secure VPS access, multi-factor authentication, and strict physical security in our offshore delivery centers." },
-                    { question: "How do you handle Intellectual Property (IP) protection?", answer: "All offshore contracts are governed by Alcalix's ironclad IP protection clauses and NDAs, ensuring that all work produced remains your exclusive property." },
-                    { question: "Can we visit our offshore team in person?", answer: "Absolutely. We encourage and help facilitate on-site visits to unseren delivery centers to foster stronger relationships and deep collaboration." }
+                    { question: "How quickly can a dedicated engineering pod be deployed?", answer: "We typically assemble and deploy dedicated engineering pods within 1 to 2 weeks, depending on specialized skillset requirements." },
+                    { question: "Who directs the engineering pod day-to-day?", answer: "You retain complete control over your technical roadmap, sprint priorities, and daily tasks, while our technical leads ensure smooth execution and team cohesion." },
+                    { question: "What security measures protect our code and data?", answer: "We enforce enterprise-grade security protocols, secure repository access, zero-trust permissions, and strict non-disclosure agreements." },
+                    { question: "How is Intellectual Property (IP) handled?", answer: "All intellectual property, source code, and deliverables belong 100% to your organization from the first commit under US legal contracts." },
+                    { question: "Can dedicated pods participate in our internal Agile ceremonies?", answer: "Yes, pods participate actively in daily stand-ups, sprint planning, backlog grooming, and retrospectives just like your in-house engineers." }
                 ],
                 img4: "/images/service/offshore-dedicated-teams.png",
                 iconName: "tji-service-3",

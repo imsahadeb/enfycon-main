@@ -33,7 +33,7 @@ const ContactProcessSteps = () => {
 							What happens after <span className="accent-text">you reach out?</span>
 						</h2>
 						<p className="section-subtitle">
-							One form, one phone number, and a team that already knows the technical domain you operate in.
+							One form, dedicated email access, and a team that already knows the technical domain you operate in.
 						</p>
 					</div>
 				</div>

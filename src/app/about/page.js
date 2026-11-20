@@ -11,7 +11,7 @@ import { constructMetadata } from "@/libs/seo";
 
 export const metadata = constructMetadata({
 	title: "About Us | Alcalix Systems Inc. & Enterprise IT & AI Solutions",
-	description: "Learn about Alcalix Systems Inc. Enterprise IT staffing, industrial workforce solutions, and intelligent AI systems headquartered in Southlake, Texas.",
+	description: "Learn about Alcalix Systems Inc. Enterprise IT staffing, industrial workforce solutions, and intelligent AI systems located in Southlake, Texas.",
 	image: "/images/bg/service-banner.jpg",
 });
 
@@ -27,7 +27,7 @@ export default function About() {
 							title={"About Alcalix Systems Inc."}
 							text={[
 								"Empowering modern enterprises through scalable IT talent, skilled industrial workforce solutions, and intelligent technology.",
-								"Headquartered in Southlake, Texas, we partner with clients across North America and global markets to deliver speed, precision, and dependable execution.",
+								"Located in Southlake, Texas, we partner with clients across the United States to deliver speed, precision, and dependable execution.",
 							]}
 							breadcrums={[{ name: "About Us", path: "/about" }]}
 							image={"/images/bg/service-banner.jpg"}
