@@ -10,7 +10,7 @@ export const footerData = {
     ],
     services: [
         { label: "AI & Allied Services", link: "/services/ai-allied-services" },
-        { label: "IT Professional Staffing", link: "/services/it-professional-staffing" },
+        { label: "US Staffing Solutions", link: "/services/it-professional-staffing" },
         { label: "Data & Analytics", link: "/services/data-analytics" },
         { label: "Cybersecurity Services", link: "/services/cybersecurity-services" },
     ],

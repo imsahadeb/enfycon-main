@@ -4,10 +4,12 @@ import React from "react";
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 
 const FullScreenHero = ({ title, text, breadcrums = [], image, id, variant, imageAlt, capabilities = [] }) => {
-	const isServiceHero = variant?.startsWith("service-");
-	if (isServiceHero) {
-		const isSplit = variant === "service-split";
-		const isRail = variant === "service-rail";
+	const isDetailHero = variant?.startsWith("service-") || variant?.startsWith("industry-");
+	if (isDetailHero) {
+		const isIndustryHero = variant?.startsWith("industry-");
+		const style = variant.replace(/^(service|industry)-/, "");
+		const isSplit = style === "split";
+		const isRail = style === "rail";
 		const breadcrumb = (
 			<nav className="tj-industry-hero-breadcrumbs" aria-label="Breadcrumb">
 				<span><i className="tji-home" aria-hidden="true"></i></span>
@@ -43,11 +45,11 @@ const FullScreenHero = ({ title, text, breadcrums = [], image, id, variant, imag
 		);
 
 		return (
-			<section id={id} className={`tj-service-detail-hero ${variant}`}>
+			<section id={id} className={`tj-service-detail-hero ${variant} service-${style}`}>
 				<div className="tj-service-detail-hero__media">
 					<Image
 						src={image || "/images/bg/service-banner.jpg"}
-						alt={imageAlt || "Technology professional working in a modern office"}
+						alt={imageAlt || (isIndustryHero ? `${title} industry` : `${title} service`)}
 						fill
 						priority
 						sizes="100vw"
@@ -59,14 +61,14 @@ const FullScreenHero = ({ title, text, breadcrums = [], image, id, variant, imag
 						{serviceCopy}
 					</div>
 					{isRail && capabilityList && (
-						<aside className="tj-service-detail-hero__rail" aria-label="Service capabilities">
-							<span className="tj-service-detail-hero__eyebrow">What we deliver</span>
+						<aside className="tj-service-detail-hero__rail" aria-label={isIndustryHero ? "Industry outcomes" : "Service capabilities"}>
+							<span className="tj-service-detail-hero__eyebrow">{isIndustryHero ? "Where we help" : "What we deliver"}</span>
 							{capabilityList}
 						</aside>
 					)}
 				</div>
 				{!isRail && !isSplit && capabilities?.length > 0 && (
-					<aside className="tj-service-detail-hero__band wow fadeInUp" data-wow-delay=".3s" aria-label="Service capabilities">
+					<aside className="tj-service-detail-hero__band wow fadeInUp" data-wow-delay=".3s" aria-label={isIndustryHero ? "Industry outcomes" : "Service capabilities"}>
 						<div className="container">
 							{capabilityList}
 						</div>

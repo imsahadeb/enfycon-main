@@ -294,11 +294,11 @@ export const serviceCategories = [
     },
     {
         id: "it-professional-staffing",
-        name: "IT Professional Staffing",
-        title: "IT Professional Staffing",
-        metaTitle: "IT Professional Staffing & Tech Recruitment | Alcalix",
-        metaDescription: "Hire top-tier IT talent with Alcalix's staffing solutions. We provide US Technology Hiring, Domestic Staffing, and Dedicated Engineering Pods for your digital needs.",
-        desc: "Connect with top-tier IT talent to power your digital transformation. Our staffing solutions provide skilled professionals across all technology domains, ensuring you have the expertise to drive innovation.",
+        name: "US Staffing Solutions",
+        title: "US Staffing Solutions",
+        metaTitle: "US Staffing Solutions for IT & Non-IT Roles | Alcalix",
+        metaDescription: "Hire qualified IT and non-IT professionals across the United States with Alcalix's flexible staffing solutions.",
+        desc: "Connect with qualified IT and non-IT professionals across the United States. Our staffing solutions help organizations find the right people for technical, operational, and business roles.",
         services: [
             {
                 id: "us-it-staffing",
@@ -393,100 +393,6 @@ export const serviceCategories = [
                 ],
                 img4: "/images/service/us-it-staffing.png",
                 iconName: "tji-service-1",
-            },
-            {
-                id: "domestic-it-staffing",
-                title: "Domestic IT Staffing",
-                metaTitle: "Domestic IT Staffing Services | Local Tech Talent | Alcalix",
-                metaDescription: "Build high-performing local teams with Alcalix's Domestic IT Staffing. We specialize in finding cultural-fit candidates with niche skills within your region.",
-                keywords: ["Domestic IT Staffing", "Local Tech Talent", "Regional IT Recruitment", "On-site Developers", "Hybrid Workforce", "Staffing Agency Near Me", "Local IT Consultants"],
-                desc: "Empower your local operations with Alcalix's robust Domestic IT Staffing services. We understand the nuances of the local market and provide tailored recruitment strategies to find the best talent within your region.",
-                catchyTitle: "Homegrown Talent, World-Class Impact",
-                overview: "Alcalix's Domestic IT Staffing solutions are laser-focused on connecting you with the absolute best local talent available in your region. We distinctively believe in the power of proximity and cultural alignment to drive team cohesion. By leveraging our deep, ingrained understanding of the domestic market dynamics, we help you build teams that are not just technically sound, but are communicative, collaborative, and committed to your long-term vision.\n\nLocal hiring brings its own set of advantages—from easier collaboration in hybrid work models to better alignment with local business hours and cultural nuances. We maintain active relationships with local tech communities, universities, and professional groups, giving us access to a rich pipeline of candidates who are often not visible on public job boards. Whether you need to build a core in-house team or staff a temporary project with local consultants, our domestic staffing services ensure you get the right people who fit your ecosystem perfectly.",
-                challenges: [
-                    { title: "Fierce Local Competition", desc: "You are often competing for the same limited talent pool as major local players and tech giants. Standing out as an employer of choice and attracting the best local minds requires a strategic approach.", icon: "fa-regular fa-trophy" },
-                    { title: "Specific Regional Skill Gaps", desc: "Finding specific, high-demand skills within a limited geographical area can be incredibly challenging. Some regions may have a surplus of certain skills while facing a severe drought of others.", icon: "fa-regular fa-map-location-dot" },
-                    { title: "Wage Inflation & Expectations", desc: "Managing rising salary expectations in local markets is difficult. Candidates often have multiple offers, driving up costs. Navigating these negotiations requires deep market intelligence.", icon: "fa-regular fa-money-bill-trend-up" }
-                ],
-                keyBenefits: [
-                    {
-                        title: "Deep Local Market Insight",
-                        icon: "fa-regular fa-magnifying-glass-location",
-                        items: [
-                            "Real-time salary benchmarks.",
-                            "Regional talent heatmaps.",
-                            "Competitor hiring intelligence."
-                        ]
-                    },
-                    {
-                        title: "Cultural & Operational Fit",
-                        icon: "fa-regular fa-users-rays",
-                        items: [
-                            "Aligned communication styles.",
-                            "Shared business values.",
-                            "Higher retention rates."
-                        ]
-                    },
-                    {
-                        title: "Seamless On-site Availability",
-                        icon: "fa-regular fa-building-user",
-                        items: [
-                            "Easy hybrid work setup.",
-                            "Face-to-face collaboration.",
-                            "Instant time-zone alignment."
-                        ]
-                    },
-                    {
-                        title: "Regulatory & Legal Safety",
-                        icon: "fa-regular fa-gavel",
-                        items: [
-                            "Full labor law compliance.",
-                            "Zero liability risks.",
-                            "Managed payroll & insurance."
-                        ]
-                    }
-                ],
-                whyUsItems: [
-                    {
-                        title: "Local Tech Community",
-                        desc: "Deep ties to regional tech hubs, universities, and user groups for exclusive talent access.",
-                        icon: "fa-regular fa-city"
-                    },
-                    {
-                        title: "Tailored Regional Strategy",
-                        desc: "Recruitment plans designed specifically for the unique economic and skills ladscape of your region.",
-                        icon: "fa-regular fa-bullseye-arrow"
-                    },
-                    {
-                        title: "Rapid Local Placement",
-                        desc: "Fast turnaround times for on-site roles, ensuring your operations never skip a beat.",
-                        icon: "fa-regular fa-bolt"
-                    },
-                    {
-                        title: "Compliance Mastery",
-                        desc: "Full handling of state-specific labor laws, taxes, and insurance requirements.",
-                        icon: "fa-regular fa-scale-balanced"
-                    },
-                    {
-                        title: "On-Site Support",
-                        desc: "Ability to facilitate in-person interviews and onboarding for a smoother candidate experience.",
-                        icon: "fa-regular fa-handshake-simple"
-                    },
-                    {
-                        title: "Retention Focused",
-                        desc: "We screen for long-term intent, ensuring candidates are committed to your local mission.",
-                        icon: "fa-regular fa-anchor"
-                    }
-                ],
-                faqs: [
-                    { question: "Do you recruit for remote roles as well?", answer: "Yes, while our focus here is domestic, we support remote, hybrid, and on-site placements depending on your specific operational needs." },
-                    { question: "What is your fee structure?", answer: "We offer competitive, transparent pricing models tailored to the scope, volume, and complexity of your unique hiring needs." },
-                    { question: "How do you ensure local cultural alignment?", answer: "Our local recruiters are deeply embedded in the regional tech scene, allowing them to assess candidates not just for technical skills, but for their ability to thrive within your specific local work culture." },
-                    { question: "Can you help with local payroll and compliance?", answer: "Yes, our domestic staffing services include handling all local payroll, taxes, insurance, and labor law compliance, giving you complete peace of mind." },
-                    { question: "What regions do you cover for domestic staffing?", answer: "We have a broad network across all major technology hubs in the country, with dedicated teams focused on specific regional talent markets." }
-                ],
-                img4: "/images/service/domestic-it-staffing.png",
-                iconName: "tji-service-2",
             },
             {
                 id: "dedicated-engineering-pods",

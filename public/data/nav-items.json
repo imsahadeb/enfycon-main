@@ -16,7 +16,7 @@
 		"submenu": [
 			{
 				"id": 1,
-				"name": "IT Professional Staffing",
+				"name": "US Staffing Solutions",
 				"path": "/services/it-professional-staffing",
 				"items": [
 					{
@@ -24,12 +24,6 @@
 						"name": "Technology Hiring Solutions",
 						"icon": "tji-service-1",
 						"path": "/services/it-professional-staffing/us-it-staffing"
-					},
-					{
-						"id": 2,
-						"name": "Domestic IT Staffing",
-						"icon": "tji-service-2",
-						"path": "/services/it-professional-staffing/domestic-it-staffing"
 					},
 					{
 						"id": 3,

@@ -5,9 +5,9 @@ import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 const services = [
 	{
 		id: "it-professional-staffing",
-		title: "IT Professional Staffing",
+		title: "US Staffing Solutions",
 		icon: "fa-light fa-users",
-		desc: "Technology hiring solutions, domestic US staffing, and dedicated engineering pods engineered to match your tech stack with rapid placement.",
+		desc: "US-based recruitment for IT and non-IT roles, plus dedicated engineering pods matched to your team and hiring needs.",
 	},
 	{
 		id: "ai-allied-services",

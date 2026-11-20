@@ -6,13 +6,14 @@ const ServicePageHero = ({ serviceSlug, breadcrums }) => {
 	const serviceIndex = services.findIndex((item) => item.id === serviceSlug);
 	const service = services[serviceIndex];
 	if (!service) return null;
-
-	const heroStyles = ["service-split", "service-editorial", "service-rail"];
-	const usesCleanEditorialHero = serviceSlug === "dedicated-engineering-pods";
-
-	const capabilities = (service.keyBenefits?.length ? service.keyBenefits : service.challenges)
-		?.slice(0, 4)
-		.map((item) => item.title);
+	const heroStyles = ["service-editorial-clean", "service-editorial", "service-split"];
+	const isDedicatedEngineeringPods = serviceSlug === "dedicated-engineering-pods";
+	const heroStyle = isDedicatedEngineeringPods ? heroStyles[0] : heroStyles[serviceIndex % heroStyles.length];
+	const capabilities = heroStyle === "service-editorial-clean"
+		? []
+		: (service.keyBenefits?.length ? service.keyBenefits : service.challenges)
+			?.slice(0, 4)
+			.map((item) => item.title);
 
 	return (
 		<FullScreenHero
@@ -26,8 +27,8 @@ const ServicePageHero = ({ serviceSlug, breadcrums }) => {
 				? "/images/service/technology-talent-hero.webp"
 				: service.img4 || service.img}
 			imageAlt={`${service.title} service`}
-			capabilities={usesCleanEditorialHero ? [] : capabilities}
-			variant={usesCleanEditorialHero ? "service-editorial-clean" : heroStyles[serviceIndex % heroStyles.length]}
+			capabilities={capabilities}
+			variant={heroStyle}
 		/>
 	);
 };

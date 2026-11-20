@@ -24,7 +24,7 @@ export const excelCapabilities = [
 		id: 4,
 		title: "IT Staffing Solutions",
 		description: "Providing pre-vetted senior software engineers, cloud architects, and dedicated technical pods across US and global markets.",
-		image: "/images/service/domestic-it-staffing.png",
+		image: "/images/service/us-it-staffing.png",
 		iconType: "staffing",
 	},
 	{

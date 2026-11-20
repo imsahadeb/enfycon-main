@@ -29,7 +29,7 @@ const StaffingServiceTemplate = ({ serviceSlug }) => {
 
     const breadcrums = [
         { name: "Services", path: "/services" },
-        { name: "IT Professional Staffing", path: "/services/it-professional-staffing" }
+        { name: "US Staffing Solutions", path: "/services/it-professional-staffing" }
     ];
 
     // Data Transformations for Component Compatibility
