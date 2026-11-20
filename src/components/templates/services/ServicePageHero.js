@@ -8,7 +8,9 @@ const ServicePageHero = ({ serviceSlug, breadcrums }) => {
 	if (!service) return null;
 	const heroStyles = ["service-editorial-clean", "service-editorial", "service-split"];
 	const isDedicatedEngineeringPods = serviceSlug === "dedicated-engineering-pods";
-	const heroStyle = isDedicatedEngineeringPods ? heroStyles[0] : heroStyles[serviceIndex % heroStyles.length];
+	const heroStyle = serviceSlug === "us-it-staffing"
+		? heroStyles[2]
+		: isDedicatedEngineeringPods ? heroStyles[0] : heroStyles[serviceIndex % heroStyles.length];
 	const capabilities = heroStyle === "service-editorial-clean"
 		? []
 		: (service.keyBenefits?.length ? service.keyBenefits : service.challenges)
