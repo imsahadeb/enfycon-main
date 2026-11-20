@@ -77,7 +77,7 @@ const ContactHeadquartersMap = () => {
 									<i className="fa-solid fa-building"></i>
 								</div>
 								<div className="hq-block-text">
-									<h3 className="hq-block-title">USA Office, {siteConfig.address.city}</h3>
+									<h3 className="hq-block-title">USA Office</h3>
 									<p className="hq-address">
 										<strong>{siteConfig.company.name}</strong><br />
 										{siteConfig.address.street}<br />
