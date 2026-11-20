@@ -15,6 +15,43 @@ START: Choose CSS
 			margin-inline-end: 0;
 		}
 	}
+
+	.choose-box {
+		border: 1px solid rgba(8, 16, 34, 0.08);
+		border-radius: 14px;
+		background-color: var(--tj-color-common-white);
+		box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+		transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+
+		.choose-icon {
+			transition: transform 0.3s ease;
+		}
+
+		.title {
+			transition: color 0.25s ease;
+		}
+
+		&:hover {
+			background-color: var(--tj-color-common-white) !important;
+			border-color: rgba(224, 56, 79, 0.4) !important;
+			box-shadow: 0 16px 36px rgba(8, 16, 34, 0.08) !important;
+			transform: translateY(-4px);
+
+			.choose-icon {
+				color: var(--tj-color-theme-primary) !important;
+				animation: none;
+				transform: scale(1.05);
+			}
+
+			.title {
+				color: var(--tj-color-theme-primary) !important;
+			}
+
+			.desc {
+				color: var(--tj-color-text-body) !important;
+			}
+		}
+	}
 }
 .choose-box {
 	height: 100%;

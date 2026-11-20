@@ -48,11 +48,7 @@ const AboutWhatWeDo = () => {
 							<div
 								className="choose-box"
 								style={{
-									boxShadow: "0 4px 20px rgba(0, 0, 0, 0.06)",
-									border: "1px solid rgba(0, 0, 0, 0.06)",
-									borderRadius: "12px",
 									padding: "40px 30px",
-									backgroundColor: "#ffffff",
 									height: "100%",
 								}}
 							>

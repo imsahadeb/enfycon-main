@@ -42,7 +42,112 @@ START: Services CSS
 	}
 
 	&.service-4 {
-		background: var(--tj-color-grey-1);
+		background: var(--tj-color-common-white);
+
+		.sec-heading {
+			.sub-title {
+				color: var(--tj-color-theme-primary) !important;
+				border-color: var(--tj-color-theme-primary) !important;
+				background-color: rgba(224, 56, 79, 0.05);
+
+				i {
+					color: var(--tj-color-theme-primary);
+				}
+			}
+		}
+
+		.service-item.style-4 {
+			background: var(--tj-color-common-white);
+			border: 1px solid rgba(8, 16, 34, 0.08);
+			border-radius: 14px;
+			box-shadow: 0 2px 10px rgba(8, 16, 34, 0.03);
+			transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+
+			.service-icon {
+				width: 56px;
+				height: 56px;
+				border-radius: 10px;
+				background: rgba(224, 56, 79, 0.06);
+				border: 1px solid rgba(224, 56, 79, 0.15);
+				color: var(--tj-color-theme-primary);
+				font-size: 24px;
+				margin-bottom: 24px;
+				display: flex;
+				align-items: center;
+				justify-content: center;
+				transition: all 0.3s ease;
+
+				i {
+					color: var(--tj-color-theme-primary);
+					line-height: 1;
+				}
+			}
+
+			.title {
+				max-width: 100%;
+				transition: color 0.25s ease;
+
+				a {
+					color: var(--tj-color-heading-primary);
+					transition: color 0.25s ease;
+				}
+			}
+
+			.desc {
+				color: var(--tj-color-text-body);
+			}
+
+			.text-btn {
+				.btn-text {
+					color: var(--tj-color-heading-primary);
+					transition: color 0.25s ease;
+				}
+
+				.btn-icon {
+					color: var(--tj-color-heading-primary);
+					border-color: rgba(8, 16, 34, 0.2);
+					transition: all 0.25s ease;
+				}
+			}
+
+			&:hover {
+				background-color: var(--tj-color-common-white) !important;
+				border-color: rgba(224, 56, 79, 0.4) !important;
+				box-shadow: 0 16px 36px rgba(8, 16, 34, 0.08) !important;
+				transform: translateY(-4px);
+
+				.service-icon {
+					background: rgba(224, 56, 79, 0.12) !important;
+					border-color: rgba(224, 56, 79, 0.3) !important;
+					transform: scale(1.05);
+
+					i {
+						color: var(--tj-color-theme-primary) !important;
+					}
+				}
+
+				.desc {
+					color: var(--tj-color-text-body) !important;
+				}
+
+				.title,
+				.title a {
+					color: var(--tj-color-theme-primary) !important;
+				}
+
+				.text-btn {
+					.btn-text {
+						color: var(--tj-color-theme-primary) !important;
+					}
+
+					.btn-icon {
+						color: var(--tj-color-theme-primary) !important;
+						border-color: var(--tj-color-theme-primary) !important;
+						transform: translateX(4px);
+					}
+				}
+			}
+		}
 	}
 }
 

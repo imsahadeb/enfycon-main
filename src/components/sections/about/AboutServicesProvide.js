@@ -35,7 +35,7 @@ const AboutServicesProvide = () => {
 			<div className="container">
 				<div className="row justify-content-center">
 					<div className="col-lg-8 text-center">
-						<div className="sec-heading">
+						<div className="sec-heading style-4">
 							<span className="sub-title wow fadeInUp" data-wow-delay=".2s">
 								<i className="tji-box"></i>What Services We Provide
 							</span>
@@ -56,27 +56,13 @@ const AboutServicesProvide = () => {
 							<div
 								className="service-item style-4"
 								style={{
-									border: "1px solid rgba(0, 0, 0, 0.08)",
-									borderRadius: "14px",
 									padding: "36px 30px",
 									height: "100%",
 									display: "flex",
 									flexDirection: "column",
 								}}
 							>
-								<div
-									className="service-icon"
-									style={{
-										width: "60px",
-										height: "60px",
-										borderRadius: "10px",
-										display: "flex",
-										alignItems: "center",
-										justifyContent: "center",
-										fontSize: "24px",
-										marginBottom: "24px",
-									}}
-								>
+								<div className="service-icon">
 									<i className={service.icon}></i>
 								</div>
 								<div className="service-content" style={{ flexGrow: 1, display: "flex", flexDirection: "column" }}>
