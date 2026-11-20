@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import ApproachSection from "@/components/sections/services/cyber/ApproachSection";
+import WhyUsSection from "@/components/sections/services/WhyUsSection";
 import Faq2 from "@/components/sections/faq/Faq2";
 import FullScreenHero from "@/components/sections/hero/FullScreenHero";
 
@@ -49,6 +50,7 @@ const USStaffingCategoryPage = ({ category }) => (
       </div>
     </section>
     <ApproachSection approach={{ title: category.approachTitle, desc: category.approachDesc, items: category.approachItems }} />
+    <WhyUsSection items={category.whyUsItems} description={category.desc} />
     <Faq2
       data={category.faqs}
       type={3}

@@ -2,41 +2,8 @@
 
 import React from "react";
 
-const WhyUsSection = ({ items: propItems }) => {
-    const defaultItems = [
-        {
-            title: "Experienced Team",
-            desc: "Our team brings unparalleled global experience in aiding governments and businesses to defend against cybercrime and mitigate risks.",
-            icon: "fa-light fa-users-medical" // Approximation
-        },
-        {
-            title: "Practical Guidance",
-            desc: "Alcalix provides hands-on IT experts with extensive knowledge and real-world experience to help your business navigate complex challenges.",
-            icon: "fa-light fa-clipboard-list-check"
-        },
-        {
-            title: "Reasonable Pricing",
-            desc: "We offer simple, straightforward pricing with no hidden agendas, miscellaneous charges, or add-on fees. You only pay for what you need.",
-            icon: "fa-light fa-badge-dollar"
-        },
-        {
-            title: "Personalized Customer Service",
-            desc: "Our personable, dedicated staff is always available to answer your questions and address any concerns you may have promptly.",
-            icon: "fa-light fa-headset"
-        },
-        {
-            title: "Proven Track Records",
-            desc: "Alcalix has an exceptional reputation and a proven track record of delivering successful projects and ensuring client satisfaction.",
-            icon: "fa-light fa-file-certificate" // or fa-award
-        },
-        {
-            title: "Adopting to Your Needs",
-            desc: "We customize our approach to suit your specific requirements and future goals, ensuring our solutions align perfectly with your business.",
-            icon: "fa-light fa-hand-holding-heart" // check if valid, or fa-hands-heart
-        }
-    ];
-
-    const items = propItems || defaultItems;
+const WhyUsSection = ({ items = [], description }) => {
+    if (!items.length) return null;
 
     const renderTitle = (title) => {
         const words = title.split(" ");
@@ -58,6 +25,7 @@ const WhyUsSection = ({ items: propItems }) => {
                     <div className="col-12">
                         <div className="sec-heading">
                             <h2 className="sec-title">Why us</h2>
+                            {description && <p className="why-us-intro">{description}</p>}
                         </div>
                     </div>
                 </div>

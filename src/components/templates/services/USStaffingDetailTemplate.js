@@ -1,5 +1,6 @@
 import Image from "next/image";
 import ApproachSection from "@/components/sections/services/cyber/ApproachSection";
+import WhyUsSection from "@/components/sections/services/WhyUsSection";
 import Faq2 from "@/components/sections/faq/Faq2";
 import ServicePageHero from "@/components/templates/services/ServicePageHero";
 
@@ -60,6 +61,7 @@ const USStaffingDetailTemplate = ({ category, service }) => (
         items: service.approachItems,
       }}
     />
+    <WhyUsSection items={service.whyUsItems} description={service.whyUsIntro} />
     <Faq2
       data={service.faqs}
       type={3}

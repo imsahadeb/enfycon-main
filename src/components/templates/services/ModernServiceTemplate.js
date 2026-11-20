@@ -96,7 +96,7 @@ const ModernServiceTemplate = async ({ serviceSlug }) => {
             )}
 
             {/* Why Us Section */}
-            {whyUsItems && <WhyUsSection items={whyUsItems} />}
+            {whyUsItems && <WhyUsSection items={whyUsItems} description={desc} />}
 
           
 

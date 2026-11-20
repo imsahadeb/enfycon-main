@@ -1,5 +1,6 @@
 import ServicePageHero from "@/components/templates/services/ServicePageHero";
 import ServicesDetailsPrimary from "@/components/sections/services/ServicesDetailsPrimary";
+import WhyUsSection from "@/components/sections/services/WhyUsSection";
 import getALlServices from "@/libs/getALlServices";
 import getPreviousNextItem from "@/libs/getPreviousNextItem";
 
@@ -32,6 +33,7 @@ const ServiceDetailsMain = ({ currentItemId }) => {
 					isNextItem,
 				}}
 			/>
+			<WhyUsSection items={currentItem?.whyUsItems} description={currentItem?.desc} />
 		</div>
 	);
 };

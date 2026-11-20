@@ -8,6 +8,7 @@ import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { serviceCategories } from "@/data/servicesData";
 import { usStaffingCategories } from "@/data/usStaffingServices";
 import USStaffingCategoryPage from "@/components/templates/services/USStaffingCategoryPage";
+import WhyUsSection from "@/components/sections/services/WhyUsSection";
 import { constructMetadata } from "@/libs/seo";
 
 export async function generateStaticParams() {
@@ -38,6 +39,13 @@ export async function generateMetadata({ params }) {
 export default async function ServiceCategoryPage({ params }) {
     const { id } = await params;
     const category = [...serviceCategories, ...usStaffingCategories].find(c => c.id === id);
+    const whyUsItems = category?.services
+        ? [0, 1].flatMap((itemIndex) =>
+            category.services
+                .map((service) => service.whyUsItems?.[itemIndex])
+                .filter(Boolean)
+        ).slice(0, 6)
+        : [];
 
     if (usStaffingCategories.some((item) => item.id === id)) {
         return (
@@ -68,6 +76,7 @@ export default async function ServiceCategoryPage({ params }) {
                     <main>
                         <HeroInner title={pageTitle} text={pageText} />
                         <ServicesCategorized activeCategoryId={id} />
+                        <WhyUsSection items={whyUsItems} description={category?.desc} />
                         <Contact2 />
                     </main>
                     <Footer2 />

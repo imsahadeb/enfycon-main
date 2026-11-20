@@ -61,7 +61,7 @@ const CyberSecurityServiceTemplate = ({ serviceSlug }) => {
             )}
 
             {/* Why Us Section */}
-            <WhyUsSection items={currentItem?.whyUsItems} />
+            <WhyUsSection items={currentItem?.whyUsItems} description={desc} />
 
       
 

@@ -15,6 +15,24 @@ const buildService = (id, title, desc, focus, content) => ({
   approachTitle: content.approachTitle || "A focused hiring approach",
   approachDesc: content.approachDesc,
   approachItems: content.approachItems,
+  whyUsIntro: content.whyUsIntro || `${title} recruiting shaped around the roles, experience, and hiring context your team needs.`,
+  whyUsItems: [
+    ...focus.map((point, index) => ({
+      title: point,
+      desc: content.roleDetails[index],
+      icon: ["fa-regular fa-user-tie", "fa-regular fa-list-check", "fa-regular fa-magnifying-glass", "fa-regular fa-people-arrows-left-right"][index % 4],
+    })),
+    {
+      title: content.overviewTitle,
+      desc: content.overview.split("\n\n")[0],
+      icon: "fa-regular fa-compass",
+    },
+    {
+      title: content.approachTitle || `A focused ${title} search`,
+      desc: content.approachDesc,
+      icon: "fa-regular fa-handshake",
+    },
+  ],
   faqIntro: content.faqIntro,
   faqs: content.faqs,
 });
@@ -388,9 +406,15 @@ const rawUSStaffingCategories = [
 let staffingPageOrder = 0;
 export const usStaffingCategories = rawUSStaffingCategories.map((category) => {
   const heroStyle = staffingPageOrder++ % 2 === 0 ? "service-editorial-clean" : "service-split";
+  const whyUsItems = [0, 1].flatMap((itemIndex) =>
+    category.services
+      .map((service) => service.whyUsItems[itemIndex])
+      .filter(Boolean)
+  ).slice(0, 6);
   return {
     ...category,
     heroStyle,
+    whyUsItems,
     services: category.services.map((service) => ({
       ...service,
       heroStyle: staffingPageOrder++ % 2 === 0 ? "service-editorial-clean" : "service-split",
