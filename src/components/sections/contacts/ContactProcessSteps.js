@@ -63,10 +63,6 @@ const ContactProcessSteps = () => {
 									alt="Alcalix Technical & Consulting Team"
 									className="img-fluid rounded-4 shadow-sm"
 								/>
-								<div className="step-image-badge">
-									<i className="fa-solid fa-users me-2"></i>
-									<span>One company • Executive HQ in Southlake, TX • 10+ Industries</span>
-								</div>
 							</div>
 						</div>
 					</div>

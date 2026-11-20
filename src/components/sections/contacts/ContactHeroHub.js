@@ -18,7 +18,7 @@ const ContactHeroHub = ({ onSelectPath }) => {
 						<div className="hero-left-content">
 							<h1 className="hero-main-title">Contact us</h1>
 							<p className="hero-main-desc">
-								Alcalix is an enterprise talent, consulting, and AI systems company that delivers mission-critical business outcomes. Contact us to hire for a role, build a dedicated engineering team, own an outcome, or plan your AI roadmap. Reach us by phone at +1 (201) 201-7078, through the direct team channels below, or at our corporate office in Southlake, Texas.
+								Alcalix Systems Inc. is a talent, consulting, and AI systems company that delivers mission-critical business outcomes. Contact us to hire for a role, build a dedicated engineering team, own an outcome, or plan your AI roadmap. Reach us by phone at +1 (201) 201-7078, through the direct team channels below, or at our corporate office in Southlake, Texas.
 							</p>
 
 							<div className="hero-contact-anchors">
@@ -27,7 +27,7 @@ const ContactHeroHub = ({ onSelectPath }) => {
 										<i className="fa-solid fa-phone"></i>
 									</span>
 									<span>
-										Call us direct toll-free at{" "}
+										Call us direct at{" "}
 										<Link href="tel:+12012017078" className="anchor-link">
 											<strong>+1 (201) 201-7078</strong>
 										</Link>

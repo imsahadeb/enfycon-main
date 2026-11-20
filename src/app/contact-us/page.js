@@ -10,8 +10,8 @@ import ContactProcessSteps from "@/components/sections/contacts/ContactProcessSt
 import ContactHeadquartersMap from "@/components/sections/contacts/ContactHeadquartersMap";
 
 export const metadata = constructMetadata({
-    title: "Contact Us | Alcalix Enterprise IT & AI Solutions",
-    description: "Get in touch with Alcalix. Enterprise talent, consulting, and AI systems headquartered in Southlake, Texas.",
+    title: "Contact Us | Alcalix Systems Inc. IT & AI Solutions",
+    description: "Get in touch with Alcalix Systems Inc. Specialized talent, consulting, and AI systems headquartered in Southlake, Texas.",
     image: "/images/bg/service-banner.jpg",
 });
 

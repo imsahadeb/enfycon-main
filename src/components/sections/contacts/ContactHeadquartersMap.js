@@ -98,7 +98,7 @@ const ContactHeadquartersMap = () => {
 									<i className="fa-solid fa-phone"></i>
 								</div>
 								<div className="hq-block-text">
-									<h3 className="hq-block-title">Toll-free / Direct Line</h3>
+									<h3 className="hq-block-title">Direct Line</h3>
 									<p className="hq-phone">
 										<Link href="tel:+12012017078" className="phone-link">
 											+1 (201) 201-7078
