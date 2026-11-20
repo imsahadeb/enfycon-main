@@ -1,4 +1,3 @@
-import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 import FaqItem from "@/components/shared/faq/FaqItem";
 import BootstrapWrapper from "@/components/shared/wrappers/BootstrapWrapper";
 import Image from "next/image";
@@ -47,45 +46,37 @@ const Faq2 = ({
 	rightTitle,
 	showCallBox = true,
 	buttonText = "Request a Call",
+	imageSrc = "/images/faq/faq.jpg",
+	imageAlt = "Professionals collaborating in a business discussion",
 }) => {
 	const items = data;
 	const emailAddress = siteConfig.email;
+	const isServiceFaq = type === 3;
 	return (
 		<section
-			className={`tj-faq-section section-gap  ${type === 3 || type === 4 ? "" : "tj-arrange-container-2"
-				}`}
+			className={`tj-faq-section section-gap ${isServiceFaq ? "tj-faq-section--service" : ""} ${type === 4 ? "" : "tj-arrange-container-2"}`}
 		>
 			<div className="container">
 				<div className="row justify-content-between">
 					{type === 3 ? (
-						<div className="col-lg-4">
-							<div className="content-wrap">
-								<div className="sec-heading">
-									<span className="sub-title wow fadeInUp" data-wow-delay=".3s">
-										<i className="tji-box"></i>Common Questions
-									</span>
-									<h2 className="sec-title title-anim">
-										{title}
-									</h2>
-								</div>
-								<p className="desc wow fadeInUp" data-wow-delay=".6s">
-									{desc}
-								</p>
-								<div className="wow fadeInUp" data-wow-delay=".8s">
-									<ButtonPrimary text={buttonText} url={"/contact-us"} />
+						<div className="col-lg-5">
+							<div className="faq-img-area faq-img-area--service tj-arrange-item-2">
+								<div className="faq-img overflow-hidden">
+									<Image src={imageSrc} alt={imageAlt} width={585} height={629} />
+									<h2 className="title">{title}</h2>
 								</div>
 							</div>
 						</div>
 					) : (
 						<div className="col-lg-6">
 							<div
-								className={`faq-img-area ${type === 3 ? "" : "tj-arrange-item-2"
+								className={`faq-img-area ${type === 4 ? "" : "tj-arrange-item-2"
 									}`}
 							>
 								<div className="faq-img overflow-hidden">
-									<Image
-										src="/images/faq/faq.jpg"
-										alt=""
+										<Image
+										src={imageSrc}
+										alt={imageAlt}
 										width={585}
 										height={629}
 									/>
@@ -123,7 +114,7 @@ const Faq2 = ({
 						</div>
 					)}
 
-					<div className={`col-lg-${type === 3 ? "8" : "6"}`}>
+					<div className={`col-lg-${type === 3 ? "7" : "6"}`}>
 						<BootstrapWrapper>
 							{rightTitle && (
 								<div className="sec-heading mb-4">
@@ -132,12 +123,16 @@ const Faq2 = ({
 							)}
 							<div
 								className={`accordion tj-faq ${type === 2 || type === 4 ? "style-2" : ""
-									} ${type === 3 || type === 4 ? "" : "tj-arrange-item-2"}`}
+								} ${type === 4 ? "" : "tj-arrange-item-2"}`}
 								id="faqOne"
 							>
 								{items?.length
 									? items?.map((item, idx) => (
-										<FaqItem key={idx} item={item} idx={idx} />
+							<FaqItem
+								key={idx}
+								item={isServiceFaq ? { ...item, initActive: item.initActive ?? idx === 0 } : item}
+								idx={idx}
+							/>
 									))
 									: ""}
 							</div>

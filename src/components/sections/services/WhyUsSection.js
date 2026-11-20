@@ -18,6 +18,13 @@ const WhyUsSection = ({ items = [], description }) => {
         );
     };
 
+    const getEntryAnimation = (index) => {
+        const column = index % 3;
+        if (column === 0) return "fadeInLeft";
+        if (column === 2) return "fadeInRight";
+        return "fadeInUp";
+    };
+
     return (
         <section className="tj-why-us-section section-gap">
             <div className="container">
@@ -31,7 +38,7 @@ const WhyUsSection = ({ items = [], description }) => {
                 </div>
                 <div className="why-us-grid">
                     {items.map((item, idx) => (
-                        <div key={idx} className="why-us-item wow fadeInUp" data-wow-delay={`${0.1 * (idx + 1)}s`}>
+                        <div key={idx} className={`why-us-item wow ${getEntryAnimation(idx)}`} data-wow-delay={`${0.12 * idx}s`}>
                             <div className="icon">
                                 <i className={item.icon}></i>
                             </div>

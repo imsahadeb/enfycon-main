@@ -104,9 +104,10 @@ const ModernServiceTemplate = async ({ serviceSlug }) => {
             {mappedFaqs && (
                 <Faq2
                     data={mappedFaqs}
-                    type={2}
+                    type={3}
                     title="Frequently Asked Questions"
                     rightTitle="Common Questions"
+                    buttonText="Talk to a specialist"
                 />
             )}
         </div>

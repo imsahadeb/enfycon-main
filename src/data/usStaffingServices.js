@@ -34,7 +34,21 @@ const buildService = (id, title, desc, focus, content) => ({
     },
   ],
   faqIntro: content.faqIntro,
-  faqs: content.faqs,
+  faqs: [
+    ...content.faqs,
+    {
+      title: `What experience should candidates bring for ${focus[0].toLowerCase()}?`,
+      desc: `${content.roleDetails[0]} We align candidate screening to the experience and responsibilities your team prioritizes.`,
+    },
+    {
+      title: `How does ${title.toLowerCase()} recruiting reflect our team needs?`,
+      desc: content.approachDesc,
+    },
+    {
+      title: `What happens after candidates are identified for ${title.toLowerCase()}?`,
+      desc: content.approachItems[2].desc,
+    },
+  ],
 });
 
 const sharedApproach = [
@@ -411,10 +425,26 @@ export const usStaffingCategories = rawUSStaffingCategories.map((category) => {
       .map((service) => service.whyUsItems[itemIndex])
       .filter(Boolean)
   ).slice(0, 6);
+  const faqs = [
+    ...category.faqs,
+    {
+      title: `Which services are included in ${category.title}?`,
+      desc: `This category includes ${category.services.map((service) => service.title).join(", ")}. We can help you focus on the role or combination of roles your team needs.`,
+    },
+    {
+      title: `What details help define a ${category.title} search?`,
+      desc: `Share the responsibilities, experience, location, and timeline for the positions. ${category.approachDesc}`,
+    },
+    {
+      title: `How are candidates reviewed for ${category.title}?`,
+      desc: `We align candidate conversations with the positions in this category and coordinate next steps with your team. ${category.approachDesc}`,
+    },
+  ];
   return {
     ...category,
     heroStyle,
     whyUsItems,
+    faqs,
     services: category.services.map((service) => ({
       ...service,
       heroStyle: staffingPageOrder++ % 2 === 0 ? "service-editorial-clean" : "service-split",

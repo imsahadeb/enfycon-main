@@ -116,4 +116,11 @@
 
         .why-us-item { padding: 28px 18px; }
     }
+
+    @media (prefers-reduced-motion: reduce) {
+        .why-us-item.wow {
+            animation: none !important;
+            visibility: visible !important;
+        }
+    }
 }

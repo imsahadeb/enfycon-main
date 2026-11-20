@@ -20,6 +20,99 @@ START: Faq CSS
 			}
 		}
 	}
+
+	&--service {
+		background-color: var(--tj-color-grey-1);
+		border-top: 1px solid rgba(8, 16, 34, 0.08);
+		padding-block: 96px;
+
+		.faq-img-area--service {
+			max-width: none;
+			height: 100%;
+			min-height: 520px;
+
+			.faq-img {
+				min-height: 520px;
+				border-radius: 8px;
+
+				.title {
+					top: 40px;
+					inset-inline-start: 30px;
+					max-width: 390px;
+					font-size: clamp(34px, 3.2vw, 48px);
+					line-height: 1.08;
+				}
+			}
+		}
+
+		.tj-faq { padding-top: 0; }
+
+		.sec-heading { margin-bottom: 20px; }
+		.sec-heading .section-title {
+			font-size: clamp(30px, 3vw, 38px);
+			line-height: 1.15;
+		}
+
+		.tj-faq .accordion-item {
+			padding: 0 30px;
+			margin: 0 0 16px;
+			border: 0;
+			border-radius: 8px;
+			background: var(--tj-color-common-white);
+
+			.faq-title {
+				min-height: 80px;
+				padding: 22px 58px 22px 0;
+				font-size: clamp(17px, 1.3vw, 20px);
+				line-height: 1.4;
+			}
+
+			.accordion-body {
+				max-width: 68ch;
+				padding: 0 0 24px;
+				font-size: 16px;
+				line-height: 1.65;
+			}
+		}
+
+		@media #{$md, $sm, $xs} {
+			padding-block: 72px;
+
+			.faq-img-area--service {
+				min-height: 300px;
+				margin-bottom: 32px;
+
+				.faq-img {
+					min-height: 300px;
+					max-height: 360px;
+				}
+			}
+		}
+
+		@media #{$sm, $xs} {
+			padding-block: 56px;
+
+			.faq-img-area--service {
+				min-height: 250px;
+
+				.faq-img {
+					min-height: 250px;
+					max-height: 300px;
+
+					.title {
+						top: 24px;
+						inset-inline-start: 22px;
+						max-width: 250px;
+						font-size: clamp(30px, 8vw, 38px);
+					}
+				}
+			}
+
+			.tj-faq .accordion-item { padding-inline: 20px; }
+			.tj-faq .accordion-item .faq-title { min-height: 72px; padding: 20px 48px 20px 0; font-size: 17px; }
+			.tj-faq .accordion-item .accordion-body { padding-bottom: 22px; }
+		}
+	}
 }
 .faq-img-area {
 	max-width: 585px;

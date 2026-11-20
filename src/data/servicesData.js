@@ -523,6 +523,8 @@ export const serviceCategories = [
                     { question: "What types of industrial roles can you help staff?", answer: "We support skilled trades, manufacturing and assembly, warehouse and logistics, and construction and field operations roles." },
                     { question: "Can you support project-based workforce needs?", answer: "Yes. We can discuss workforce needs tied to specific projects as well as ongoing operational requirements." },
                     { question: "What information should we provide to get started?", answer: "Share the roles, skills, work location, schedule, expected duration, and any site-specific requirements so we can understand your needs." },
+                    { question: "Can staffing reflect site schedules and shift requirements?", answer: "Yes. Share the work location, shift pattern, expected duration, and any site requirements so the recruiting conversation reflects your operating environment." },
+                    { question: "Which skilled and operational roles can be part of one search?", answer: "Depending on your needs, searches can cover skilled trades, production, warehouse and logistics, or construction and field operations roles." },
                 ],
                 img4: "/images/service/industrial-skilled-workforce.png",
                 iconName: "tji-service-2",
