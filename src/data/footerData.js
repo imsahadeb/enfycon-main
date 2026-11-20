@@ -9,10 +9,10 @@ export const footerData = {
         { icon: "fa-brands fa-instagram", link: siteConfig.socialLinks.instagram },
     ],
     services: [
-        { label: "AI & Allied Services", link: "/services/ai-allied-services" },
-        { label: "US Staffing Solutions", link: "/services/it-professional-staffing" },
-        { label: "Data & Analytics", link: "/services/data-analytics" },
-        { label: "Cybersecurity Services", link: "/services/cybersecurity-services" },
+        { label: "U.S. IT Staffing", link: "/services/us-it-staffing" },
+        { label: "U.S. Non-IT Staffing", link: "/services/us-non-it-staffing" },
+        { label: "Contract & Temporary Staffing", link: "/services/contract-temporary-staffing" },
+        { label: "Direct Hire & Permanent Placement", link: "/services/direct-hire-permanent-placement" },
     ],
     company: [
         { label: "About Us", link: "/about" },

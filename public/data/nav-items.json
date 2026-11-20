@@ -16,107 +16,113 @@
 		"submenu": [
 			{
 				"id": 1,
-				"name": "US Staffing Solutions",
-				"path": "/services/it-professional-staffing",
+				"name": "U.S. IT Staffing",
+				"path": "/services/us-it-staffing",
 				"items": [
 					{
 						"id": 1,
-						"name": "Technology Hiring Solutions",
+						"name": "Software & Application Development",
 						"icon": "tji-service-1",
-						"path": "/services/it-professional-staffing/us-it-staffing"
+						"path": "/services/us-it-staffing/software-application-development"
+					},
+					{
+						"id": 2,
+						"name": "Cloud, DevOps & Infrastructure",
+						"icon": "tji-service-3",
+						"path": "/services/us-it-staffing/cloud-devops-infrastructure"
 					},
 					{
 						"id": 3,
-						"name": "Dedicated Engineering Pods",
-						"icon": "tji-service-3",
-						"path": "/services/it-professional-staffing/dedicated-engineering-pods"
+						"name": "Data & AI Talent",
+						"icon": "tji-service-2",
+						"path": "/services/us-it-staffing/data-ai-talent"
 					},
 					{
-						"id": 7,
-						"name": "Industrial & Skilled Workforce",
-						"icon": "tji-service-2",
-						"path": "/services/it-professional-staffing/industrial-skilled-workforce"
+						"id": 4,
+						"name": "Cybersecurity & IT Support",
+						"icon": "fa-light fa-shield-check",
+						"path": "/services/us-it-staffing/cybersecurity-it-support"
 					}
 				]
 			},
 			{
 				"id": 2,
-				"name": "Custom Professional AI Services",
-				"path": "/services/ai-allied-services",
+				"name": "U.S. Non-IT Staffing",
+				"path": "/services/us-non-it-staffing",
 				"items": [
 					{
+						"id": 1,
+						"name": "Administrative & Office Support",
+						"icon": "fa-light fa-briefcase",
+						"path": "/services/us-non-it-staffing/administrative-office-support"
+					},
+					{
+						"id": 2,
+						"name": "HR & Recruiting",
+						"icon": "fa-light fa-users",
+						"path": "/services/us-non-it-staffing/hr-recruiting"
+					},
+					{
+						"id": 3,
+						"name": "Accounting & Finance",
+						"icon": "fa-light fa-chart-line",
+						"path": "/services/us-non-it-staffing/accounting-finance"
+					},
+					{
 						"id": 4,
-						"name": "AI & Agentic Solutions Service",
-						"icon": "fa-light fa-robot",
-						"path": "/services/ai-allied-services/ai-agentic-solutions"
-					},
-					{
-						"id": 5,
-						"name": "AI-First Platforms Engineering",
-						"icon": "fa-light fa-laptop-code",
-						"path": "/services/ai-allied-services/ai-first-platforms"
-					},
-					{
-						"id": 6,
-						"name": "Personalized Customer Engagement",
-						"icon": "fa-light fa-users-gear",
-						"path": "/services/ai-allied-services/personalized-customer-engagement"
+						"name": "Customer Service & Operations",
+						"icon": "fa-light fa-headset",
+						"path": "/services/us-non-it-staffing/customer-service-operations"
 					}
 				]
 			},
 			{
 				"id": 3,
-				"name": "Data & Analytics",
-				"path": "/services/data-analytics",
+				"name": "Contract & Temporary Staffing",
+				"path": "/services/contract-temporary-staffing",
 				"items": [
 					{
-						"id": 7,
-						"name": "Data, Cloud & Enterprise Modernization",
-						"icon": "fa-light fa-cloud-arrow-up",
-						"path": "/services/data-analytics/enterprise-modernization"
+						"id": 1,
+						"name": "Short-Term Staffing",
+						"icon": "fa-light fa-calendar",
+						"path": "/services/contract-temporary-staffing/short-term-staffing"
 					},
 					{
-						"id": 8,
-						"name": "Advanced Analytics & Business Intelligence",
-						"icon": "tji-chart",
-						"path": "/services/data-analytics/advanced-analytics"
+						"id": 2,
+						"name": "Project-Based Staffing",
+						"icon": "fa-light fa-list-check",
+						"path": "/services/contract-temporary-staffing/project-based-staffing"
 					},
 					{
-						"id": 9,
-						"name": "Data Engineering & Pipeline Automation",
-						"icon": "fa-light fa-database",
-						"path": "/services/data-analytics/data-engineering"
+						"id": 3,
+						"name": "Seasonal & Peak Support",
+						"icon": "fa-light fa-chart-line-up",
+						"path": "/services/contract-temporary-staffing/seasonal-peak-support"
 					}
 				]
 			},
 			{
 				"id": 4,
-				"name": "Cybersecurity Services",
-				"path": "/services/cybersecurity-services",
+				"name": "Direct Hire & Permanent Placement",
+				"path": "/services/direct-hire-permanent-placement",
 				"items": [
 					{
-						"id": 10,
-						"name": "Comprehensive Security Assessment",
-						"icon": "fa-light fa-file-shield",
-						"path": "/services/cybersecurity-services/security-assessment"
+						"id": 1,
+						"name": "Full-Time Hiring",
+						"icon": "fa-light fa-user-check",
+						"path": "/services/direct-hire-permanent-placement/full-time-hiring"
 					},
 					{
-						"id": 11,
-						"name": "Operational Security Guidelines",
-						"icon": "fa-light fa-shield-check",
-						"path": "/services/cybersecurity-services/operational-security"
+						"id": 2,
+						"name": "Executive & Leadership Search",
+						"icon": "fa-light fa-user-tie",
+						"path": "/services/direct-hire-permanent-placement/executive-leadership-search"
 					},
 					{
-						"id": 12,
-						"name": "Regulatory Compliance",
-						"icon": "fa-light fa-file-certificate",
-						"path": "/services/cybersecurity-services/regulatory-compliance"
-					},
-					{
-						"id": 13,
-						"name": "GRC Consulting",
-						"icon": "fa-light fa-briefcase",
-						"path": "/services/cybersecurity-services/grc-consulting"
+						"id": 3,
+						"name": "Specialized & Hard-to-Fill Roles",
+						"icon": "fa-light fa-magnifying-glass",
+						"path": "/services/direct-hire-permanent-placement/specialized-hard-to-fill-roles"
 					}
 				]
 			}

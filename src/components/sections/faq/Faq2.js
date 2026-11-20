@@ -46,6 +46,7 @@ const Faq2 = ({
 	contactText = siteConfig.email,
 	rightTitle,
 	showCallBox = true,
+	buttonText = "Request a Call",
 }) => {
 	const items = data;
 	const emailAddress = siteConfig.email;
@@ -71,7 +72,7 @@ const Faq2 = ({
 									{desc}
 								</p>
 								<div className="wow fadeInUp" data-wow-delay=".8s">
-									<ButtonPrimary text={"Request a Call"} url={"/contact-us"} />
+									<ButtonPrimary text={buttonText} url={"/contact-us"} />
 								</div>
 							</div>
 						</div>

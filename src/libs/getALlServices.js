@@ -1,8 +1,10 @@
 import { serviceCategories } from "@/data/servicesData";
+import { allServiceCategories } from "@/data/allServiceCategories";
 
-const getALlServices = () => {
+const getALlServices = ({ includeUSStaffing = false } = {}) => {
   // Flatten the services from all categories into a single array
-  const allServices = serviceCategories.flatMap(category =>
+  const categories = includeUSStaffing ? allServiceCategories : serviceCategories;
+  const allServices = categories.flatMap(category =>
     category.services.map(service => ({
       ...service,
       // Map properties for potential compatibility issues if components expect different names

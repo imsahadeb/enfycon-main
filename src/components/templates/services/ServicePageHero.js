@@ -2,17 +2,17 @@ import getALlServices from "@/libs/getALlServices";
 import FullScreenHero from "@/components/sections/hero/FullScreenHero";
 
 const ServicePageHero = ({ serviceSlug, breadcrums }) => {
-	const services = getALlServices();
+	const services = getALlServices({ includeUSStaffing: true });
 	const serviceIndex = services.findIndex((item) => item.id === serviceSlug);
 	const service = services[serviceIndex];
 	if (!service) return null;
 	const heroStyles = ["service-editorial-clean", "service-editorial", "service-split"];
 	const isDedicatedEngineeringPods = serviceSlug === "dedicated-engineering-pods";
-	const heroStyle = serviceSlug === "us-it-staffing"
+	const heroStyle = service.heroStyle || (serviceSlug === "us-it-staffing"
 		? heroStyles[2]
 		: serviceSlug === "industrial-skilled-workforce"
 			? heroStyles[0]
-		: isDedicatedEngineeringPods ? heroStyles[0] : heroStyles[serviceIndex % heroStyles.length];
+		: isDedicatedEngineeringPods ? heroStyles[0] : heroStyles[serviceIndex % heroStyles.length]);
 	const capabilities = heroStyle === "service-editorial-clean"
 		? []
 		: (service.keyBenefits?.length ? service.keyBenefits : service.challenges)
@@ -30,7 +30,7 @@ const ServicePageHero = ({ serviceSlug, breadcrums }) => {
 			image={serviceSlug === "us-it-staffing"
 				? "/images/service/technology-talent-hero.webp"
 				: service.img4 || service.img}
-			imageAlt={`${service.title} service`}
+			imageAlt={service.imageAlt || `${service.title} service`}
 			ctaText={serviceSlug === "industrial-skilled-workforce" ? "Request workforce" : undefined}
 			capabilities={capabilities}
 			variant={heroStyle}

@@ -1,18 +1,15 @@
 import Footer2 from "@/components/layout/footer/Footer2";
 import Header from "@/components/layout/header/Header";
-import Brands2 from "@/components/sections/brands/Brands2";
 import Contact2 from "@/components/sections/contacts/Contact2";
-import Cta from "@/components/sections/cta/Cta";
-import HeroInner from "@/components/sections/hero/HeroInner";
-import ServicesCategorized from "@/components/sections/services/ServicesCategorized";
+import USStaffingServicesOverview from "@/components/sections/services/USStaffingServicesOverview";
 import BackToTop from "@/components/shared/others/BackToTop";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { constructMetadata } from "@/libs/seo";
 
 export const metadata = constructMetadata({
-	title: "AI, Staffing, Data & Cybersecurity Solutions | Alcalix Services",
-	description: "Discover the range of services Alcalix offers to empower your business with cutting-edge technology.",
+	title: "U.S. IT & Non-IT Staffing Services | Alcalix",
+	description: "Explore U.S. IT and non-IT staffing, contract and temporary staffing, and direct hire recruiting services from Alcalix.",
 	image: "/images/bg/service-banner.jpg",
 });
 
@@ -25,8 +22,7 @@ export default function Services() {
 				<div id="smooth-content">
 					<main>
 						<HeaderSpace />
-						<HeroInner title={"Services"} text={"Services"} />
-						<ServicesCategorized />
+						<USStaffingServicesOverview />
 						<Contact2 />
 
 

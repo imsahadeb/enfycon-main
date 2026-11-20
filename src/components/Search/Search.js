@@ -7,6 +7,7 @@ import useDebounce from '@/hooks/useDebounce';
 import { SEARCH_POSTS_QUERY } from './searchQuery';
 import getNavItems from '@/libs/getNavItems';
 import { serviceCategories } from '@/data/servicesData';
+import { usStaffingCategories } from '@/data/usStaffingServices';
 import { industriesData } from '@/data/industriesData';
 import './search.scss';
 
@@ -54,6 +55,14 @@ const Search = ({ active, resultsPlacement = "dropdown" }) => {
                     if (svc.img4 || svc.img) imageMap.set(svcPath, svc.img4 || svc.img);
                 });
             }
+        });
+
+        usStaffingCategories.forEach(cat => {
+            if (cat.image) imageMap.set(`/services/${cat.id}`, cat.image);
+            cat.services.forEach(svc => {
+                const svcPath = `/services/${cat.id}/${svc.id}`;
+                if (svc.img4) imageMap.set(svcPath, svc.img4);
+            });
         });
 
         // Industries

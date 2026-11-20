@@ -6,17 +6,19 @@ import ServicesCategorized from "@/components/sections/services/ServicesCategori
 import BackToTop from "@/components/shared/others/BackToTop";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { serviceCategories } from "@/data/servicesData";
+import { usStaffingCategories } from "@/data/usStaffingServices";
+import USStaffingCategoryPage from "@/components/templates/services/USStaffingCategoryPage";
 import { constructMetadata } from "@/libs/seo";
 
 export async function generateStaticParams() {
-    return serviceCategories.map((category) => ({
+    return [...serviceCategories, ...usStaffingCategories].map((category) => ({
         id: category.id,
     }));
 }
 
 export async function generateMetadata({ params }) {
     const { id } = await params;
-    const category = serviceCategories.find(c => c.id === id);
+    const category = [...serviceCategories, ...usStaffingCategories].find(c => c.id === id);
 
     if (!category) {
         return constructMetadata({
@@ -35,7 +37,23 @@ export async function generateMetadata({ params }) {
 
 export default async function ServiceCategoryPage({ params }) {
     const { id } = await params;
-    const category = serviceCategories.find(c => c.id === id);
+    const category = [...serviceCategories, ...usStaffingCategories].find(c => c.id === id);
+
+    if (usStaffingCategories.some((item) => item.id === id)) {
+        return (
+            <div>
+                <BackToTop />
+                <Header />
+                <div id="smooth-wrapper">
+                    <div id="smooth-content">
+                        <main><USStaffingCategoryPage category={category} /><Contact2 /></main>
+                        <Footer2 />
+                    </div>
+                </div>
+                <ClientWrapper />
+            </div>
+        );
+    }
 
     // Fallback title if category not found (though generateStaticParams handles valid paths)
     const pageTitle = category ? category.name : "Services";

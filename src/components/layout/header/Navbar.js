@@ -57,7 +57,7 @@ const Navbar = ({ headerType, isStickyHeader }) => {
 											<div key={idx} className="mega-menu-pages-single mega-menu-service-col">
 												<div className="mega-menu-pages-single-inner">
 													<h6 className="mega-menu-title">
-														{category?.name}
+														<Link href={category?.path || "/services"}>{category?.name}</Link>
 													</h6>
 													<div className="mega-menu-list">
 														{category?.items?.length
