@@ -7,7 +7,6 @@ import WhatWeExcelAt from "@/components/sections/services/WhatWeExcelAt";
 import USStaffingProcess from "@/components/sections/process/USStaffingProcess";
 import dynamic from "next/dynamic";
 
-const Blogs2 = dynamic(() => import("@/components/sections/blogs/Blogs2"));
 const Products2 = dynamic(() => import("@/components/sections/products/Products2"));
 const Process = dynamic(() => import("@/components/sections/process/Process"));
 const Services6 = dynamic(() => import("@/components/sections/services/Services6"));
@@ -16,7 +15,6 @@ const Industries6 = dynamic(() => import("@/components/sections/industries/Indus
 const Faq2 = dynamic(() => import("@/components/sections/faq/Faq2"));
 import BackToTop from "@/components/shared/others/BackToTop";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
-import { getAllBlogs } from "@/libs/wpBlogs";
 
 import { constructMetadata } from "@/libs/seo";
 
@@ -25,10 +23,7 @@ export const metadata = constructMetadata({
 	description: "Delivering specialized IT staffing, industrial workforce solutions, and enterprise AI systems. Partner with Alcalix Systems Inc. for talent and technology transformation.",
 });
 
-export default async function Home() {
-	// Temporary delay removed
-	const blogs = await getAllBlogs(null, 4);
-
+export default function Home() {
 	return (
 		<div>
 			<BackToTop />

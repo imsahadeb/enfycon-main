@@ -17,7 +17,6 @@ export const footerData = {
     company: [
         { label: "About Us", link: "/about" },
         { label: "Contact Us", link: "/contact-us" },
-        { label: "Blogs", link: "/blogs" },
 
         // { label: "History", link: "/history" }
         // { label: "Awards & Recognitions", link: "#" },

@@ -16,7 +16,6 @@ const Navbar = ({ headerType, isStickyHeader }) => {
 	const serviceNav = makeActiveLink(navItems.find((item) => item.id === 3));
 	const industriesNav = makeActiveLink(navItems.find((item) => item.id === 4));
 	const contactNav = makeActiveLink(navItems.find((item) => item.id === 7));
-	const blogsNav = makeActiveLink(navItems.find((item) => item.id === 8));
 	const handleScroll = (e, href) => {
 		e.preventDefault();
 		const [path, hash] = href.split("#");
@@ -141,15 +140,6 @@ const Navbar = ({ headerType, isStickyHeader }) => {
 						</ul>
 					</li>
 
-					{/* Blogs */}
-					<li
-						className={`${blogsNav?.isActive ? "current-menu-ancestor" : ""
-							}`}
-					>
-						<Link href={blogsNav?.path ? blogsNav?.path : "#"}>
-							{blogsNav?.name}
-						</Link>
-					</li>
 				</ul>
 			</nav>
 		</div>
