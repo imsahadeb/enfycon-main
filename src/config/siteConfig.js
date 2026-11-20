@@ -50,7 +50,7 @@ export const siteConfig = {
     logoLight: "/logo/horizontal/png/alcalix-horizontal-reversed-transparent-1600.png",
 
     // API Configuration
-   // blogApiUrl: (process.env.NEXT_PUBLIC_WORDPRESS_API_URL).replace(/\/$/, ""),
+    blogApiUrl: (process.env.NEXT_PUBLIC_WORDPRESS_API_URL || "https://wp.enfyjobs.com").replace(/\/$/, ""),
 };
 
 export default siteConfig;
