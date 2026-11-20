@@ -4,7 +4,6 @@ import Contact2 from "@/components/sections/contacts/Contact2";
 import HeroInner from "@/components/sections/hero/HeroInner";
 import ServicesCategorized from "@/components/sections/services/ServicesCategorized";
 import BackToTop from "@/components/shared/others/BackToTop";
-import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { serviceCategories } from "@/data/servicesData";
 import { constructMetadata } from "@/libs/seo";
@@ -49,7 +48,6 @@ export default async function ServiceCategoryPage({ params }) {
             <div id="smooth-wrapper">
                 <div id="smooth-content">
                     <main>
-                        <HeaderSpace />
                         <HeroInner title={pageTitle} text={pageText} />
                         <ServicesCategorized activeCategoryId={id} />
                         <Contact2 />

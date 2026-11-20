@@ -1,4 +1,4 @@
-import FullScreenHero from "@/components/sections/hero/FullScreenHero";
+import ServicePageHero from "@/components/templates/services/ServicePageHero";
 import ServicesDetailsPrimary from "@/components/sections/services/ServicesDetailsPrimary";
 import getALlServices from "@/libs/getALlServices";
 import getPreviousNextItem from "@/libs/getPreviousNextItem";
@@ -8,7 +8,7 @@ const ServiceDetailsMain = ({ currentItemId }) => {
 	const currentId = currentItemId;
 	const { prevId, nextId, currentItem, isPrevItem, isNextItem } =
 		getPreviousNextItem(items, currentId);
-	const { title, category, categoryId, img, img4, desc } = currentItem || {};
+	const { category, categoryId } = currentItem || {};
 
 	const breadcrums = [
 		{ name: "Services", path: "/services" },
@@ -20,12 +20,7 @@ const ServiceDetailsMain = ({ currentItemId }) => {
 
 	return (
 		<div>
-			<FullScreenHero
-				title={title ? title : "Service Details"}
-				text={desc ? desc : (title ? title : "Service Details")}
-				breadcrums={breadcrums}
-				image={img4 || img}
-			/>
+			<ServicePageHero serviceSlug={currentId} breadcrums={breadcrums} />
 			<ServicesDetailsPrimary
 				option={{
 					currentItem,

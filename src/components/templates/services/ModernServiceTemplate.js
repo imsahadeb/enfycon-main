@@ -1,12 +1,10 @@
 import React from "react";
 import getALlServices from "@/libs/getALlServices";
-import { getAllBlogs } from "@/libs/wpBlogs";
-import FullScreenHero from "@/components/sections/hero/FullScreenHero";
+import ServicePageHero from "@/components/templates/services/ServicePageHero";
 import ApproachSection from "@/components/sections/services/cyber/ApproachSection";
 import ProductUseCaseSection from "@/components/sections/products/ProductUseCaseSection";
 import WhyUsSection from "@/components/sections/services/WhyUsSection";
 import Faq2 from "@/components/sections/faq/Faq2";
-import Blogs2 from "@/components/sections/blogs/Blogs2";
 
 const ModernServiceTemplate = async ({ serviceSlug }) => {
     const services = getALlServices();
@@ -56,16 +54,9 @@ const ModernServiceTemplate = async ({ serviceSlug }) => {
         desc: faq.answer
     }));
 
-    const blogs = await getAllBlogs(categoryId);
-
     return (
         <div className="cyber-security-wrapper">
-            <FullScreenHero
-                title={title}
-                text={desc}
-                breadcrums={breadcrums}
-                image={img4 || img}
-            />
+            <ServicePageHero serviceSlug={serviceSlug} breadcrums={breadcrums} />
 
             {/* Overview Section */}
             <section className="section-gap">

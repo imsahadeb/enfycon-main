@@ -2,7 +2,6 @@
 import Footer2 from "@/components/layout/footer/Footer2";
 import Header from "@/components/layout/header/Header";
 import BackToTop from "@/components/shared/others/BackToTop";
-import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import { serviceCategories } from "@/data/servicesData";
 import { notFound } from "next/navigation";
@@ -43,9 +42,6 @@ export async function generateMetadata({ params }) {
     });
 }
 
-import Blogs2 from "@/components/sections/blogs/Blogs2";
-import { getBlogCategoryForEntity } from "@/utils/blogCategoryMapping";
-
 export default async function ServiceDetails({ params }) {
     // 'id' here corresponds to the Category ID (first segment)
     // 'slug' corresponds to the Service ID (second segment)
@@ -69,8 +65,6 @@ export default async function ServiceDetails({ params }) {
     // If no specific template is found, fallback to DefaultServiceTemplate
     const TemplateComponent = TEMPLATE_MAP[id] || DefaultServiceTemplate;
 
-    const blogCategory = getBlogCategoryForEntity('service', id);
-
     return (
         <div>
             <BackToTop />
@@ -79,15 +73,8 @@ export default async function ServiceDetails({ params }) {
             <div id="smooth-wrapper">
                 <div id="smooth-content">
                     <main>
-                        <HeaderSpace />
                         {/* Render the selected template, passing the service slug */}
                         <TemplateComponent serviceSlug={slug} />
-                        <Blogs2
-                            categoryName={blogCategory}
-                            title="Related Articles"
-                            subtitle="Expert Insights"
-                            description="Deep dive into technologies and strategies."
-                        />
                     </main>
                     <Footer2 />
                 </div>

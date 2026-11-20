@@ -1,11 +1,10 @@
 import getALlServices from "@/libs/getALlServices";
-import FullScreenHero from "@/components/sections/hero/FullScreenHero";
+import ServicePageHero from "@/components/templates/services/ServicePageHero";
 import MethodologySection from "@/components/sections/services/cyber/MethodologySection";
 import ApproachSection from "@/components/sections/services/cyber/ApproachSection";
 import ProductUseCaseSection from "@/components/sections/products/ProductUseCaseSection";
 import WhyUsSection from "@/components/sections/services/WhyUsSection";
 import Faq2 from "@/components/sections/faq/Faq2";
-import Blogs2 from "@/components/sections/blogs/Blogs2";
 
 const CyberSecurityServiceTemplate = ({ serviceSlug }) => {
     const services = getALlServices();
@@ -28,12 +27,7 @@ const CyberSecurityServiceTemplate = ({ serviceSlug }) => {
 
     return (
         <div className="cyber-security-wrapper">
-            <FullScreenHero
-                title={title ? title : "Service Details"}
-                text={desc ? desc : (title ? title : "Service Details")}
-                breadcrums={breadcrums}
-                image={img4 || img}
-            />
+            <ServicePageHero serviceSlug={serviceSlug} breadcrums={breadcrums} />
 
             {/* Industry Overview Section */}
             <section className="cyber-security-overview section-gap">

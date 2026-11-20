@@ -187,10 +187,6 @@
 		"id": 7,
 		"name": "Contact Us",
 		"path": "/contact-us"
-	},
-	{
-		"id": 8,
-		"name": "Blogs",
-		"path": "/blogs"
 	}
+	
 ]

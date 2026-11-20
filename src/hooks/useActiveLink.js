@@ -37,6 +37,8 @@ const checkActive = (mainObject, currentPathname, isRestricted) => {
 export default function useActiveLink() {
 	const currentPathname = usePathname();
 	const makeActiveLink = modifiableObject => {
+		if (!modifiableObject) return undefined;
+
 		const { name } = modifiableObject;
 		const isPages = name === "Pages" ? true : false;
 		const currentObject = {

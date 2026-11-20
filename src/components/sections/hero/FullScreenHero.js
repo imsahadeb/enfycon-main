@@ -1,7 +1,82 @@
 import Link from "next/link";
+import Image from "next/image";
 import React from "react";
+import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 
-const FullScreenHero = ({ title, text, breadcrums = [], image, id }) => {
+const FullScreenHero = ({ title, text, breadcrums = [], image, id, variant, imageAlt, capabilities = [] }) => {
+	const isServiceHero = variant?.startsWith("service-");
+	if (isServiceHero) {
+		const isSplit = variant === "service-split";
+		const isRail = variant === "service-rail";
+		const breadcrumb = (
+			<nav className="tj-industry-hero-breadcrumbs" aria-label="Breadcrumb">
+				<span><i className="tji-home" aria-hidden="true"></i></span>
+				<span><Link href="/">Home</Link></span>
+				<span><i className="tji-arrow-right" aria-hidden="true"></i></span>
+				{breadcrums.map(({ name, path }, idx) => (
+					<React.Fragment key={`${name}-${idx}`}>
+						<span><Link href={path || "/"}>{name}</Link></span>
+						<span><i className="tji-arrow-right" aria-hidden="true"></i></span>
+					</React.Fragment>
+				))}
+				<span aria-current="page">Overview</span>
+			</nav>
+		);
+		const serviceCopy = (
+			<>
+				{breadcrumb}
+				<h1 className="title">{title}</h1>
+				<div className="desc">
+					{Array.isArray(text)
+						? text.map((paragraph, index) => <p key={index}>{paragraph}</p>)
+						: <p>{text}</p>}
+				</div>
+				<div className="tj-service-detail-hero__actions">
+					<ButtonPrimary text="Talk to a specialist" url="/contact-us" />
+				</div>
+			</>
+		);
+		const capabilityList = capabilities?.length > 0 && (
+			<ol>
+				{capabilities.map((capability) => <li key={capability}>{capability}</li>)}
+			</ol>
+		);
+
+		return (
+			<section id={id} className={`tj-service-detail-hero ${variant}`}>
+				<div className="tj-service-detail-hero__media">
+					<Image
+						src={image || "/images/bg/service-banner.jpg"}
+						alt={imageAlt || "Technology professional working in a modern office"}
+						fill
+						priority
+						sizes="100vw"
+						style={{ objectFit: "cover", objectPosition: "center 38%" }}
+					/>
+				</div>
+				<div className={`container tj-service-detail-hero__container${isRail ? " tj-service-detail-hero__container--rail" : ""}`}>
+					<div className="tj-service-detail-hero__content wow fadeInUp" data-wow-delay=".15s">
+						{serviceCopy}
+					</div>
+					{isRail && capabilityList && (
+						<aside className="tj-service-detail-hero__rail" aria-label="Service capabilities">
+							<span className="tj-service-detail-hero__eyebrow">What we deliver</span>
+							{capabilityList}
+						</aside>
+					)}
+				</div>
+				{!isRail && !isSplit && capabilities?.length > 0 && (
+					<aside className="tj-service-detail-hero__band wow fadeInUp" data-wow-delay=".3s" aria-label="Service capabilities">
+						<div className="container">
+							{capabilityList}
+						</div>
+					</aside>
+				)}
+				{isSplit && <div className="tj-service-detail-hero__split-rule" aria-hidden="true" />}
+			</section>
+		);
+	}
+
     return (
         <section id={id} className="tj-industry-hero">
             <div

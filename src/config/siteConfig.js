@@ -13,7 +13,7 @@ export const siteConfig = {
     },
 
     // Social Media & Contact
-    email: "office@alcalix.com",
+    email: "connect@alcalix.com",
     socialLinks: {
         linkedin: "https://www.linkedin.com/company/alcalix-systems/",
         instagram: "https://www.instagram.com/alcalix.inc",
@@ -30,7 +30,7 @@ export const siteConfig = {
     logoLight: "/logo/horizontal/png/alcalix-horizontal-reversed-transparent-1600.png",
 
     // API Configuration
-    blogApiUrl: (process.env.NEXT_PUBLIC_WORDPRESS_API_URL || "https://wp.enfyjobs.com").replace(/\/$/, ""),
+   // blogApiUrl: (process.env.NEXT_PUBLIC_WORDPRESS_API_URL).replace(/\/$/, ""),
 };
 
 export default siteConfig;
