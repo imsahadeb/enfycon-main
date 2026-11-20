@@ -5,7 +5,7 @@ const pillars = [
 		id: 1,
 		title: "Enterprise IT Staffing",
 		icon: "fa-light fa-laptop-code",
-		desc: "Rapidly source, screen, and deploy pre-vetted senior software engineers, cloud architects, cybersecurity specialists, and dedicated technical pods across US and global markets.",
+		desc: "Rapidly source, screen, and deploy pre-vetted senior software engineers, cloud architects, cybersecurity specialists, and dedicated technical pods across the United States.",
 	},
 	{
 		id: 2,
@@ -17,7 +17,7 @@ const pillars = [
 		id: 3,
 		title: "Skilled Industrial Workforce",
 		icon: "fa-light fa-industry",
-		desc: "Supply verified operators, technicians, and floor teams across manufacturing, warehousing, construction, and global logistics sectors on demand.",
+		desc: "Supply verified operators, technicians, and floor teams across manufacturing, warehousing, construction, and nationwide logistics sectors on demand.",
 	},
 ];
 

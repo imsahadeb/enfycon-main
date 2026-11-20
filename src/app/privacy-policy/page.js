@@ -217,7 +217,6 @@ export default function PrivacyPolicy() {
                                             </p>
                                             <ul className="mb-4 ps-3">
                                                 <li><strong>By email:</strong> <a href={`mailto:${footerData.contactInfo.email}`}>{footerData.contactInfo.email}</a></li>
-                                                <li><strong>By phone:</strong> {footerData.contactInfo.phone}</li>
                                                 <li><strong>By mail:</strong> ATTN: Compliance Manager, Alcalix Systems Inc., {footerData.contactInfo.address}</li>
                                             </ul>
 

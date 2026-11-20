@@ -20,8 +20,8 @@ const History1 = () => {
 			year: "2019",
 		},
 		{
-			title: "Global Expansion",
-			desc: "Alcalix expanded operations across the USA, India, and the UAE, supporting enterprises with Technology Hiring Solutions, AI-driven solutions, and digital transformation services, while emphasizing accountability and transparency.",
+			title: "Nationwide Growth",
+			desc: "Alcalix scaled operations across the United States, supporting enterprises with Technology Hiring Solutions, AI-driven solutions, and digital transformation services, while emphasizing accountability and transparency.",
 			images: [
 				"/images/history/history-expansion.png",
 			],
@@ -36,8 +36,8 @@ const History1 = () => {
 			year: 2024,
 		},
 		{
-			title: "Strategic Partnerships",
-			desc: "Forged strategic partnerships with the Government of India and IICL, a Hyderabad-based IT company, to drive large-scale digital initiatives and foster technology-driven growth.",
+			title: "Enterprise Partnerships",
+			desc: "Forged strategic enterprise technology alliances to drive large-scale digital initiatives and foster technology-driven growth across key US industry sectors.",
 			images: [
 				"/images/history/history-partnerships.png",
 			],

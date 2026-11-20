@@ -2,8 +2,8 @@
 export const siteConfig = {
     // Contact Information
     phone: {
-        display: "+1 201.201.7078",
-        link: "+12012017078", // Format for tel: links (no dots/dashes)
+        display: "",
+        link: "",
     },
 
     // Company Information
@@ -23,7 +23,7 @@ export const siteConfig = {
     },
 
     // Operating Regions
-    regions: ["USA", "India", "UAE"],
+    regions: ["USA"],
 
     // Brand Assets
     logo: "/logo/horizontal/png/alcalix-horizontal-color-1600.png",

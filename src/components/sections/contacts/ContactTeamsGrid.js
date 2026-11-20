@@ -5,8 +5,8 @@ const routingCards = [
 	{
 		title: "Office location",
 		description:
-			"Alcalix executive corporate headquarters is located in Southlake, Texas, serving enterprise clients across the United States and global markets.",
-		linkText: "View headquarters details ➔",
+			"Alcalix office is located in Southlake, Texas, serving enterprise clients across the United States.",
+		linkText: "View office details ➔",
 		url: "#hq",
 		isAnchor: true,
 	},
@@ -37,7 +37,7 @@ const routingCards = [
 	{
 		title: "Industries we serve",
 		description:
-			"We bring staffing and solutions experience to 10+ industries around the world, with teams who speak the language of yours.",
+			"We bring staffing and solutions experience to 10+ industries across the United States, with teams who speak the language of yours.",
 		linkText: "Find your industry ➔",
 		url: "/industries",
 		isAnchor: false,

@@ -33,9 +33,9 @@
 					},
 					{
 						"id": 3,
-						"name": "Offshore Dedicated Teams",
+						"name": "Dedicated Engineering Pods",
 						"icon": "tji-service-3",
-						"path": "/services/it-professional-staffing/offshore-dedicated-teams"
+						"path": "/services/it-professional-staffing/dedicated-engineering-pods"
 					}
 				]
 			},

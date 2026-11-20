@@ -62,7 +62,7 @@ const AboutWhoWeAre = () => {
 							</div>
 							<div className="desc wow fadeInUp" data-wow-delay=".3s">
 								<p>
-									Alcalix Systems Inc. is an American enterprise workforce and technology solutions provider headquartered in Southlake, Texas. We operate across North American and international markets, delivering rapid access to pre-vetted senior technical talent, specialized industrial workforce teams, and enterprise AI systems.
+									Alcalix Systems Inc. is an American enterprise workforce and technology solutions provider located in Southlake, Texas. We operate across the United States, delivering rapid access to pre-vetted senior technical talent, specialized industrial workforce teams, and enterprise AI systems.
 								</p>
 								<p>
 									Free from unnecessary corporate bureaucracy and traditional agency friction, our model is grounded in agility, transparent communication, and long-term partnership. We align directly with client milestones, timelines, and business outcomes.

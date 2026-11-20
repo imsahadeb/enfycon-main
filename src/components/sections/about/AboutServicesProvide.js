@@ -7,7 +7,7 @@ const services = [
 		id: "it-professional-staffing",
 		title: "IT Professional Staffing",
 		icon: "fa-light fa-users",
-		desc: "Technology hiring solutions, domestic US staffing, and dedicated offshore squads engineered to match your tech stack with rapid placement.",
+		desc: "Technology hiring solutions, domestic US staffing, and dedicated engineering pods engineered to match your tech stack with rapid placement.",
 	},
 	{
 		id: "ai-allied-services",

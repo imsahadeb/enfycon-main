@@ -11,7 +11,7 @@ import ContactHeadquartersMap from "@/components/sections/contacts/ContactHeadqu
 
 export const metadata = constructMetadata({
     title: "Contact Us | Alcalix Systems Inc. IT & AI Solutions",
-    description: "Get in touch with Alcalix Systems Inc. Specialized talent, consulting, and AI systems headquartered in Southlake, Texas.",
+    description: "Get in touch with Alcalix Systems Inc. Specialized talent, consulting, and AI systems located in Southlake, Texas.",
     image: "/images/bg/service-banner.jpg",
 });
 

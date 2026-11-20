@@ -9,7 +9,7 @@ const Faq2 = ({
 	data = [
 		{
 			title: "What services does Alcalix Systems Inc. offer?",
-			desc: "\tAlcalix Systems Inc. is a global technology and talent partner specializing in AI-driven digital transformation. We craft intelligent ecosystems that help enterprises operate, scale, and innovate through advanced AI, Web 3.0, and software engineering solutions. Our comprehensive services include Technology Hiring Solutions, AI-driven solutions, and end-to-end digital transformation across the USA, India, and UAE.",
+			desc: "\tAlcalix Systems Inc. is an enterprise technology and talent partner specializing in AI-driven digital transformation. We craft intelligent ecosystems that help enterprises operate, scale, and innovate through advanced AI, modern web, and software engineering solutions. Our comprehensive services include Technology Hiring Solutions, AI-driven solutions, and end-to-end digital transformation across the United States.",
 			initActive: true,
 		},
 		{
@@ -24,12 +24,12 @@ const Faq2 = ({
 		},
 		{
 			title: "What is Alcalix's track record and experience?",
-			desc: "\tWith over 20 years of experience in the technology industry, Alcalix has achieved a 98% client satisfaction rate. We operate across three major regions—USA, India, and UAE—and are on a mission to digitally transform over a million businesses worldwide. We believe people are the foundation, not just resources, emphasizing accountability, transparency, and long-term relationships.",
+			desc: "\tWith extensive experience in the technology industry, Alcalix has achieved a 98% client satisfaction rate. We operate across the United States and are on a mission to empower enterprises with agile technology and talent solutions. We believe people are the foundation, not just resources, emphasizing accountability, transparency, and long-term relationships.",
 			initActive: false,
 		},
 		{
 			title: "How do I get started with Alcalix?",
-			desc: "\tGetting started is easy! Simply reach out to us through our contact form or give us a call, and we'll schedule a consultation to discuss your digital transformation needs and how we can best assist you. Our team keeps you informed throughout the entire process, ensuring quality control, transparency, and timely delivery aligned with your business objectives.",
+			desc: "\tGetting started is easy! Simply reach out to us through our contact form or send us an email at office@alcalix.com, and we'll schedule a consultation to discuss your technology needs and how we can best assist you. Our team keeps you informed throughout the entire process, ensuring quality control, transparency, and timely delivery aligned with your business objectives.",
 			initActive: false,
 		},
 	],
@@ -41,13 +41,14 @@ const Faq2 = ({
 		</>
 	),
 	type = 1,
-	callBoxText = "Get Started",
+	callBoxText = "Contact Us",
 	contactLink,
-	contactText = siteConfig.phone.display,
+	contactText = typeof siteConfig.email === "string" ? siteConfig.email : (siteConfig.email?.display || "office@alcalix.com"),
 	rightTitle,
 	showCallBox = true,
 }) => {
 	const items = data;
+	const emailAddress = typeof siteConfig.email === "string" ? siteConfig.email : (siteConfig.email?.address || "office@alcalix.com");
 	return (
 		<section
 			className={`tj-faq-section section-gap  ${type === 3 || type === 4 ? "" : "tj-arrange-container-2"
@@ -100,7 +101,7 @@ const Faq2 = ({
 												</Link>
 											</h4>
 											<span className="call-icon">
-												<i className="tji-phone"></i>
+												<i className="tji-envelop"></i>
 											</span>
 											{contactLink ? (
 												<Link className="number" href={contactLink}>
@@ -109,7 +110,7 @@ const Faq2 = ({
 											) : (
 												<Link
 													className="number"
-													href={`tel:${siteConfig.phone.link}`}
+													href={`mailto:${emailAddress}`}
 												>
 													<span>{contactText}</span>
 												</Link>

@@ -14,7 +14,7 @@ const AboutCompanyLocation = () => {
 								<i className="tji-location-3"></i>Company Location
 							</span>
 							<h2 className="sec-title title-anim">
-								Corporate Headquarters
+								USA Office
 							</h2>
 						</div>
 					</div>
@@ -46,7 +46,7 @@ const AboutCompanyLocation = () => {
 									>
 										<Image
 											src="/images/locations/texas.png"
-											alt="Alcalix Systems Inc. Texas HQ"
+											alt="Alcalix Systems Inc. Texas Office"
 											fill
 											style={{ objectFit: "cover" }}
 										/>
@@ -68,21 +68,15 @@ const AboutCompanyLocation = () => {
 												marginBottom: "16px",
 											}}
 										>
-											Corporate Headquarters
+											United States Office
 										</span>
 										<h3 className="location-title mb-3" style={{ fontSize: "24px", fontWeight: "700" }}>
-											Southlake (HQ), Texas, USA
+											Southlake, Texas, USA
 										</h3>
 										<div className="location-info mb-4">
 											<p className="address mb-2" style={{ display: "flex", gap: "10px", alignItems: "flex-start", color: "var(--tj-color-text-body)" }}>
 												<i className="tji-location-3" style={{ color: "var(--tj-color-theme-primary)", marginTop: "4px" }}></i>
-												<span>180 State Street, Suite 225, Southlake, TX 76092, United States</span>
-											</p>
-											<p className="contact-link mb-2" style={{ display: "flex", gap: "10px", alignItems: "center" }}>
-												<i className="tji-phone" style={{ color: "var(--tj-color-theme-primary)" }}></i>
-												<Link href="tel:+12012017078" style={{ color: "var(--tj-color-text-body)", textDecoration: "none" }}>
-													+1 201.201.7078 (Mon – Fri, 8:00 AM – 6:00 PM CST)
-												</Link>
+												<span>180 State Street, Suite 225, Southlake, TX, 76092, USA</span>
 											</p>
 											<p className="contact-link mb-0" style={{ display: "flex", gap: "10px", alignItems: "center" }}>
 												<i className="tji-envelop" style={{ color: "var(--tj-color-theme-primary)" }}></i>
@@ -92,7 +86,7 @@ const AboutCompanyLocation = () => {
 											</p>
 										</div>
 										<div>
-											<ButtonPrimary text={"Contact Headquarters"} url={"/contact-us"} />
+											<ButtonPrimary text={"Contact Our Office"} url={"/contact-us"} />
 										</div>
 									</div>
 								</div>

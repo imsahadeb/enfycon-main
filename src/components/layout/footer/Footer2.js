@@ -37,12 +37,6 @@ const Footer2 = () => {
 									<h5 className="title">Contact Us</h5>
 									<p className="address mb-3">{footerData.contactInfo.address}</p>
 									<ul className="list-unstyled">
-										<li className="mb-2">
-											<a href={`tel:${footerData.contactInfo.phone}`}>
-												<i className="fa-solid fa-phone me-2"></i>
-												{footerData.contactInfo.phone}
-											</a>
-										</li>
 										<li className="mb-4">
 											<a href={`mailto:${footerData.contactInfo.email}`}>
 												<i className="fa-solid fa-envelope me-2"></i>

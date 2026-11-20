@@ -126,14 +126,6 @@ const Footer = () => {
 								<div className="footer-contact">
 									<ul>
 										<li>
-											<Link href={`tel:${siteConfig.phone.link}`}>
-												<span className="icon">
-													<i className="tji-phone-2"></i>
-												</span>
-												<span className="text">{siteConfig.phone.display}</span>
-											</Link>
-										</li>
-										<li>
 											<Link href={`mailto:${siteConfig.email}`}>
 												<span className="icon">
 													<i className="tji-envelop-2"></i>

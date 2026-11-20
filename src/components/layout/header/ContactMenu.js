@@ -51,12 +51,6 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 							<h5 className="hamburger-title">Contact Info</h5>
 							<div className="contact-info">
 								<div className="contact-item">
-									<span className="subtitle">Phone</span>
-									<Link className="contact-link" href={`tel:${siteConfig.phone.link}`}>
-										{siteConfig.phone.display}
-									</Link>
-								</div>
-								<div className="contact-item">
 									<span className="subtitle">Email</span>
 									<Link className="contact-link" href={`mailto:${siteConfig.email}`}>
 										{siteConfig.email}
