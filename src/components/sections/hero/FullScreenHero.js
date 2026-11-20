@@ -74,7 +74,6 @@ const FullScreenHero = ({ title, text, breadcrums = [], image, id, variant, imag
 						</div>
 					</aside>
 				)}
-				{isSplit && <div className="tj-service-detail-hero__split-rule" aria-hidden="true" />}
 			</section>
 		);
 	}

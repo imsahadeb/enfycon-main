@@ -332,8 +332,9 @@ START: Breadcrumb CSS
 
 			&::before {
 				background: linear-gradient(90deg,
-					color-mix(in srgb, var(--tj-color-theme-dark) 42%, transparent) 0%,
-					transparent 48%),
+					var(--tj-color-theme-dark) 0%,
+					color-mix(in srgb, var(--tj-color-theme-dark) 76%, transparent) 14%,
+					transparent 58%),
 					linear-gradient(0deg, color-mix(in srgb, var(--tj-color-theme-dark) 25%, transparent), transparent 52%);
 			}
 
@@ -341,15 +342,6 @@ START: Breadcrumb CSS
 		}
 
 		.tj-service-detail-hero__content { width: 50%; }
-
-		.tj-service-detail-hero__split-rule {
-			position: absolute;
-			z-index: 2;
-			inset: 0;
-			clip-path: polygon(57.76% 0, 57.88% 0, 52.12% 100%, 52% 100%);
-			background: var(--tj-color-theme-primary);
-			box-shadow: 0 0 18px color-mix(in srgb, var(--tj-color-theme-primary) 30%, transparent);
-		}
 	}
 
 	&.service-rail {
@@ -493,7 +485,6 @@ START: Breadcrumb CSS
 			}
 			.tj-service-detail-hero__container { padding-block: 128px calc(var(--tj-service-hero-band-height) + 48px); }
 			.tj-service-detail-hero__content { width: 100%; padding: 0; }
-			.tj-service-detail-hero__split-rule { display: none; }
 		}
 		&.service-rail {
 			.tj-service-detail-hero__container--rail { grid-template-columns: 56% 44%; padding-block: 145px 72px; }
@@ -550,7 +541,6 @@ START: Breadcrumb CSS
 				&::before { background: linear-gradient(180deg, color-mix(in srgb, var(--tj-color-theme-dark) 5%, transparent), color-mix(in srgb, var(--tj-color-theme-dark) 48%, transparent)); }
 			}
 			.tj-service-detail-hero__content { width: 100%; }
-			.tj-service-detail-hero__split-rule { display: none; }
 		}
 
 		&.service-rail {
