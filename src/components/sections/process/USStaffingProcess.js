@@ -33,16 +33,27 @@ const staffingSteps = [
 	},
 ];
 
-const USStaffingProcess = ({ id = "us-staffing-process" }) => (
-	<section className="us-staffing-process section-gap" aria-labelledby={`${id}-title`}>
+const homeStaffingSteps = [
+	{ title: "Define the role", description: "Share your hiring needs, role requirements, and preferred hiring model." },
+	{ title: "Source talent", description: "We find and screen professionals against the experience you need." },
+	{ title: "Meet candidates", description: "Review relevant candidates and coordinate the next steps." },
+	{ title: "Start strong", description: "Welcome your selected hire with clear start planning." },
+];
+
+
+const USStaffingProcess = ({ id = "us-staffing-process", compact = false }) => {
+	const steps = compact ? homeStaffingSteps : staffingSteps;
+	return (
+	<section className={`us-staffing-process section-gap ${compact ? "us-staffing-process--compact" : ""}`} aria-labelledby={`${id}-title`}>
 		<div className="container">
 			<div className="us-staffing-process__heading">
 				<span className="us-staffing-process__eyebrow">Getting started</span>
-				<h2 id={`${id}-title`}>From first conversation to first day.</h2>
-				<p>A clear U.S. staffing process for IT and non-IT roles.</p>
+				<h2 id={`${id}-title`}>{compact ? "A clear path from role to hire." : "From first conversation to first day."}</h2>
+				<p>{compact ? "Four straightforward steps for U.S. IT, non-IT, and skilled workforce hiring." : "A clear U.S. staffing process for IT and non-IT roles."}</p>
 			</div>
 
 			<div className="us-staffing-process__route">
+				{!compact && <>
 				<svg className="us-staffing-process__track us-staffing-process__track--desktop" viewBox="0 0 1000 440" preserveAspectRatio="none" aria-hidden="true">
 					<defs>
 						<marker id={`${id}-arrow`} markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
@@ -75,8 +86,9 @@ const USStaffingProcess = ({ id = "us-staffing-process" }) => (
 					<path className="us-staffing-process__direction" d="M45 415 V360" markerEnd={`url(#${id}-mobile-arrow)`} />
 					<path className="us-staffing-process__direction" d="M45 205 V150" markerEnd={`url(#${id}-mobile-arrow)`} />
 				</svg>
-				<ol className="us-staffing-process__steps">
-					{staffingSteps.map((step, index) => (
+					</>}
+				<ol className={`us-staffing-process__steps ${compact ? "us-staffing-process__steps--compact" : ""}`}>
+					{steps.map((step, index) => (
 						<li className="us-staffing-process__step" key={step.title}>
 							<span className="us-staffing-process__number">{String(index + 1).padStart(2, "0")}</span>
 							<div className="us-staffing-process__copy">
@@ -88,9 +100,10 @@ const USStaffingProcess = ({ id = "us-staffing-process" }) => (
 				</ol>
 			</div>
 
-			<p className="us-staffing-process__scope">We help U.S. teams find the people they need.</p>
+			{!compact && <p className="us-staffing-process__scope">We help U.S. teams find the people they need.</p>}
 		</div>
 	</section>
 );
+};
 
 export default USStaffingProcess;

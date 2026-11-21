@@ -9,7 +9,7 @@ export const siteConfig = {
     // Company Information
     company: {
         name: "Alcalix Systems Inc.",
-        tagline: "AI-Driven Digital Transformation",
+        tagline: "U.S. Staffing Solutions",
     },
 
     // Social Media & Contact

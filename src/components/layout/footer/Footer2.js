@@ -1,17 +1,11 @@
 "use client";
 import Link from "next/link";
-import { industriesData } from "@/data/industriesData";
 import { footerData } from "@/data/footerData";
 import { usePathname } from "next/navigation";
-import getNavItems from "@/libs/getNavItems";
 import siteConfig from "@/config/siteConfig";
 
 const Footer2 = () => {
 	const pathname = usePathname();
-	const navItems = getNavItems();
-	const servicesNav = navItems.find((item) => item.id === 3);
-	const industriesNav = navItems.find((item) => item.id === 4);
-
 	// Helper to determine if a link is active
 	const isActive = (path) => pathname === path;
 
@@ -20,9 +14,9 @@ const Footer2 = () => {
 			<div className="container">
 				{/* Main Footer Area */}
 				<div className="footer-main-area">
-					<div className="row justify-content-between">
-						{/* Col 1: Contact & Info (Left Side) */}
-						<div className="col-xl-4 col-lg-5 col-md-6">
+					<div className="row g-4 justify-content-between">
+						{/* Brand */}
+						<div className="col-xl-4 col-lg-4 col-md-12">
 							<div className="footer-widget footer-col-1">
 								<div className="logo-area mb-4">
 									<Link href="/">
@@ -33,56 +27,23 @@ const Footer2 = () => {
 									{footerData.contactInfo.description}
 								</p>
 
-								<div className="footer-contact-info">
-									<h5 className="title">Contact Us</h5>
-									<p className="address mb-3">{footerData.contactInfo.address}</p>
-									<ul className="list-unstyled">
-										<li className="mb-4">
-											<a href={`mailto:${footerData.contactInfo.email}`}>
-												<i className="fa-solid fa-envelope me-2"></i>
-												{footerData.contactInfo.email}
-											</a>
-										</li>
-									</ul>
-									<div className="social-icons">
-										{footerData.socialLinks.map((social, index) => (
-											<Link key={index} href={social.link} target="_blank" className="mx-2 social-icon-link">
-												<i className={social.icon}></i>
-											</Link>
-										))}
-									</div>
-								</div>
-
-
-
-							</div>
-						</div>
-
-						{/* Col 2: Industries */}
-						<div className="col-xl-auto col-lg-auto col-md-6">
-							<div className="footer-widget widget-nav-menu">
-								<h5 className="title">Industries</h5>
-								<ul>
-									{industriesNav?.submenu?.map((industry, index) => (
-										<li key={index}>
-											<Link
-												href={industry.path || "/"}
-												className={isActive(industry.path) ? "active" : ""}
-											>
-												{industry.name}
-											</Link>
-										</li>
+								<div className="social-icons">
+									{footerData.socialLinks.map((social, index) => (
+										<Link key={index} href={social.link} target="_blank" rel="noreferrer" aria-label={social.icon.replace("fa-brands fa-", "")} className="mx-2 social-icon-link">
+											<i className={social.icon}></i>
+										</Link>
 									))}
-								</ul>
+								</div>
 							</div>
 						</div>
-						{/* Col 3: Services */}
-						<div className="col-xl-auto col-lg-auto col-md-6">
+
+						{/* Staffing Services */}
+						<div className="col-xl-3 col-lg-3 col-md-6">
 							<div className="footer-widget widget-nav-menu">
-								<h5 className="title">Services</h5>
+								<h5 className="title">Staffing Services</h5>
 								<ul>
-									{footerData.services.map((service, index) => (
-										<li key={index}>
+									{footerData.services.map((service) => (
+										<li key={service.link}>
 											<Link
 												href={service.link}
 												className={isActive(service.link) ? "active" : ""}
@@ -92,6 +53,35 @@ const Footer2 = () => {
 										</li>
 									))}
 								</ul>
+							</div>
+						</div>
+						{/* Company */}
+						<div className="col-xl-2 col-lg-2 col-md-6">
+							<div className="footer-widget widget-nav-menu">
+								<h5 className="title">Company</h5>
+								<ul>
+									{footerData.company.map((item) => (
+										<li key={item.link}>
+											<Link
+												href={item.link}
+												className={isActive(item.link) ? "active" : ""}
+											>
+												{item.label}
+											</Link>
+										</li>
+									))}
+								</ul>
+							</div>
+						</div>
+						{/* Contact */}
+						<div className="col-xl-3 col-lg-3 col-md-12">
+							<div className="footer-widget">
+								<h5 className="title">Contact</h5>
+								<p className="address mb-3">{footerData.contactInfo.address}</p>
+								<a href={`mailto:${footerData.contactInfo.email}`}>
+									<i className="fa-solid fa-envelope me-2" aria-hidden="true"></i>
+									{footerData.contactInfo.email}
+								</a>
 							</div>
 						</div>
 					</div>
@@ -104,15 +94,8 @@ const Footer2 = () => {
 							<div className="copyright-content-area d-flex flex-wrap justify-content-between align-items-center">
 								<div className="copyright-text">
 									<p className="mb-0">
-										&copy; {new Date().getFullYear()} <Link href="#" target="_blank"> Alcalix Systems Inc.</Link>. All Rights Reserved.
+										&copy; {new Date().getFullYear()} Alcalix Systems Inc. All Rights Reserved.
 									</p>
-								</div>
-								<div className="social-icons">
-									{footerData.socialLinks.map((social, index) => (
-										<Link key={index} href={social.link} target="_blank" className="mx-2 social-icon-link">
-											<i className={social.icon}></i>
-										</Link>
-									))}
 								</div>
 								<div className="copyright-menu">
 									<ul className="d-flex list-unstyled m-0 gap-3 align-items-center">

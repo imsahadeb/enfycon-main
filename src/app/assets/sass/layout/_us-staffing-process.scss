@@ -201,3 +201,79 @@
 		&, & * { scroll-behavior: auto; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 	}
 }
+
+.us-staffing-process--compact {
+	padding-block: clamp(56px, 7vw, 84px);
+	background: #f4f6f8;
+	border-block: 1px solid #e5e9ed;
+
+	.us-staffing-process__heading { margin-bottom: 34px; }
+	.us-staffing-process__route { height: auto; max-width: none; }
+	.us-staffing-process__steps--compact {
+		grid-template-columns: repeat(4, minmax(0, 1fr));
+		grid-template-rows: auto;
+		gap: 0;
+		height: auto;
+		padding: 0;
+		&::before { position: absolute; top: 21px; right: 12.5%; left: 12.5%; height: 1px; background: #c9d1d9; content: ""; }
+	}
+
+	.us-staffing-process__step,
+	.us-staffing-process__step:nth-child(n + 5),
+	.us-staffing-process__step:nth-child(-n + 4) {
+		grid-column: auto;
+		grid-row: auto;
+		padding: 0 18px;
+		text-align: center;
+	}
+
+	.us-staffing-process__number,
+	.us-staffing-process__step:nth-child(n + 5) .us-staffing-process__number {
+		width: 44px;
+		height: 44px;
+		margin: 0 auto 16px;
+		transform: none;
+		border: 0;
+		background: var(--tj-color-theme-primary);
+		color: #fff;
+	}
+
+	.us-staffing-process__copy,
+	.us-staffing-process__step:nth-child(n + 5) .us-staffing-process__copy {
+		max-width: 260px;
+		margin-inline: auto;
+		padding: 0;
+	}
+
+	.us-staffing-process__step h3 { margin-bottom: 7px; font-size: 18px; }
+	.us-staffing-process__step p { font-size: 14px; }
+
+	@media (max-width: 767px) {
+		padding-block: 54px;
+		.us-staffing-process__heading { margin-bottom: 26px; }
+		.us-staffing-process__steps--compact {
+			grid-template-columns: minmax(0, 1fr);
+			gap: 0;
+			padding-inline-start: 2px;
+			&::before { top: 20px; bottom: 20px; left: 22px; width: 1px; height: auto; }
+		}
+		.us-staffing-process__step,
+		.us-staffing-process__step:nth-child(n + 5),
+		.us-staffing-process__step:nth-child(-n + 4) {
+			display: grid;
+			grid-template-columns: 44px minmax(0, 1fr);
+			align-items: start;
+			gap: 0 16px;
+			padding: 0 0 24px;
+			text-align: left;
+		}
+		.us-staffing-process__number,
+		.us-staffing-process__step:nth-child(n + 5) .us-staffing-process__number {
+			grid-row: span 2;
+			margin: 0;
+		}
+		.us-staffing-process__copy,
+		.us-staffing-process__step:nth-child(n + 5) .us-staffing-process__copy { max-width: none; margin: 0; }
+		.us-staffing-process__step h3 { font-size: 17px; }
+	}
+}

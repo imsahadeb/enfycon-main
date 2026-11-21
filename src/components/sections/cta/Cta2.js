@@ -1,6 +1,6 @@
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 
-const Cta2 = () => {
+const Cta2 = ({ title = "Reach Out To Our Support Team?", buttonText = "Contact Us" }) => {
 	return (
 		<section className="tj-cta-section h7-cta section-gap-x">
 			<div className="container-fluid">
@@ -11,15 +11,15 @@ const Cta2 = () => {
 								<div className="col-12">
 									<div className="cta-area h7-cta-inner">
 										<div className="cta-content">
-											<h2 className="title text-anim">
-												Reach Out To Our Support Team?
+											<h2 className="title">
+												{title}
 											</h2>
 											<div
 												className="cta-btn wow fadeInUp"
 												data-wow-delay=".6s"
 											>
 												<ButtonPrimary
-													text={"Contact Us"}
+													text={buttonText}
 													url={"/contact-us"}
 													className={"tj-primary-btn-lg"}
 												/>

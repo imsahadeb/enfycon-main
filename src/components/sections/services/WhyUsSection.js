@@ -2,7 +2,7 @@
 
 import React from "react";
 
-const WhyUsSection = ({ items = [], description }) => {
+const WhyUsSection = ({ items = [], description, title = "Why us", className = "" }) => {
     if (!items.length) return null;
 
     const renderTitle = (title) => {
@@ -26,12 +26,12 @@ const WhyUsSection = ({ items = [], description }) => {
     };
 
     return (
-        <section className="tj-why-us-section section-gap">
+        <section className={`tj-why-us-section section-gap ${className}`}>
             <div className="container">
                 <div className="row">
                     <div className="col-12">
                         <div className="sec-heading">
-                            <h2 className="sec-title">Why us</h2>
+                            <h2 className="sec-title">{title}</h2>
                             {description && <p className="why-us-intro">{description}</p>}
                         </div>
                     </div>

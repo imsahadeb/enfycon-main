@@ -5,27 +5,31 @@ import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 const services = [
 	{
 		id: "it-professional-staffing",
-		title: "US Staffing Solutions",
+		title: "U.S. IT Staffing",
 		icon: "fa-light fa-users",
-		desc: "US-based recruitment for IT and non-IT roles, plus dedicated engineering pods matched to your team and hiring needs.",
+		link: "/services/us-it-staffing",
+		desc: "Recruit software, cloud, data, cybersecurity, infrastructure, and IT support professionals for teams across the United States.",
 	},
 	{
-		id: "ai-allied-services",
-		title: "AI & Allied Services",
-		icon: "fa-light fa-microchip",
-		desc: "Agentic solution architecture, AI-first platforms, and predictive business automation integrated securely with enterprise data.",
+		id: "us-non-it-staffing",
+		title: "U.S. Non-IT Staffing",
+		icon: "fa-light fa-briefcase",
+		link: "/services/us-non-it-staffing",
+		desc: "Find administrative, HR, accounting, finance, customer support, operations, and skilled workforce talent.",
 	},
 	{
-		id: "data-analytics",
-		title: "Data & Analytics",
-		icon: "fa-light fa-chart-line",
-		desc: "Modern cloud data warehousing, ETL pipeline orchestration, predictive modeling, and executive business intelligence dashboards.",
+		id: "contract-temporary-staffing",
+		title: "Contract & Temporary Staffing",
+		icon: "fa-light fa-calendar",
+		link: "/services/contract-temporary-staffing",
+		desc: "Add short-term, project-based, seasonal, or contract-to-hire talent as your workload and staffing needs change.",
 	},
 	{
-		id: "cybersecurity-services",
-		title: "Cybersecurity Services",
-		icon: "fa-light fa-shield-halved",
-		desc: "Security risk assessments, GRC consulting, regulatory adherence, and operational infrastructure hardening against emerging threats.",
+		id: "direct-hire-permanent-placement",
+		title: "Direct Hire & Permanent Placement",
+		icon: "fa-light fa-user-check",
+		link: "/services/direct-hire-permanent-placement",
+		desc: "Recruit full-time professionals for leadership, specialized, and hard-to-fill roles across technology and business teams.",
 	},
 ];
 
@@ -37,10 +41,10 @@ const AboutServicesProvide = () => {
 					<div className="col-lg-8 text-center">
 						<div className="sec-heading style-4">
 							<span className="sub-title wow fadeInUp" data-wow-delay=".2s">
-								<i className="tji-box"></i>What Services We Provide
+								<i className="tji-box"></i>Staffing Services
 							</span>
 							<h2 className="sec-title title-anim">
-								Comprehensive Enterprise Capability Portfolio
+								Our U.S. staffing services
 							</h2>
 						</div>
 					</div>
@@ -67,7 +71,7 @@ const AboutServicesProvide = () => {
 								</div>
 								<div className="service-content" style={{ flexGrow: 1, display: "flex", flexDirection: "column" }}>
 									<h4 className="title" style={{ fontSize: "21px", fontWeight: "700", marginBottom: "14px" }}>
-										<Link href={`/services/${service.id}`}>{service.title}</Link>
+										<Link href={service.link}>{service.title}</Link>
 									</h4>
 									<p className="desc" style={{ fontSize: "15px", lineHeight: "1.65", color: "var(--tj-color-text-body)", marginBottom: "20px", flexGrow: 1 }}>
 										{service.desc}
@@ -75,7 +79,7 @@ const AboutServicesProvide = () => {
 									<div>
 										<ButtonPrimary
 											text={"Learn More"}
-											url={`/services/${service.id}`}
+											url={service.link}
 											isTextBtn={true}
 										/>
 									</div>

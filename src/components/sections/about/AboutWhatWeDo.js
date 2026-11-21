@@ -3,21 +3,21 @@ import React from "react";
 const pillars = [
 	{
 		id: 1,
-		title: "U.S. IT & Non-IT Staffing",
-		icon: "fa-light fa-laptop-code",
-		desc: "Source, screen, and place qualified IT and non-IT talent for organizations hiring across the United States.",
+		title: "Understand the role",
+		icon: "fa-light fa-clipboard-list-check",
+		desc: "We align on responsibilities, required experience, location, schedule, and the hiring timeline before a search begins.",
 	},
 	{
 		id: 2,
-		title: "Enterprise AI Solutions",
-		icon: "fa-light fa-brain",
-		desc: "Design and integrate autonomous AI agents, automated decision pipelines, and secure enterprise integration built for real-world operational efficiency and measurable impact.",
+		title: "Find relevant candidates",
+		icon: "fa-light fa-users",
+		desc: "We source and screen people against the role criteria, so your team can review candidates with relevant skills and experience.",
 	},
 	{
 		id: 3,
-		title: "Skilled Industrial Workforce",
-		icon: "fa-light fa-industry",
-		desc: "Supply verified operators, technicians, and floor teams across manufacturing, warehousing, construction, and nationwide logistics sectors on demand.",
+		title: "Support your hiring process",
+		icon: "fa-light fa-handshake",
+		desc: "We coordinate candidate communication and interview steps for contract, temporary, contract-to-hire, and permanent searches.",
 	},
 ];
 
@@ -32,7 +32,7 @@ const AboutWhatWeDo = () => {
 								<i className="tji-box"></i>What We Do
 							</span>
 							<h2 className="sec-title title-anim">
-								Three Core Pillars Powering Modern Enterprise Operations
+								People-first recruiting for U.S. teams
 							</h2>
 						</div>
 					</div>

@@ -12,9 +12,9 @@ import { constructMetadata } from "@/libs/seo";
 import siteConfig from "@/config/siteConfig";
 
 export const metadata = constructMetadata({
-	title: `About Us | ${siteConfig.company.name} & Enterprise IT & AI Solutions`,
-	description: `Learn about ${siteConfig.company.name}. Enterprise IT staffing, industrial workforce solutions, and intelligent AI systems located in ${siteConfig.address.city}, ${siteConfig.address.stateFull}.`,
-	image: "/images/bg/service-banner.jpg",
+	title: `About Us | ${siteConfig.company.name} U.S. Staffing`,
+	description: `Learn about ${siteConfig.company.name}, a U.S. staffing partner for IT, non-IT, contract, temporary, and permanent hiring in ${siteConfig.address.city}, ${siteConfig.address.stateFull}.`,
+	image: "/images/hero/it-stuffing.jpg",
 });
 
 export default function About() {
@@ -28,11 +28,11 @@ export default function About() {
 						<FullScreenHero
 							title={`About ${siteConfig.company.name}`}
 							text={[
-								"Empowering modern enterprises through scalable IT talent, skilled industrial workforce solutions, and intelligent technology.",
-								`Located in ${siteConfig.address.city}, ${siteConfig.address.stateFull}, we partner with clients across the United States to deliver speed, precision, and dependable execution.`,
+								"We help U.S. employers find the people they need across technology, business, and operations roles.",
+								`Based in ${siteConfig.address.city}, ${siteConfig.address.stateFull}, we support contract, temporary, contract-to-hire, and permanent hiring across the United States.`,
 							]}
 							breadcrums={[{ name: "About Us", path: "/about" }]}
-							image={"/images/bg/service-banner.jpg"}
+							image={"/images/hero/it-stuffing.jpg"}
 							id="about-overview"
 						/>
 						<AboutWhoWeAre />

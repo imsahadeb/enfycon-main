@@ -17,13 +17,6 @@ export const footerData = {
     company: [
         { label: "About Us", link: "/about" },
         { label: "Contact Us", link: "/contact-us" },
-
-        // { label: "History", link: "/history" }
-        // { label: "Awards & Recognitions", link: "#" },
-        // { label: "Philosophy", link: "#" },
-        // { label: "Quality", link: "#" },
-        // { label: "Code of Ethics", link: "#" },
-        // { label: "Social Responsibility", link: "#" },
     ],
   
     otherLinks: [
@@ -39,7 +32,7 @@ export const footerData = {
         // { label: "Media Kit", link: "#" },
     ],
     contactInfo: {
-        description: "Accelerating your digital future with AI-driven innovation and engineering excellence.",
+        description: "U.S. staffing for technology, business, and operations teams.",
         address: siteConfig.address.full,
         phone: siteConfig.phone.display,
         email: siteConfig.email,
