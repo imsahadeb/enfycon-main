@@ -1,7 +1,6 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useRef } from "react";
 import siteConfig from "@/config/siteConfig";
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
@@ -41,18 +40,11 @@ const ContactHeroHub = () => {
 							className="contact-request-trigger"
 							onClick={() => requestDialogRef.current?.showModal()}
 						/>
-						<Link className="hero-email-link" href={`mailto:${siteConfig.email}`}>
+						<a className="hero-email-link" href={`mailto:${siteConfig.email}`}>
 							<i className="fa-regular fa-envelope" aria-hidden="true" />
 							{siteConfig.email}
-						</Link>
+						</a>
 					</div>
-
-					<p className="hero-careers-note">
-						Looking for work?{" "}
-						<Link href="/careers" className="careers-link">
-							Browse open roles <span aria-hidden="true">→</span>
-						</Link>
-					</p>
 				</div>
 			</div>
 
@@ -75,6 +67,7 @@ const ContactHeroHub = () => {
 					</button>
 					<ContactFormCustom
 						variant="modal"
+						onSuccess={() => requestDialogRef.current?.close()}
 					/>
 				</div>
 			</dialog>

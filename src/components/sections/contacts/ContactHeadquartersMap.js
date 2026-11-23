@@ -40,12 +40,11 @@ const ContactHeadquartersMap = () => {
 			}
 		} catch (err) {
 			Swal.fire({
-				icon: "info",
-				title: "Inquiry Logged",
-				text: `Thank you! Your inquiry has been forwarded to our ${siteConfig.address.city} office.`,
+				icon: "error",
+				title: "Inquiry Not Sent",
+				text: err.message || `We could not send your inquiry. Please email ${siteConfig.email}.`,
 				confirmButtonColor: "var(--tj-color-theme-primary)",
 			});
-			setEmail("");
 		} finally {
 			setIsSubmitting(false);
 		}

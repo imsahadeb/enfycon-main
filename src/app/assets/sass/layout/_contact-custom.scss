@@ -616,24 +616,6 @@
         }
     }
 
-    .hero-careers-note {
-        color: #d1d9e7;
-        margin: 34px 0 0;
-        font-size: 14px;
-
-        .careers-link {
-            color: #ffffff;
-            font-weight: 700;
-            text-decoration: none;
-            margin-left: 6px;
-
-            &:hover,
-            &:focus-visible {
-                color: #ff8a99;
-            }
-        }
-    }
-
     @media (max-width: 991px) {
         min-height: 650px;
         padding: 150px 0 64px;

@@ -74,44 +74,6 @@ START: Theme Header CSS
 				transition: height 0.7s cubic-bezier(0.4, 0, 0.2, 1);
 			}
 
-			.header-search {
-				.search,
-				.search_close_btn {
-					width: 42px;
-					height: 42px;
-					font-size: 17px;
-					color: var(--tj-color-common-white);
-					background-color: rgba(255, 255, 255, 0.10);
-					border: 1px solid rgba(255, 255, 255, 0.18);
-					transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease, opacity 0.25s ease;
-
-					&:hover {
-						background-color: rgba(255, 255, 255, 0.18);
-						border-color: rgba(255, 255, 255, 0.30);
-					}
-
-					&:focus-visible {
-						outline: 2px solid var(--tj-color-theme-primary);
-						outline-offset: 2px;
-					}
-				}
-			}
-
-			.search_popup {
-				background-color: rgba(14, 14, 41, 0.88);
-				-webkit-backdrop-filter: blur(18px) saturate(150%);
-				backdrop-filter: blur(18px) saturate(150%);
-				border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-
-				.search-box {
-
-					input:not([type="submit"]):not([type="radio"]):not([type="checkbox"]):not([type="search"]),
-					input[type="text"] {
-						background-color: var(--tj-color-common-white);
-					}
-				}
-			}
-
 			&.section-gap-x {
 				margin-inline-start: 0;
 				margin-inline-end: 0;
@@ -674,82 +636,6 @@ START: Theme Header CSS
 
 		@media #{$lg} {
 			gap: 0 16px;
-		}
-	}
-}
-
-.header-search {
-	line-height: 1;
-	position: relative;
-
-	.search {
-		color: var(--tj-color-heading-primary);
-		font-size: 20px;
-		line-height: 1;
-		width: 48px;
-		height: 48px;
-		border-radius: 50%;
-		background-color: var(--tj-color-grey-1);
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-
-		i {
-			line-height: 1;
-			display: inline-flex;
-			transition: transform 0.3s;
-		}
-
-		@media #{$lg} {
-			font-size: 18px;
-			width: 44px;
-			height: 44px;
-		}
-
-		&:hover {
-			i {
-				animation: gelatine 0.6s;
-			}
-		}
-
-		&.search-hide {
-			opacity: 0;
-			visibility: hidden;
-			transform: scale(0.5);
-		}
-	}
-
-	.search_close_btn {
-		color: var(--tj-color-heading-primary);
-		font-size: 20px;
-		line-height: 1;
-		width: 48px;
-		height: 48px;
-		border-radius: 50%;
-		background-color: var(--tj-color-grey-1);
-		display: inline-flex;
-		align-items: center;
-		justify-content: center;
-		opacity: 0;
-		visibility: hidden;
-		position: absolute;
-		inset-inline-start: 0;
-		top: 0;
-
-		i {
-			line-height: 1;
-			display: inline-flex;
-		}
-
-		@media #{$lg} {
-			font-size: 18px;
-			width: 44px;
-			height: 44px;
-		}
-
-		&.close-show {
-			opacity: 1;
-			visibility: visible;
 		}
 	}
 }

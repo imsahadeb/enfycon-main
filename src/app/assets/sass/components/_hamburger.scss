@@ -258,12 +258,6 @@
 		margin-bottom: 0;
 	}
 }
-.hamburger-search-area {
-	margin-bottom: 45px;
-	@media #{$md, $sm, $xs} {
-		margin-bottom: 30px;
-	}
-}
 .hamburger-title {
 	color: var(--tj-color-common-white);
 	font-size: 22px;

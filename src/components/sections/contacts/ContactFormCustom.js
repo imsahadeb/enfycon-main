@@ -5,7 +5,7 @@ import "react-phone-input-2/lib/style.css";
 import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
 import Swal from "sweetalert2";
 
-const ContactFormCustom = ({ variant }) => {
+const ContactFormCustom = ({ variant, onSuccess }) => {
     const [phone, setPhone] = useState("");
     const [isSubmitting, setIsSubmitting] = useState(false);
     const isModal = variant === "modal";
@@ -36,14 +36,16 @@ const ContactFormCustom = ({ variant }) => {
             const result = await response.json();
 
             if (result.success) {
-                Swal.fire({
+                e.target.reset();
+                setPhone("");
+                onSuccess?.();
+
+                await Swal.fire({
                     icon: "success",
                     title: "Message Sent!",
                     text: result.message,
                     confirmButtonColor: "var(--tj-color-theme-primary)",
                 });
-                e.target.reset();
-                setPhone("");
             } else {
                 throw new Error(result.error || "Something went wrong");
             }

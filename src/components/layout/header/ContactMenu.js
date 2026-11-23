@@ -2,7 +2,6 @@
 import Link from "next/link";
 import siteConfig from "@/config/siteConfig";
 import { footerData } from "@/data/footerData";
-import Search from "@/components/Search/Search";
 
 const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 	const handleClick = () => {
@@ -40,12 +39,6 @@ const ContactMenu = ({ isContactOpen, setIsContactOpen }) => {
 								satisfaction & loyalty of our expansion recognized by industry
 								leaders.
 							</p>
-						</div>
-						<div className="hamburger-search-area">
-							<h5 className="hamburger-title">Search Now!</h5>
-							<div className="hamburger_search">
-								<Search active={isContactOpen} resultsPlacement="offcanvas-left" />
-							</div>
 						</div>
 						<div className="hamburger-infos">
 							<h5 className="hamburger-title">Contact Info</h5>

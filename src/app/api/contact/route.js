@@ -1,93 +1,39 @@
 import { NextResponse } from "next/server";
-import nodemailer from "nodemailer";
+import { sendContactEmails } from "@/libs/microsoftGraphMail";
+
+const isValidEmail = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
 export async function POST(request) {
-    try {
-        const { firstName, lastName, email, mobile, subject, message } = await request.json();
+	try {
+		const body = await request.json();
+		const firstName = String(body.firstName || "").trim();
+		const lastName = String(body.lastName || "").trim();
+		const email = String(body.email || "").trim();
+		const mobile = String(body.mobile || "").trim();
+		const subject = String(body.subject || "").trim();
+		const message = String(body.message || "").trim();
 
-        // Create a transporter using custom SMTP settings
-        const transporter = nodemailer.createTransport({
-            host: process.env.SMTP_HOST || "smtp.gmail.com",
-            port: parseInt(process.env.SMTP_PORT || "465"),
-            secure: process.env.SMTP_SECURE === "true", // true for 465, false for other ports
-            auth: {
-                user: process.env.EMAIL_USER || "imsahadeb@gmail.com",
-                pass: process.env.EMAIL_PASS,
-            },
-        });
+		if (!firstName || !email || !subject || !message || !isValidEmail(email)) {
+			return NextResponse.json({ success: false, error: "Please provide your name, a valid email, a subject, and a message." }, { status: 400 });
+		}
 
-        const adminMailOptions = {
-            from: `"Alcalix Contact" <${process.env.EMAIL_USER || "imsahadeb@gmail.com"}>`,
-            to: "imsahadeb@gmail.com",
-            subject: `New Contact Form Submission: ${subject}`,
-            text: `
-                Name: ${firstName} ${lastName}
-                Email: ${email}
-                Mobile: ${mobile}
-                Subject: ${subject}
-                Message: ${message}
-            `,
-            html: `
-                <h3>New Contact Form Submission</h3>
-                <p><strong>Name:</strong> ${firstName} ${lastName}</p>
-                <p><strong>Email:</strong> ${email}</p>
-                <p><strong>Mobile:</strong> ${mobile}</p>
-                <p><strong>Subject:</strong> ${subject}</p>
-                <p><strong>Message:</strong></p>
-                <p>${message}</p>
-            `,
-        };
+		await sendContactEmails({ firstName, lastName, email, mobile, subject, message });
 
-        const userMailOptions = {
-            from: `"Alcalix Support" <${process.env.EMAIL_USER || "imsahadeb@gmail.com"}>`,
-            to: email,
-            subject: `Confirmation: We received your message - ${subject}`,
-            text: `
-                Hi ${firstName},
-
-                Thank you for contacting Alcalix Systems Inc.! We have received your message regarding "${subject}".
-                Our team will review your request and get back to you shortly.
-
-                Best regards,
-                Alcalix Systems Inc. Team
-            `,
-            html: `
-                <div style="font-family: Arial, sans-serif; line-height: 1.6; color: #333;">
-                    <h2 style="color: #007bff;">Hello ${firstName},</h2>
-                    <p>Thank you for reaching out to <strong>Alcalix Systems Inc.</strong>!</p>
-                    <p>We have received your message regarding <strong>"${subject}"</strong> and our team is already looking into it.</p>
-                    <p>You can expect a response from us within the next 24-48 hours.</p>
-                    <hr style="border: none; border-top: 1px solid #eee; margin: 20px 0;" />
-                    <p style="font-size: 14px; color: #777;">
-                        Best regards,<br />
-                        <strong>Alcalix Systems Inc. Team</strong>
-                    </p>
-                </div>
-            `,
-        };
-
-        // For now, if EMAIL_PASS is not set, we'll just log and return success for demo
-        if (!process.env.EMAIL_PASS) {
-            console.log("\x1b[33m%s\x1b[0m", "--- Contact Form Demo Mode ---");
-            console.log("Data received:", { firstName, lastName, email, mobile, subject, message });
-            console.log("To enable real emails, please create a .env file with EMAIL_PASS=your_app_password");
-            console.log("\x1b[33m%s\x1b[0m", "------------------------------");
-
-            return NextResponse.json({
-                success: true,
-                message: "Form submitted (DEMO MODE). To receive real emails, please set your Google App Password in the .env file."
-            });
-        }
-
-        // Send both emails
-        await Promise.all([
-            transporter.sendMail(adminMailOptions),
-            transporter.sendMail(userMailOptions)
-        ]);
-
-        return NextResponse.json({ success: true, message: "Emails sent successfully!" });
-    } catch (error) {
-        console.error("Error sending email:", error);
-        return NextResponse.json({ success: false, error: "Failed to send email." }, { status: 500 });
-    }
+		return NextResponse.json({
+			success: true,
+			message: "Your request reached our staffing team. We’ll follow up using the contact details you provided.",
+		});
+	} catch (error) {
+		console.error("Contact email delivery failed:", error);
+		const isConfigurationError = error.message?.includes("not configured");
+		return NextResponse.json(
+			{
+				success: false,
+				error: isConfigurationError
+					? "Email service is not configured. Please contact us directly at connect@alcalix.com."
+					: "We could not send your message right now. Please try again or email connect@alcalix.com.",
+			},
+			{ status: isConfigurationError ? 503 : 502 },
+		);
+	}
 }
