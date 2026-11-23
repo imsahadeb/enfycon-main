@@ -1,12 +1,14 @@
 import Link from "next/link";
 
-const ButtonPrimary = ({ className, text, isTextBtn, url, type, iconName }) => {
+const ButtonPrimary = ({ className, text, isTextBtn, url, type, iconName, onClick, disabled }) => {
 	return (
 		<>
 			{type ? (
 				<button
 					type={type ? type : "submit"}
 					className={`tj-primary-btn ${className ? className : ""}`}
+					onClick={onClick}
+					disabled={disabled}
 				>
 					<span className="btn-text">
 						<span>{text}</span>

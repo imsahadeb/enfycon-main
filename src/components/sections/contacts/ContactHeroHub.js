@@ -1,128 +1,83 @@
 "use client";
-import Link from "next/link";
-import siteConfig from "@/config/siteConfig";
 
-const ContactHeroHub = ({ onSelectPath }) => {
-	const handlePathClick = (e, pathName) => {
-		if (onSelectPath) {
-			e.preventDefault();
-			onSelectPath(pathName);
-		}
-	};
+import Image from "next/image";
+import Link from "next/link";
+import { useRef } from "react";
+import siteConfig from "@/config/siteConfig";
+import ButtonPrimary from "@/components/shared/buttons/ButtonPrimary";
+import ContactFormCustom from "@/components/sections/contacts/ContactFormCustom";
+
+const ContactHeroHub = () => {
+	const requestDialogRef = useRef(null);
 
 	return (
 		<section className="alcalix-contact-hero">
-			<div className="container">
-				<div className="row align-items-center g-5">
-					{/* Left Column: Direct Introduction & Single Address */}
-					<div className="col-lg-6 col-xl-7">
-						<div className="hero-left-content">
-							<h1 className="hero-main-title">Contact us</h1>
-							<p className="hero-main-desc">
-								{siteConfig.company.name} is an enterprise talent, consulting, and AI systems company that delivers mission-critical business outcomes across the United States. Contact us to hire for a role, build a dedicated engineering team, own an outcome, or plan your AI roadmap. Reach us by email at {siteConfig.email} or at our USA office in {siteConfig.address.city}, {siteConfig.address.stateFull}.
-							</p>
+			<div className="contact-hero-photo" aria-hidden="true">
+				<Image
+					src="/images/us-staffing/contact-us.jpg"
+					alt=""
+					fill
+					priority
+					sizes="100vw"
+				/>
+			</div>
+			<div className="contact-hero-overlay" aria-hidden="true" />
 
-							<div className="hero-contact-anchors">
-								<div className="hero-anchor-item">
-									<span className="anchor-icon" aria-hidden="true">
-										<i className="fa-solid fa-envelope"></i>
-									</span>
-									<span>
-										Email us direct at{" "}
-										<Link href={`mailto:${siteConfig.email}`} className="anchor-link">
-											<strong>{siteConfig.email}</strong>
-										</Link>
-									</span>
-								</div>
-								<div className="hero-anchor-item">
-									<span className="anchor-icon" aria-hidden="true">
-										<i className="fa-solid fa-location-dot"></i>
-									</span>
-									<span>
-										USA Office:{" "}
-										<strong>{siteConfig.company.name}, {siteConfig.address.fullWithoutCountry}</strong>
-									</span>
-								</div>
-							</div>
-						</div>
+			<div className="container contact-hero-content">
+				<div className="hero-left-content">
+					<p className="hero-eyebrow">U.S. Staffing Solutions</p>
+					<h1 className="hero-main-title">
+						The people your team needs, <span>within reach.</span>
+					</h1>
+					<p className="hero-main-desc">
+						Tell us about the role you need to fill. We recruit technology, business,
+						operations, and skilled workforce talent across the United States.
+					</p>
+
+					<div className="hero-actions">
+						<ButtonPrimary
+							type="button"
+							text="Request talent"
+							className="contact-request-trigger"
+							onClick={() => requestDialogRef.current?.showModal()}
+						/>
+						<Link className="hero-email-link" href={`mailto:${siteConfig.email}`}>
+							<i className="fa-regular fa-envelope" aria-hidden="true" />
+							{siteConfig.email}
+						</Link>
 					</div>
 
-					{/* Right Column: 3 Interactive Action Path Cards */}
-					<div className="col-lg-6 col-xl-5">
-						<div className="hero-path-cards-wrapper">
-							<div className="path-action-card">
-								<div className="path-card-info">
-									<div className="path-card-icon" aria-hidden="true">
-										<i className="fa-solid fa-user-check"></i>
-									</div>
-									<div className="path-card-text">
-										<h3 className="path-title">Hire talent</h3>
-										<p className="path-desc">
-											Contract, contract-to-hire, direct hire, or a dedicated technical team.
-										</p>
-									</div>
-								</div>
-								<a
-									href="#hq"
-									onClick={(e) => handlePathClick(e, "Hire Talent")}
-									className="path-cta-btn"
-								>
-									Get started
-								</a>
-							</div>
-
-							<div className="path-action-card">
-								<div className="path-card-info">
-									<div className="path-card-icon" aria-hidden="true">
-										<i className="fa-solid fa-laptop-code"></i>
-									</div>
-									<div className="path-card-text">
-										<h3 className="path-title">Build a solution</h3>
-										<p className="path-desc">
-											Applications, cloud, data, and modern engineering, built by our consulting squads.
-										</p>
-									</div>
-								</div>
-								<a
-									href="#hq"
-									onClick={(e) => handlePathClick(e, "Build a Solution")}
-									className="path-cta-btn"
-								>
-									Get started
-								</a>
-							</div>
-
-							<div className="path-action-card">
-								<div className="path-card-info">
-									<div className="path-card-icon" aria-hidden="true">
-										<i className="fa-solid fa-microchip"></i>
-									</div>
-									<div className="path-card-text">
-										<h3 className="path-title">Put AI to work</h3>
-										<p className="path-desc">
-											Specialized AI talent, dedicated AI pods, or production agentic platforms.
-										</p>
-									</div>
-								</div>
-								<a
-									href="#hq"
-									onClick={(e) => handlePathClick(e, "Put AI to Work")}
-									className="path-cta-btn"
-								>
-									Get started
-								</a>
-							</div>
-
-							<div className="hero-careers-note">
-								<span>Looking for a job?</span>
-								<Link href="/careers" className="careers-link">
-									Browse open roles ➔
-								</Link>
-							</div>
-						</div>
-					</div>
+					<p className="hero-careers-note">
+						Looking for work?{" "}
+						<Link href="/careers" className="careers-link">
+							Browse open roles <span aria-hidden="true">→</span>
+						</Link>
+					</p>
 				</div>
 			</div>
+
+			<dialog
+				ref={requestDialogRef}
+				className="contact-request-dialog"
+				aria-labelledby="contact-request-title"
+				onClick={(event) => {
+					if (event.target === event.currentTarget) event.currentTarget.close();
+				}}
+			>
+				<div className="contact-request-dialog__panel">
+					<button
+						type="button"
+						className="contact-request-dialog__close"
+						aria-label="Close request form"
+						onClick={() => requestDialogRef.current?.close()}
+					>
+						<span aria-hidden="true">×</span>
+					</button>
+					<ContactFormCustom
+						variant="modal"
+					/>
+				</div>
+			</dialog>
 		</section>
 	);
 };

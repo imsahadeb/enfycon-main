@@ -12,10 +12,10 @@ const AboutCompanyLocation = () => {
 					<div className="col-12 text-center">
 						<div className="sec-heading mb-5">
 							<span className="sub-title wow fadeInUp" data-wow-delay=".2s">
-								<i className="tji-location-3"></i>Company Location
+								<i className="tji-location-3"></i>Our office
 							</span>
 							<h2 className="sec-title title-anim">
-								USA Office
+								Our office
 							</h2>
 						</div>
 					</div>
@@ -47,7 +47,7 @@ const AboutCompanyLocation = () => {
 									>
 										<Image
 											src="/images/locations/texas.png"
-											alt="Alcalix Systems Inc. Texas Office"
+							alt="Alcalix Systems Inc. office"
 											fill
 											style={{ objectFit: "cover" }}
 										/>
@@ -69,7 +69,7 @@ const AboutCompanyLocation = () => {
 												marginBottom: "16px",
 											}}
 										>
-											United States Office
+											Office address
 										</span>
 										<h3 className="location-title mb-3" style={{ fontSize: "24px", fontWeight: "700" }}>
 											{siteConfig.address.cityState}
@@ -81,13 +81,14 @@ const AboutCompanyLocation = () => {
 											</p>
 											<p className="contact-link mb-0" style={{ display: "flex", gap: "10px", alignItems: "center" }}>
 												<i className="tji-envelop" style={{ color: "var(--tj-color-theme-primary)" }}></i>
+												<span>Email:</span>
 												<Link href={`mailto:${siteConfig.email}`} style={{ color: "var(--tj-color-text-body)", textDecoration: "none" }}>
 													{siteConfig.email}
 												</Link>
 											</p>
 										</div>
 										<div>
-											<ButtonPrimary text={"Contact Our Office"} url={"/contact-us"} />
+										<ButtonPrimary text={"Contact our office"} url={"/contact-us"} />
 										</div>
 									</div>
 								</div>

@@ -59,10 +59,10 @@ const ContactHeadquartersMap = () => {
 					<div className="col-lg-8 text-center">
 						<span className="section-eyebrow">OUR LOCATION</span>
 						<h2 className="section-main-title">
-							Where is our <span className="accent-text">USA office located?</span>
+							Where is <span className="accent-text">our office?</span>
 						</h2>
 						<p className="section-subtitle">
-							{siteConfig.company.name} is located in {siteConfig.address.city}, {siteConfig.address.stateFull}. Get directions to our {siteConfig.address.city} office or email our team directly.
+							Our office is in {siteConfig.address.city}, {siteConfig.address.stateFull}. Get directions or email our team.
 						</p>
 					</div>
 				</div>
@@ -77,7 +77,7 @@ const ContactHeadquartersMap = () => {
 									<i className="fa-solid fa-building"></i>
 								</div>
 								<div className="hq-block-text">
-									<h3 className="hq-block-title">USA Office</h3>
+									<h3 className="hq-block-title">Our office</h3>
 									<p className="hq-address">
 										<strong>{siteConfig.company.name}</strong><br />
 										{siteConfig.address.street}<br />
@@ -94,13 +94,13 @@ const ContactHeadquartersMap = () => {
 								</div>
 							</div>
 
-							{/* Direct Email (No Phone) */}
+							{/* Email contact */}
 							<div className="hq-office-block mt-4">
 								<div className="hq-block-icon" aria-hidden="true">
 									<i className="fa-solid fa-envelope"></i>
 								</div>
 								<div className="hq-block-text">
-									<h3 className="hq-block-title">Direct Email</h3>
+									<h3 className="hq-block-title">Email</h3>
 									<p className="hq-phone">
 										<Link href={`mailto:${siteConfig.email}`} className="phone-link">
 											{siteConfig.email}
@@ -158,7 +158,7 @@ const ContactHeadquartersMap = () => {
 							</div>
 							<div className="map-iframe-container">
 								<iframe
-									title={`${siteConfig.company.name} USA Office ${siteConfig.address.city} ${siteConfig.address.stateFull}`}
+									title={`${siteConfig.company.name} office location in ${siteConfig.address.city}, ${siteConfig.address.stateFull}`}
 									src={siteConfig.address.mapEmbedUrl}
 									width="100%"
 									height="100%"
