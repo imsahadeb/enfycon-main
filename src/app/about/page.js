@@ -14,7 +14,7 @@ import siteConfig from "@/config/siteConfig";
 export const metadata = constructMetadata({
 	title: `About Us | ${siteConfig.company.name} U.S. Staffing`,
 	description: `Learn about ${siteConfig.company.name}, a U.S. staffing partner for IT, non-IT, contract, temporary, and permanent hiring in ${siteConfig.address.city}, ${siteConfig.address.stateFull}.`,
-	image: "/images/hero/it-stuffing.jpg",
+	image: "/images/us-staffing/it-staffing.jpg",
 });
 
 export default function About() {
@@ -32,7 +32,7 @@ export default function About() {
 								`Based in ${siteConfig.address.city}, ${siteConfig.address.stateFull}, we support contract, temporary, contract-to-hire, and permanent hiring across the United States.`,
 							]}
 							breadcrums={[{ name: "About Us", path: "/about" }]}
-							image={"/images/hero/it-stuffing.jpg"}
+							image={"/images/us-staffing/it-staffing.jpg"}
 							id="about-overview"
 						/>
 						<AboutWhoWeAre />

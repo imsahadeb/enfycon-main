@@ -14,8 +14,8 @@ const AboutWhoWeAre = ({ homepage = false }) => {
 						>
 							<div className={`about-img overflow-hidden${homepage ? " homepage-who-we-are__image-frame" : ""}`}>
 								<Image
-									src={homepage ? "/images/staffing/us-it-staffing.webp" : "/images/staffing/workforce.webp"}
-									alt="Staffing professionals meeting with an employer to discuss hiring needs"
+									src={homepage ? "/images/us-staffing/it-proffessional.jpg" : "/images/us-staffing/non-it.jpg"}
+									alt={homepage ? "Technology professionals working together at a computer" : "Skilled workers coordinating at an industrial worksite"}
 									{...(homepage
 										? { fill: true, sizes: "(max-width: 991px) 100vw, 50vw", style: { objectFit: "cover", objectPosition: "center 35%" } }
 										: { width: 591, height: 639, style: { width: "100%", height: "auto", borderRadius: "12px" } })}

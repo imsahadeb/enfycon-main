@@ -58,6 +58,8 @@ const USStaffingCategoryPage = ({ category }) => (
       desc={category.faqIntro}
       rightTitle="Common questions"
       buttonText="Talk to a specialist"
+      imageSrc={category.faqImage}
+      imageAlt={`${category.title} staffing team`}
     />
   </>
 );

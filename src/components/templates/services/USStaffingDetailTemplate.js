@@ -69,6 +69,8 @@ const USStaffingDetailTemplate = ({ category, service }) => (
       desc={service.faqIntro}
       rightTitle="Common questions"
       buttonText="Talk to a specialist"
+      imageSrc={service.faqImage}
+      imageAlt={`${service.title} staffing team`}
     />
   </>
 );

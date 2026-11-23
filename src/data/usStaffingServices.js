@@ -1,3 +1,14 @@
+const US_STAFFING_PHOTOS = [
+  "/images/us-staffing/it-staffing.jpg",
+  "/images/us-staffing/it-proffessional.jpg",
+  "/images/us-staffing/non-it.jpg",
+  "/images/us-staffing/blue-coller.jpg",
+  "/images/us-staffing/blue-coller-2.jpg",
+];
+
+const getStaffingFaqImage = (...excludedImages) =>
+  US_STAFFING_PHOTOS.find((image) => !excludedImages.includes(image)) || "/images/us-staffing/about-us.jpg";
+
 const buildService = (id, title, desc, focus, content) => ({
   id,
   title,
@@ -10,6 +21,7 @@ const buildService = (id, title, desc, focus, content) => ({
   overviewImageAlt: content.overviewImageAlt,
   img4: content.heroImage || content.overviewImage,
   imageAlt: content.heroImageAlt || content.overviewImageAlt,
+  faqImage: content.faqImage || getStaffingFaqImage(content.heroImage || content.overviewImage, content.overviewImage),
   focus,
   roleDetails: content.roleDetails,
   approachTitle: content.approachTitle || "A focused hiring approach",
@@ -65,10 +77,10 @@ const rawUSStaffingCategories = [
     metaTitle: "U.S. IT Staffing | Alcalix",
     metaDescription: "Find technology professionals for contract, contract-to-hire, and permanent roles across the United States.",
     desc: "Connect with technology professionals for the roles that keep your teams moving—from software engineering and cloud infrastructure to data, cybersecurity, and IT support.",
-    image: "/images/service/technology-talent-hero.webp",
+    image: "/images/us-staffing/it-staffing.jpg",
     overviewTitle: "Technology talent for the work ahead.",
     overview: "Technology hiring needs vary by team, platform, and delivery stage. We work with U.S. employers to define the experience a role requires and connect them with professionals across software, infrastructure, data, security, and user support.\n\nWhether you are adding to an established team or addressing a specific skills gap, our recruiting conversations start with the responsibilities, location, and working arrangement that matter to your organization.",
-    overviewImage: "/images/service/offshore-dedicated-teams.png",
+    overviewImage: "/images/us-staffing/it-proffessional.jpg",
     overviewImageAlt: "Technology professionals collaborating around a shared project",
     approachTitle: "A clear process for technology hiring.",
     approachDesc: "We keep the search grounded in the work your team needs done and the skills candidates bring.",
@@ -82,8 +94,8 @@ const rawUSStaffingCategories = [
       buildService("software-application-development", "Software & Application Development", "Recruit software engineers and application developers to build, improve, and maintain the systems your business relies on.", ["Software engineers", "Frontend and backend developers", "Mobile application developers", "QA and test engineers"], {
         overviewTitle: "Build the software team your roadmap needs.",
         overview: "Software initiatives rely on people who can work across product requirements, architecture, implementation, and quality. We help hiring teams define the experience needed for their environment, from a focused skill set to a broader engineering role.\n\nWhether you are developing a new application, modernizing an existing platform, or expanding delivery capacity, we focus candidate conversations on the tools, collaboration style, and responsibilities that are important to your team.",
-        overviewImage: "/images/hero/it-stuffing.jpg", overviewImageAlt: "Software professionals collaborating in a technology workplace",
-        heroImage: "/images/service/technology-talent-hero.webp", heroImageAlt: "Software engineering professional in a modern workplace",
+        overviewImage: "/images/us-staffing/it-proffessional.jpg", overviewImageAlt: "Technology professionals collaborating in a U.S. workplace",
+        heroImage: "/images/us-staffing/it-staffing.jpg", heroImageAlt: "IT professional working at a computer",
         roleDetails: ["Build and maintain web applications and services.", "Develop accessible, responsive user interfaces.", "Create mobile experiences across platforms.", "Test application quality and support reliable releases."],
         approachDesc: "We clarify the role context before introducing candidates, so your team can assess relevant experience and working fit.",
         approachItems: [
@@ -100,8 +112,8 @@ const rawUSStaffingCategories = [
       buildService("cloud-devops-infrastructure", "Cloud, DevOps & Infrastructure", "Find professionals who support cloud platforms, reliable delivery pipelines, and the infrastructure behind your technology operations.", ["Cloud engineers and architects", "DevOps and site reliability engineers", "Systems and network administrators", "Infrastructure support specialists"], {
         overviewTitle: "People who keep platforms dependable.",
         overview: "Cloud and infrastructure teams balance availability, performance, security, and cost while supporting the needs of application teams. We help employers describe the environments and responsibilities a candidate will work with, including cloud platforms, deployment practices, and operations coverage.\n\nFrom platform engineering to systems administration, the search can focus on hands-on experience with the systems and workflows already in place at your organization.",
-        overviewImage: "/images/hero/enterprise-ai.jpg", overviewImageAlt: "Technology infrastructure and cloud operations team",
-        heroImage: "/images/hero/it-stuffing.jpg", heroImageAlt: "Infrastructure professionals working in a technology office",
+        overviewImage: "/images/us-staffing/it-staffing.jpg", overviewImageAlt: "IT professional working at a computer",
+        heroImage: "/images/us-staffing/it-proffessional.jpg", heroImageAlt: "Technology professionals working together",
         roleDetails: ["Design and maintain cloud environments.", "Automate build, deployment, and operations workflows.", "Support reliability, monitoring, and incident response.", "Administer systems, networks, and end-user infrastructure."],
         approachDesc: "We focus on the platform context, operating model, and practical experience needed for your infrastructure roles.",
         approachItems: [
@@ -160,10 +172,10 @@ const rawUSStaffingCategories = [
     metaTitle: "U.S. Non-IT Staffing | Alcalix",
     metaDescription: "Recruit administrative, human resources, finance, customer service, and operations professionals across the United States.",
     desc: "Hire dependable non-IT professionals for the essential business functions that support your people, customers, and operations.",
-    image: "/images/hero/skilled-workforce.jpg",
+    image: "/images/us-staffing/non-it.jpg",
     overviewTitle: "People for the essential work behind your business.",
     overview: "Business teams depend on capable professionals across office administration, human resources, finance, customer service, and operations. We help employers define responsibilities, required experience, work location, and schedule so the search reflects the position and its place in the organization.\n\nOur recruiting support can be shaped for individual vacancies, team growth, or defined periods of additional coverage across the United States.",
-    overviewImage: "/images/about/about-us.jpg",
+    overviewImage: "/images/us-staffing/it-proffessional.jpg",
     overviewImageAlt: "Business professionals collaborating in an office",
     approachTitle: "Recruiting that starts with the role.",
     approachDesc: "We learn how the position supports your team and use that context to guide the search.",
@@ -177,8 +189,8 @@ const rawUSStaffingCategories = [
       buildService("administrative-office-support", "Administrative & Office Support", "Find organized professionals who keep offices, teams, and everyday business processes running smoothly.", ["Administrative assistants", "Executive assistants", "Office coordinators", "Reception and clerical support"], {
         overviewTitle: "Keep the details of work moving.",
         overview: "Administrative professionals coordinate information, schedules, documents, and day-to-day requests that help teams stay organized. We help hiring managers define the level of ownership, tools, communication, and support the position will involve.\n\nFrom reception and clerical support to executive assistance, a clear role brief helps focus the search on candidates whose experience matches the pace and structure of your workplace.",
-        overviewImage: "/images/about/about-1.webp", overviewImageAlt: "Office professionals working together",
-        heroImage: "/images/about/about-us.jpg", heroImageAlt: "Professional office environment",
+        overviewImage: "/images/us-staffing/it-staffing.jpg", overviewImageAlt: "Professional working at a computer in a bright office",
+        heroImage: "/images/us-staffing/it-proffessional.jpg", heroImageAlt: "Colleagues reviewing work together",
         roleDetails: ["Coordinate calendars, meetings, and travel arrangements.", "Prepare documents, records, and routine correspondence.", "Welcome visitors and route incoming questions.", "Support office logistics and team coordination."],
         approachDesc: "We focus on the work rhythm, communication, and tools used by your office or leadership team.",
         approachItems: [
@@ -195,8 +207,8 @@ const rawUSStaffingCategories = [
       buildService("hr-recruiting", "HR & Recruiting", "Add people-focused talent to support hiring, onboarding, employee services, and core human resources operations.", ["Recruiters and talent coordinators", "HR generalists", "Onboarding specialists", "Benefits and HR operations support"], {
         overviewTitle: "Support the teams that support your people.",
         overview: "Human resources and talent teams handle important moments across the employee lifecycle, from recruiting and onboarding to employee services and benefits administration. We help define the experience, systems, and internal partnerships a role will require.\n\nA focused search can account for your organization’s structure, hiring volume, and the balance between employee-facing work and HR operations.",
-        overviewImage: "/images/about/about-2.webp", overviewImageAlt: "People team discussion in a modern office",
-        heroImage: "/images/about/about-3.webp", heroImageAlt: "Human resources professionals meeting",
+        overviewImage: "/images/us-staffing/it-proffessional.jpg", overviewImageAlt: "Colleagues discussing work in an office",
+        heroImage: "/images/us-staffing/it-staffing.jpg", heroImageAlt: "Professional working at a computer",
         roleDetails: ["Coordinate sourcing, interviews, and candidate communication.", "Support employee relations and HR programs.", "Guide onboarding steps and new hire coordination.", "Maintain benefits, records, and HR operations processes."],
         approachDesc: "We align on the audience, systems, confidentiality needs, and service expectations for the HR role.",
         approachItems: [
@@ -213,8 +225,8 @@ const rawUSStaffingCategories = [
       buildService("accounting-finance", "Accounting & Finance", "Source accounting and finance professionals for accurate reporting, transaction processing, and financial planning support.", ["Accounts payable and receivable", "Staff and senior accountants", "Payroll specialists", "Financial analysts"], {
         overviewTitle: "Add capacity across finance operations.",
         overview: "Accounting and finance positions support accurate records, timely reporting, payroll, and informed business decisions. We work with employers to define the responsibilities, systems, reporting cadence, and qualifications for each opening.\n\nWhether the need is transaction processing, close support, payroll, or financial analysis, a role-specific search helps candidates understand the work and the expectations of your team.",
-        overviewImage: "/images/about/about-4.webp", overviewImageAlt: "Finance professionals reviewing business reports",
-        heroImage: "/images/about/about-5.webp", heroImageAlt: "Finance team discussing reporting",
+        overviewImage: "/images/us-staffing/it-proffessional.jpg", overviewImageAlt: "Colleagues reviewing information in an office",
+        heroImage: "/images/us-staffing/it-staffing.jpg", heroImageAlt: "Professional working at a computer",
         roleDetails: ["Process vendor invoices and customer receipts.", "Maintain ledgers and support month-end close.", "Prepare payroll and related documentation.", "Analyze budgets, forecasts, and financial reports."],
         approachDesc: "We clarify the accounting cycle, systems, transaction volume, and controls that shape the role.",
         approachItems: [
@@ -231,8 +243,8 @@ const rawUSStaffingCategories = [
       buildService("customer-service-operations", "Customer Service & Operations", "Staff customer-facing and operational roles with people who help deliver consistent service and execution.", ["Customer service representatives", "Contact center support", "Operations coordinators", "Order and fulfillment support"], {
         overviewTitle: "Support the customer and the operation.",
         overview: "Customer service and operations professionals help resolve questions, coordinate orders, and keep routine workflows moving. We help employers define the customer groups, service channels, systems, and performance expectations connected to each role.\n\nThe search can also account for shift coverage, transaction volume, escalation paths, and the way the position partners with other departments.",
-        overviewImage: "/images/service/industrial-skilled-workforce.png", overviewImageAlt: "Operations team coordinating work",
-        heroImage: "/images/hero/skilled-workforce.jpg", heroImageAlt: "Operations colleagues working together",
+        overviewImage: "/images/us-staffing/it-proffessional.jpg", overviewImageAlt: "Colleagues discussing service work in an office",
+        heroImage: "/images/us-staffing/it-staffing.jpg", heroImageAlt: "Professional working at a computer",
         roleDetails: ["Respond to customer inquiries across service channels.", "Record requests and coordinate issue resolution.", "Track orders, schedules, and operating information.", "Support fulfillment and cross-team coordination."],
         approachDesc: "We look at the service environment and operating rhythm so candidates can be considered against realistic expectations.",
         approachItems: [
@@ -255,10 +267,10 @@ const rawUSStaffingCategories = [
     metaTitle: "Contract & Temporary Staffing | Alcalix",
     metaDescription: "Flexible U.S. contract and temporary staffing for short-term needs, projects, and seasonal demand.",
     desc: "Add skilled capacity when workload changes, a project needs focused support, or your team needs coverage for a defined period.",
-    image: "/images/service/us-it-staffing.png",
+    image: "/images/us-staffing/it-staffing.jpg",
     overviewTitle: "Flexible staffing for changing workloads.",
     overview: "Workloads can shift with projects, leave coverage, seasonal peaks, and changing business priorities. Contract and temporary recruiting gives teams a way to consider additional talent for a defined period or scope.\n\nWe work with employers to clarify the assignment, expected duration, schedule, location, and skills required so candidates understand the opportunity before they are presented.",
-    overviewImage: "/images/service/offshore-dedicated-teams.png",
+    overviewImage: "/images/us-staffing/it-proffessional.jpg",
     overviewImageAlt: "Team planning work across a defined project",
     approachTitle: "Plan the assignment before sourcing.",
     approachDesc: "A clear scope helps align candidates and teams around the work, schedule, and expected duration.",
@@ -276,8 +288,8 @@ const rawUSStaffingCategories = [
       buildService("short-term-staffing", "Short-Term Staffing", "Cover temporary absences, urgent workload, and time-bound needs with qualified professionals for short assignments.", ["Temporary coverage", "Interim team support", "Backlog reduction", "Short assignment staffing"], {
         overviewTitle: "Cover immediate work with a defined assignment.",
         overview: "Short-term staffing can help teams maintain coverage during an absence, respond to a temporary increase in work, or address a focused backlog. We help define the expected responsibilities and duration so the assignment is clear to both the hiring team and candidates.\n\nShare the schedule, location, experience requirements, and key handoffs to guide a practical search for temporary support.",
-        overviewImage: "/images/service/us-it-staffing.png", overviewImageAlt: "Staffing team coordinating a short-term assignment",
-        heroImage: "/images/hero/it-stuffing.jpg", heroImageAlt: "Professionals collaborating on a time-sensitive assignment",
+        overviewImage: "/images/us-staffing/it-staffing.jpg", overviewImageAlt: "IT professional working at a computer",
+        heroImage: "/images/us-staffing/it-proffessional.jpg", heroImageAlt: "Colleagues collaborating on a time-sensitive assignment",
         roleDetails: ["Provide coverage for planned or unplanned absences.", "Help address a temporary increase in work volume.", "Support defined administrative or operational tasks.", "Contribute to a focused backlog or service need."],
         approachTitle: "Make a short assignment clear.",
         approachDesc: "Well-defined responsibilities and timing help everyone understand the temporary role.",
@@ -295,8 +307,8 @@ const rawUSStaffingCategories = [
       buildService("project-based-staffing", "Project-Based Staffing", "Build a team around a defined project scope, bringing in the skills needed for specific phases and deliverables.", ["Project coordinators", "Technical project talent", "Business operations support", "Milestone-based team planning"], {
         overviewTitle: "Bring the right skills to a defined project.",
         overview: "Project-based staffing can add skills for a defined initiative, phase, or delivery milestone. We help hiring teams describe the project context, responsibilities, collaboration model, and expected assignment period.\n\nThe search may focus on project coordination, technical delivery, business operations, or other capabilities needed for the work. The intended scope is agreed with your team before candidates are considered.",
-        overviewImage: "/images/service/offshore-dedicated-teams.png", overviewImageAlt: "Project team reviewing plans together",
-        heroImage: "/images/service/technology-talent-hero.webp", heroImageAlt: "Project professionals coordinating delivery",
+        overviewImage: "/images/us-staffing/non-it.jpg", overviewImageAlt: "Operations professionals coordinating work",
+        heroImage: "/images/us-staffing/blue-coller.jpg", heroImageAlt: "Skilled workers coordinating on a job site",
         roleDetails: ["Coordinate schedules, actions, and project documentation.", "Contribute specialized technical delivery capacity.", "Support business process or implementation work.", "Help teams prepare for project milestones and handoffs."],
         approachTitle: "Staff around the project scope.",
         approachDesc: "We align candidate experience with the stage, deliverables, and team structure you describe.",
@@ -314,8 +326,8 @@ const rawUSStaffingCategories = [
       buildService("seasonal-peak-support", "Seasonal & Peak Support", "Prepare for seasonal demand and volume spikes with additional talent across customer, administrative, and operations roles.", ["Peak-period workforce planning", "Customer support coverage", "Order and operations support", "Seasonal administrative staffing"], {
         overviewTitle: "Prepare teams for periods of higher demand.",
         overview: "Seasonal activity and peak periods can put added pressure on customer service, administration, and operations teams. We help employers plan for the roles, schedules, locations, and approximate timing of additional coverage.\n\nEarly alignment on work volume, training, shift patterns, and team handoffs helps candidates understand the environment and helps managers prepare for a busy period.",
-        overviewImage: "/images/hero/skilled-workforce.jpg", overviewImageAlt: "Operations professionals working during a busy shift",
-        heroImage: "/images/service/industrial-skilled-workforce.png", heroImageAlt: "Operations workforce coordinating daily work",
+        overviewImage: "/images/us-staffing/blue-coller.jpg", overviewImageAlt: "Industrial workers working with equipment",
+        heroImage: "/images/us-staffing/blue-coller-2.jpg", heroImageAlt: "Skilled workers coordinating on a job site",
         roleDetails: ["Respond to increased customer inquiry volumes.", "Support order processing and fulfillment workflows.", "Provide administrative help during busy cycles.", "Assist operations teams with schedule-based coverage."],
         approachTitle: "Plan coverage around the peak.",
         approachDesc: "We use timing, volume, and shift needs to frame the seasonal staffing request.",
@@ -339,10 +351,10 @@ const rawUSStaffingCategories = [
     metaTitle: "Direct Hire & Permanent Placement | Alcalix",
     metaDescription: "Find and hire qualified professionals for permanent roles across U.S. technology and business teams.",
     desc: "Build lasting teams with recruiting support for full-time roles, leadership positions, and specialized searches across IT and non-IT functions.",
-    image: "/images/service/technology-talent-hero.webp",
+    image: "/images/us-staffing/it-proffessional.jpg",
     overviewTitle: "Recruit for the long-term needs of your team.",
     overview: "Permanent hiring is an opportunity to add skills, experience, and perspective that support your organization over time. We work with hiring teams to define the role, reporting relationships, required capabilities, location, and selection process.\n\nOur direct hire support can be tailored for full-time vacancies, leadership searches, and specialized positions where focused outreach and role clarity matter.",
-    overviewImage: "/images/hero/it-stuffing.jpg",
+    overviewImage: "/images/us-staffing/it-staffing.jpg",
     overviewImageAlt: "Hiring team discussing a permanent role",
     approachTitle: "A deliberate search from role brief to selection.",
     approachDesc: "We align on what the role requires and coordinate communication through the hiring process.",
@@ -360,8 +372,8 @@ const rawUSStaffingCategories = [
       buildService("full-time-hiring", "Full-Time Hiring", "Recruit qualified professionals for permanent positions that strengthen your teams and support long-term business needs.", ["Role definition and alignment", "Candidate sourcing and screening", "Interview coordination", "Offer and placement support"], {
         overviewTitle: "Add a full-time colleague for the long term.",
         overview: "Full-time hiring helps organizations add lasting capability across technology and business functions. We work with hiring managers to define the responsibilities, experience level, team context, and criteria that will guide the search.\n\nFrom role briefing and candidate outreach through screening and interview coordination, our support is shaped around your internal decision process and communication needs.",
-        overviewImage: "/images/about/about-us.jpg", overviewImageAlt: "Hiring team collaborating on a full-time role",
-        heroImage: "/images/service/technology-talent-hero.webp", heroImageAlt: "Professional ready to join a growing team",
+        overviewImage: "/images/us-staffing/it-proffessional.jpg", overviewImageAlt: "Colleagues discussing a full-time role",
+        heroImage: "/images/us-staffing/it-staffing.jpg", heroImageAlt: "IT professional working at a computer",
         roleDetails: ["Clarify responsibilities and the required experience.", "Source and screen potential candidates.", "Coordinate interviews and feedback steps.", "Support communication through selection and offer stages."],
         approachDesc: "We help keep the role definition, candidate criteria, and interview steps aligned through the search.",
         approachItems: [
@@ -378,8 +390,8 @@ const rawUSStaffingCategories = [
       buildService("executive-leadership-search", "Executive & Leadership Search", "Conduct focused searches for leaders who can guide teams, shape priorities, and contribute to organizational growth.", ["Leadership role alignment", "Targeted candidate outreach", "Experience and values assessment", "Confidential search support"], {
         overviewTitle: "Find leaders for pivotal roles.",
         overview: "Leadership searches often involve broader responsibilities, a wider set of stakeholders, and a more deliberate evaluation process. We work with organizations to clarify the mandate, reporting relationships, experience, and leadership qualities important to the role.\n\nSearch details and communication can be handled with care where the position or candidate process requires discretion.",
-        overviewImage: "/images/about/about-3.webp", overviewImageAlt: "Leadership team discussion in a professional setting",
-        heroImage: "/images/about/about-2.webp", heroImageAlt: "Business leaders reviewing a plan",
+        overviewImage: "/images/us-staffing/non-it.jpg", overviewImageAlt: "Professionals coordinating work at an industrial site",
+        heroImage: "/images/us-staffing/it-proffessional.jpg", heroImageAlt: "Colleagues reviewing a plan together",
         roleDetails: ["Technology and engineering leadership.", "Operations and functional management.", "Business unit and department leadership.", "Senior specialist roles with organization-wide influence."],
         approachTitle: "A considered leadership search.",
         approachDesc: "We align with stakeholders on the role mandate and candidate evaluation before outreach begins.",
@@ -397,8 +409,8 @@ const rawUSStaffingCategories = [
       buildService("specialized-hard-to-fill-roles", "Specialized & Hard-to-Fill Roles", "Reach experienced professionals for specialized positions that call for focused sourcing and careful qualification.", ["Niche skill identification", "Targeted market outreach", "Candidate qualification", "Hiring team coordination"], {
         overviewTitle: "Focus the search on a specific skill set.",
         overview: "Some positions require a combination of technical knowledge, industry context, certifications, or experience that is not captured by a broad job title. We work with hiring managers to unpack the work, essential skills, and acceptable adjacent experience.\n\nThat detail helps shape focused outreach and screening conversations, while keeping the candidate criteria grounded in what the role truly needs.",
-        overviewImage: "/images/service/security-assessment.jpg", overviewImageAlt: "Specialist reviewing technical information",
-        heroImage: "/images/service/data-engineering.jpg", heroImageAlt: "Specialized technical work environment",
+        overviewImage: "/images/us-staffing/it-staffing.jpg", overviewImageAlt: "IT professional working at a computer",
+        heroImage: "/images/us-staffing/it-proffessional.jpg", heroImageAlt: "Technology professionals reviewing technical work",
         roleDetails: ["Roles requiring a combination of uncommon skills.", "Positions with specific platform or domain experience.", "Jobs requiring relevant credentials or clearances, where applicable.", "Hard-to-fill specialist positions across IT and business teams."],
         approachTitle: "Make specialized requirements searchable.",
         approachDesc: "We help translate a complex role brief into clear must-haves and useful adjacent experience.",
@@ -442,6 +454,7 @@ export const usStaffingCategories = rawUSStaffingCategories.map((category) => {
   ];
   return {
     ...category,
+    faqImage: category.faqImage || getStaffingFaqImage(category.image, category.overviewImage),
     heroStyle,
     whyUsItems,
     faqs,
