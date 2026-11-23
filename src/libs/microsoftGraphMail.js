@@ -1,6 +1,6 @@
 const getGraphConfig = () => {
-	const clientId = process.env.GRAPH_CLIENT_ID || process.env["graph-client-id"];
-	const clientSecret = process.env.GRAPH_CLIENT_SECRET || process.env["graph-client-secret"];
+	const clientId = process.env.GRAPH_CLIENT_ID;
+	const clientSecret = process.env.GRAPH_CLIENT_SECRET;
 	const tenantId = process.env.GRAPH_TENANT_ID || process.env["graph-tenant-id"];
 	const sender = process.env.CONTACT_EMAIL_FROM;
 	const recipient = process.env.CONTACT_EMAIL_TO;
