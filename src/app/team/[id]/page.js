@@ -7,8 +7,23 @@ import BackToTop from "@/components/shared/others/BackToTop";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import getTeamMembers from "@/libs/getTeamMembers";
+import { generateDynamicMetadata } from "@/libs/seo";
 import { notFound } from "next/navigation";
 const items = getTeamMembers();
+
+export async function generateMetadata({ params }) {
+	return generateDynamicMetadata({
+		params,
+		items,
+		resourceName: "Team Member",
+		idParser: (id) => parseInt(id, 10),
+		titleField: "name",
+		descField: "desig",
+		imageField: "imgLarge",
+		basePath: "/team",
+		keywordContext: (item) => `${item.name} ${item.desig} Alcalix Systems Inc.`,
+	});
+}
 
 export default async function TeamDetails({ params }) {
 	const { id } = await params;

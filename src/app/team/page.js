@@ -6,6 +6,14 @@ import Team1 from "@/components/sections/teams/Team1";
 import BackToTop from "@/components/shared/others/BackToTop";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
+import { constructMetadata } from "@/libs/seo";
+
+export const metadata = constructMetadata({
+	title: "Leadership & Team | Alcalix Systems Inc.",
+	description: "Meet the leadership and staffing specialists at Alcalix Systems Inc.",
+	canonicalUrl: "/team",
+});
+
 export default function Team() {
 	return (
 		<div>

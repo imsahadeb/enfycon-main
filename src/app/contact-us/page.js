@@ -11,9 +11,10 @@ import ContactProcessSteps from "@/components/sections/contacts/ContactProcessSt
 import ContactHeadquartersMap from "@/components/sections/contacts/ContactHeadquartersMap";
 
 export const metadata = constructMetadata({
-    title: `Contact Us | ${siteConfig.company.name} IT & AI Solutions`,
-    description: `Get in touch with ${siteConfig.company.name}. Specialized talent, consulting, and AI systems located in ${siteConfig.address.city}, ${siteConfig.address.stateFull}.`,
+    title: `Contact Us | ${siteConfig.company.name} IT & Staffing Solutions`,
+    description: `Get in touch with ${siteConfig.company.name}. Specialized U.S. IT and non-IT staffing solutions located in ${siteConfig.address.city}, ${siteConfig.address.stateFull}.`,
     image: "/images/bg/service-banner.jpg",
+    canonicalUrl: "/contact-us",
 });
 
 export default function ContactUs() {

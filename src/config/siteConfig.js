@@ -9,7 +9,9 @@ export const siteConfig = {
     // Company Information
     company: {
         name: "Alcalix Systems Inc.",
-        tagline: "U.S. Staffing Solutions",
+        shortName: "Alcalix",
+        tagline: "U.S. IT & Non-IT Staffing Solutions",
+        url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.alcalix.com").replace(/\/$/, ""),
     },
 
     // Social Media & Contact

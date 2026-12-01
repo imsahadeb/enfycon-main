@@ -18,7 +18,7 @@ const TermsAndConditionsPrimary = () => {
 									<h3>Who we are</h3>
 									<p>
 										Alcalix Systems Inc. is a trusted enterprise IT and AI solutions provider committed to delivering innovative technology solutions tailored to the unique needs of businesses. With a focus on excellence and a dedication to customer satisfaction, we empower organizations to thrive in today's digital landscape. Explore our website at{" "}
-										<Link href="https://alcalix.com">https://alcalix.com</Link> to learn more about our services and how we can help your business succeed.
+										<Link href="https://www.alcalix.com">https://www.alcalix.com</Link> to learn more about our services and how we can help your business succeed.
 									</p>
 								</div>
 

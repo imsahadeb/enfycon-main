@@ -23,16 +23,16 @@ export async function generateMetadata({ params }) {
 
     if (!category) {
         return constructMetadata({
-            title: "Service Category - Alcalix",
-            description: "Discover our specialized services.",
+            title: "Service Category | Alcalix Systems Inc.",
+            description: "Discover our specialized U.S. IT and non-IT staffing services.",
+            noIndex: true,
         });
     }
 
     return constructMetadata({
-        title: category.metaTitle || `${category.name} - Services - Alcalix`,
-        description: category.metaDescription || category.desc || "Discover our specialized services.",
-        // You might want to map specific images if available in category data
-        // image: category.img4 
+        title: category.metaTitle || `${category.name} | Services | Alcalix Systems Inc.`,
+        description: category.metaDescription || category.desc || "Discover our specialized U.S. IT and non-IT staffing services.",
+        canonicalUrl: `/services/${id}`,
     });
 }
 

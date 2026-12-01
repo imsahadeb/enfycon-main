@@ -10,8 +10,9 @@ import { footerData } from "@/data/footerData";
 import siteConfig from "@/config/siteConfig";
 
 export const metadata = constructMetadata({
-    title: "Privacy Policy - Alcalix Systems Inc.",
-    description: "Privacy Policy for Alcalix Systems Inc. sites and services.",
+    title: "Privacy Policy | Alcalix Systems Inc.",
+    description: "Privacy Policy for Alcalix Systems Inc. websites, staffing services, and digital platforms.",
+    canonicalUrl: "/privacy-policy",
 });
 
 export default function PrivacyPolicy() {

@@ -5,13 +5,15 @@ import BackToTop from "@/components/shared/others/BackToTop";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
 import getNavItems from "@/libs/getNavItems";
+import { constructMetadata } from "@/libs/seo";
 import Link from "next/link";
 import React from "react";
 
-export const metadata = {
-    title: "Sitemap - Alcalix",
-    description: "Explore the complete structure of the Alcalix website.",
-};
+export const metadata = constructMetadata({
+    title: "Sitemap | Alcalix Systems Inc.",
+    description: "Explore the complete structure of the Alcalix Systems Inc. website.",
+    canonicalUrl: "/sitemap",
+});
 
 const Sitemap = () => {
     const navItems = getNavItems();

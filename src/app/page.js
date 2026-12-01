@@ -67,8 +67,9 @@ const staffingStrengths = [
 ];
 
 export const metadata = constructMetadata({
-	title: "U.S. IT & Non-IT Staffing Solutions | Alcalix Systems Inc.",
-	description: "Find qualified IT and non-IT professionals across the United States. Alcalix supports contract, temporary, contract-to-hire, and permanent hiring.",
+	title: "Alcalix Systems Inc. | U.S. IT & Non-IT Staffing Solutions",
+	description: "Alcalix Systems Inc. provides U.S. IT and Non-IT staffing solutions across contract, temporary, contract-to-hire, and permanent hiring.",
+	canonicalUrl: "/",
 });
 
 export default function Home() {

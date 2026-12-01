@@ -6,6 +6,14 @@ import TermsAndConditionsPrimary from "@/components/sections/registration/TermsA
 import BackToTop from "@/components/shared/others/BackToTop";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
+import { constructMetadata } from "@/libs/seo";
+
+export const metadata = constructMetadata({
+	title: "Terms and Conditions | Alcalix Systems Inc.",
+	description: "Review the terms and conditions governing the use of Alcalix Systems Inc. websites and services.",
+	canonicalUrl: "/terms-and-conditions",
+});
+
 export default function TermsAndConditions() {
 	return (
 		<div>

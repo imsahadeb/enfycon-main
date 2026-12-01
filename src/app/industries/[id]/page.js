@@ -16,6 +16,7 @@ export async function generateMetadata({ params }) {
         params,
         items,
         resourceName: "Industry",
+        basePath: "/industries",
         keywordContext: (item) => {
             const longDesc = item.longDesc?.join(" ") || "";
             const challenges = item.challenges?.map(c => `${c.title} ${c.desc}`).join(" ") || "";

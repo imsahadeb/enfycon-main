@@ -16,6 +16,7 @@ export async function generateMetadata({ params }) {
         params,
         items,
         resourceName: "Product",
+        basePath: "/products",
         keywordContext: (item) => {
             const benefits = item.benefits?.map(b => `${b.title} ${b.desc}`).join(" ") || "";
             const howItWorks = item.howItWorks?.map(h => `${h.title} ${h.desc}`).join(" ") || "";

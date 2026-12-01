@@ -6,6 +6,14 @@ import PasswordPrimary from "@/components/sections/registration/PasswordPrimary"
 import BackToTop from "@/components/shared/others/BackToTop";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
+import { constructMetadata } from "@/libs/seo";
+
+export const metadata = constructMetadata({
+	title: "Protected Page | Alcalix Systems Inc.",
+	description: "Enter your password to access this Alcalix Systems Inc. page.",
+	noIndex: true,
+});
+
 export default function password() {
 	return (
 		<div>

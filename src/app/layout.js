@@ -35,11 +35,40 @@ const headingFont = Mona_Sans({
 });
 
 import { constructMetadata } from "@/libs/seo";
+import siteConfig from "@/config/siteConfig";
 
 export const metadata = constructMetadata({
-	title: "IT Staffing, Workforce & Enterprise AI Solutions | Alcalix",
-	description: "Delivering specialized IT staffing, industrial workforce solutions, and enterprise AI systems. Partner with Alcalix Systems Inc. for talent and technology transformation.",
+	canonicalUrl: "/",
 });
+
+const organizationJsonLd = {
+	"@context": "https://schema.org",
+	"@type": "Organization",
+	name: siteConfig.company.name,
+	url: siteConfig.company.url,
+	logo: `${siteConfig.company.url}${siteConfig.logo}`,
+	email: siteConfig.email,
+	address: {
+		"@type": "PostalAddress",
+		streetAddress: siteConfig.address.street,
+		addressLocality: siteConfig.address.city,
+		addressRegion: siteConfig.address.state,
+		postalCode: siteConfig.address.zip,
+		addressCountry: siteConfig.address.country,
+	},
+	sameAs: [
+		siteConfig.socialLinks.linkedin,
+		siteConfig.socialLinks.instagram,
+		siteConfig.socialLinks.twitter,
+	].filter(Boolean),
+};
+
+const websiteJsonLd = {
+	"@context": "https://schema.org",
+	"@type": "WebSite",
+	name: siteConfig.company.name,
+	url: siteConfig.company.url,
+};
 
 import { LoadingProvider } from "@/components/shared/others/LoadingProvider";
 import CookieConsent from "@/components/shared/CookieConsent";
@@ -48,6 +77,14 @@ export default function RootLayout({ children }) {
 	return (
 		<html lang="en" data-scroll-behavior="smooth" dir="ltr">
 			<body className={`${bodyFont.variable} ${headingFont.variable}`} suppressHydrationWarning>
+				<script
+					type="application/ld+json"
+					dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+				/>
+				<script
+					type="application/ld+json"
+					dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+				/>
 				<LoadingProvider>
 					{children}
 					<CookieConsent />

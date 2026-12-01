@@ -13,8 +13,9 @@ import { constructMetadata } from "@/libs/seo";
 
 export const metadata = constructMetadata({
     title: "Banking, Healthcare, Finance & Legal Tech Solutions | Alcalix Industries",
-    description: "Explore the diverse industries Alcalix serves, from banking and finance to healthcare and human resources, delivering tailored technological solutions.",
+    description: "Explore the diverse industries Alcalix Systems Inc. serves, from banking and finance to healthcare and human resources, delivering tailored staffing and technology solutions.",
     image: "/images/bg/service-banner.jpg",
+    canonicalUrl: "/industries",
 });
 
 export default function Industries() {

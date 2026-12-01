@@ -40,7 +40,8 @@ export async function generateMetadata({ params }) {
             const whyAlcalix = item.whyAlcalix?.join(" ") || "";
             return `${item.title} ${item.desc} ${item.overview || ""} ${challenges} ${keyBenefits} ${faqs} ${whyAlcalix}`;
         },
-        idParamName: "slug"
+        idParamName: "slug",
+        canonicalBuilder: ({ id, slug }) => `/services/${id}/${slug}`,
     });
 }
 

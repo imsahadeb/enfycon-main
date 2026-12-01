@@ -6,6 +6,14 @@ import HeroInner from "@/components/sections/hero/HeroInner";
 import BackToTop from "@/components/shared/others/BackToTop";
 import HeaderSpace from "@/components/shared/others/HeaderSpace";
 import ClientWrapper from "@/components/shared/wrappers/ClientWrapper";
+import { constructMetadata } from "@/libs/seo";
+
+export const metadata = constructMetadata({
+	title: "Error | Alcalix Systems Inc.",
+	description: "An unexpected error occurred on Alcalix Systems Inc.",
+	noIndex: true,
+});
+
 export default function ErrorCustom() {
 	return (
 		<div>

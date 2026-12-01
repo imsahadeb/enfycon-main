@@ -163,7 +163,7 @@ const Footer = () => {
 									<p>
 										&copy; {new Date().getFullYear()}
 										<Link
-											href="https://alcalix.com"
+											href="https://www.alcalix.com"
 											target="_blank"
 										>
 											Alcalix Systems Inc.

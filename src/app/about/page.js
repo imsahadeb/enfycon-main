@@ -15,6 +15,7 @@ export const metadata = constructMetadata({
 	title: `About Us | ${siteConfig.company.name} U.S. Staffing`,
 	description: `Learn about ${siteConfig.company.name}, a U.S. staffing partner for IT, non-IT, contract, temporary, and permanent hiring in ${siteConfig.address.city}, ${siteConfig.address.stateFull}.`,
 	image: "/images/us-staffing/it-staffing.jpg",
+	canonicalUrl: "/about",
 });
 
 export default function About() {
