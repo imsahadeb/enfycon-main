@@ -2,7 +2,7 @@ const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.alcalix.com")
 const SITE_NAME = "Alcalix Systems Inc.";
 const DEFAULT_TITLE = "Alcalix Systems Inc. | U.S. IT & Non-IT Staffing Solutions";
 const DEFAULT_DESCRIPTION = "Alcalix Systems Inc. provides U.S. IT and Non-IT staffing solutions.";
-const DEFAULT_OG_IMAGE = "/images/og-image.jpg";
+const DEFAULT_OG_IMAGE = "/images/alcalix-og.jpg";
 
 const DEFAULT_ICONS = {
     icon: [
@@ -28,7 +28,7 @@ export function constructMetadata({
     keywords = [],
 } = {}) {
     const resolvedImage = image || DEFAULT_OG_IMAGE;
-    const isDefaultImage = resolvedImage === DEFAULT_OG_IMAGE || resolvedImage === "/images/og-image.png";
+    const isDefaultImage = resolvedImage === DEFAULT_OG_IMAGE || resolvedImage === "/images/alcalix-og.png" || resolvedImage === "/images/og-image.jpg" || resolvedImage === "/images/og-image.png";
 
     return {
         title,
